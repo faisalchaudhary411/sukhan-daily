@@ -9,24 +9,55 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
+  <!-- Login -->
   <div id="login-section">
     <div class="login-box">
       <h1>Sukhan<span style="color:var(--accent)">Daily</span></h1>
-      <p class="sub">Admin Panel</p>
+      <p class="sub">Admin Panel — Authorized access only</p>
       <form id="login-form">
         <div class="form-group">
           <label for="admin-password">Password</label>
-          <input class="form-control" type="password" id="admin-password" required placeholder="Enter password" autocomplete="current-password" />
+          <input class="form-control" type="password" id="admin-password" required placeholder="Enter admin password" autocomplete="current-password" />
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%">Login</button>
       </form>
-      <p style="margin-top:18px;font-size:0.8rem;color:var(--text-muted);text-align:center">
-        Demo password: <code>sukhan2024</code>
+      <p style="margin-top:16px;text-align:center;font-size:0.85rem">
+        <a href="#" onclick="showRecover();return false" style="color:var(--text-muted)">Forgot password?</a>
+      </p>
+      <p style="margin-top:12px;text-align:center;font-size:0.8rem;color:var(--text-muted)">
+        Default password: <code>sukhan2024</code><br>
+        Change it immediately after first login.
       </p>
       <p style="margin-top:10px;text-align:center"><a href="../index.html">← Back to site</a></p>
     </div>
   </div>
 
+  <!-- Recover -->
+  <div id="recover-section" class="hidden">
+    <div class="login-box">
+      <h1>Recover Access</h1>
+      <p class="sub">Enter recovery code + new password</p>
+      <form id="recover-form">
+        <div class="form-group">
+          <label>Recovery Code</label>
+          <input class="form-control" type="text" id="recovery-code" required placeholder="SUKHAN-RECOVER-8821" />
+        </div>
+        <div class="form-group">
+          <label>New Password</label>
+          <input class="form-control" type="password" id="recover-new-pass" required minlength="6" placeholder="Min 6 characters" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Reset Password</button>
+      </form>
+      <p style="margin-top:16px;text-align:center">
+        <a href="#" onclick="showLogin();return false">← Back to login</a>
+      </p>
+      <p style="margin-top:12px;font-size:0.8rem;color:var(--text-muted);text-align:center">
+        Default recovery code: <code>SUKHAN-RECOVER-8821</code>
+      </p>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
   <div id="admin-dashboard" class="hidden">
     <div class="admin-layout">
       <aside class="admin-sidebar">
@@ -34,6 +65,7 @@
         <ul class="admin-nav">
           <li><a href="#" class="active">📊 Dashboard</a></li>
           <li><a href="#" onclick="openAddModal();return false">➕ Add Post</a></li>
+          <li><a href="#" onclick="openPasswordModal();return false">🔒 Change Password</a></li>
           <li><a href="#" onclick="exportJSON();return false">⬇️ Export JSON</a></li>
           <li>
             <label style="cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 14px;color:var(--text-secondary);font-weight:500;font-size:0.92rem">
@@ -51,7 +83,7 @@
           <h1>Dashboard</h1>
           <div style="display:flex;gap:10px;flex-wrap:wrap">
             <button class="btn btn-primary" onclick="openAddModal()">+ New Post</button>
-            <button class="btn btn-ghost" onclick="exportJSON()">Export JSON</button>
+            <button class="btn btn-ghost" onclick="openPasswordModal()">Change Password</button>
           </div>
         </div>
 
@@ -65,49 +97,34 @@
         <h2 style="margin-bottom:14px;font-size:1.1rem">All Posts</h2>
         <div style="overflow-x:auto">
           <table class="admin-table">
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th>Category</th>
-                <th>Date</th>
-                <th>Status</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Title</th><th>Category</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
             <tbody id="posts-tbody"></tbody>
           </table>
         </div>
 
         <div style="margin-top:36px;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius)">
-          <h3 style="color:var(--accent);margin-bottom:10px;font-size:1rem">Workflow for publishing</h3>
-          <ol style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;padding-left:18px">
-            <li>Add / edit posts here (saved in browser localStorage).</li>
-            <li>Click <strong>Export JSON</strong> → download <code>sukhandaily-posts.json</code>.</li>
-            <li>Replace <code>data/posts.json</code> in your GitHub repo with the exported file.</li>
-            <li>GitHub Action will auto-generate full HTML pages and commit them.</li>
-            <li>Or click the <strong>HTML</strong> button next to any post to download a ready-to-use page immediately.</li>
-          </ol>
+          <h3 style="color:var(--accent);margin-bottom:10px;font-size:1rem">Security notes</h3>
+          <ul style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;padding-left:18px">
+            <li>Session expires after 30 minutes of inactivity.</li>
+            <li>Change the default password immediately.</li>
+            <li>Save your recovery code in a safe place.</li>
+            <li>This is client-side protection. For public production use a real backend auth.</li>
+            <li>Admin is only reachable at <code>/admin/</code> — not linked from the public site.</li>
+          </ul>
         </div>
       </main>
     </div>
   </div>
 
-  <!-- Modal -->
+  <!-- Post Modal -->
   <div id="post-modal" class="modal-overlay hidden">
     <div class="modal">
       <h2 id="modal-title">Add New Post</h2>
       <form id="post-form">
         <input type="hidden" id="post-id" />
-        <div class="form-group">
-          <label for="post-title">Title *</label>
-          <input class="form-control" type="text" id="post-title" required placeholder="e.g. 30 Yaad Quotes in Urdu" />
-        </div>
-        <div class="form-group">
-          <label for="post-slug">Slug (URL)</label>
-          <input class="form-control" type="text" id="post-slug" placeholder="auto-generated if empty" />
-        </div>
-        <div class="form-group">
-          <label for="post-category">Category</label>
+        <div class="form-group"><label>Title *</label><input class="form-control" type="text" id="post-title" required /></div>
+        <div class="form-group"><label>Slug</label><input class="form-control" type="text" id="post-slug" placeholder="auto if empty" /></div>
+        <div class="form-group"><label>Category</label>
           <div class="custom-select-wrapper">
             <select class="custom-select" id="post-category">
               <option value="quotes">Quotes</option>
@@ -118,21 +135,28 @@
             </select>
           </div>
         </div>
-        <div class="form-group">
-          <label for="post-date">Date</label>
-          <input class="form-control" type="date" id="post-date" />
-        </div>
-        <div class="form-group">
-          <label for="post-excerpt">Excerpt</label>
-          <textarea class="form-control" id="post-excerpt" rows="2" placeholder="Short summary for cards"></textarea>
-        </div>
-        <div class="form-group">
-          <label for="post-content">Content (HTML allowed)</label>
-          <textarea class="form-control" id="post-content" rows="8" placeholder="Full post content. You can use &lt;div class='urdu-block'&gt; for Urdu verses."></textarea>
-        </div>
+        <div class="form-group"><label>Date</label><input class="form-control" type="date" id="post-date" /></div>
+        <div class="form-group"><label>Excerpt</label><textarea class="form-control" id="post-excerpt" rows="2"></textarea></div>
+        <div class="form-group"><label>Content (HTML ok)</label><textarea class="form-control" id="post-content" rows="8"></textarea></div>
         <div class="modal-actions">
           <button type="button" class="btn btn-ghost" onclick="closeModal()">Cancel</button>
           <button type="submit" class="btn btn-primary">Save Post</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Password Modal -->
+  <div id="password-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <h2>Change Password</h2>
+      <form id="password-form">
+        <div class="form-group"><label>Current Password</label><input class="form-control" type="password" id="current-pass" required /></div>
+        <div class="form-group"><label>New Password</label><input class="form-control" type="password" id="new-pass" required minlength="6" /></div>
+        <div class="form-group"><label>Confirm New Password</label><input class="form-control" type="password" id="confirm-pass" required minlength="6" /></div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Update Password</button>
         </div>
       </form>
     </div>
