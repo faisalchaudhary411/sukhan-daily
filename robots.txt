@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://sukhandaily.com/sitemap.xml
-
 Disallow: /admin/
+
+Sitemap: https://YOUR-DOMAIN/sitemap.xml

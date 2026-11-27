@@ -1,0 +1,211 @@
+/* Sukhan Daily admin — runs fully in the browser. Edits are kept as a local draft until you Publish (GitHub) or Export JSON. */
+(function () {
+  'use strict';
+  var CFG = window.SITE || {};
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+
+  /* ---- pure-JS SHA-256 (works on http:// and file:// where crypto.subtle is missing) ---- */
+  function sha256(str) {
+    var utf8 = unescape(encodeURIComponent(str)), K = [], H = [], i, j;
+    var rr = function (v, a) { return (v >>> a) | (v << (32 - a)); };
+    var p = 0, isP = {}, cand;
+    for (cand = 2; p < 64; cand++) { if (!isP[cand]) { for (i = 0; i < 313; i += cand) isP[i] = cand; H[p] = (Math.pow(cand, .5) * 4294967296) | 0; K[p++] = (Math.pow(cand, 1 / 3) * 4294967296) | 0; } }
+    H = H.slice(0, 8);
+    var words = [], bitLen = utf8.length * 8;
+    for (i = 0; i < utf8.length; i++) words[i >> 2] |= utf8.charCodeAt(i) << ((3 - i) % 4) * 8;
+    words[bitLen >> 5] |= 0x80 << (24 - bitLen % 32);
+    words[(((bitLen + 64) >> 9) << 4) + 15] = bitLen;
+    for (j = 0; j < words.length;) {
+      var w = words.slice(j, j += 16), old = H.slice(0);
+      for (i = 0; i < 64; i++) {
+        var w15 = w[i - 15], w2 = w[i - 2], a = H[0], e = H[4];
+        var t1 = H[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & H[5]) ^ (~e & H[6])) + K[i] + (w[i] = i < 16 ? w[i] | 0 : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+        var t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & H[1]) ^ (a & H[2]) ^ (H[1] & H[2]));
+        H = [(t1 + t2) | 0].concat(H); H[4] = (H[4] + t1) | 0; H.length = 8;
+      }
+      for (i = 0; i < 8; i++) H[i] = (H[i] + old[i]) | 0;
+    }
+    var out = ''; for (i = 0; i < 8; i++) for (j = 3; j + 1; j--) { var b = (H[i] >> (j * 8)) & 255; out += (b < 16 ? '0' : '') + b.toString(16); }
+    return out;
+  }
+  window.__sha256 = sha256;
+
+  /* ---- session / login ---- */
+  var SKEY = 'sd_admin_exp', LKEY = 'sd_admin_fail';
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
+  function ssGet(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function ssSet(k, v) { try { sessionStorage.setItem(k, v); } catch (e) { } }
+  function loggedIn() { return +ssGet(SKEY) > Date.now(); }
+  $('#lf').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = {}; try { f = JSON.parse(lsGet(LKEY) || '{}'); } catch (x) { }
+    if (f.until && f.until > Date.now()) { $('#lerr').textContent = 'Too many attempts. Try again in ' + Math.ceil((f.until - Date.now()) / 1000) + 's.'; return; }
+    var h = sha256((CFG.adminSalt || '') + $('#pw').value);
+    if (!CFG.adminHash) { $('#lerr').textContent = 'No adminHash set in js/config.js'; return; }
+    if (h === CFG.adminHash) { lsSet(LKEY, '{}'); ssSet(SKEY, String(Date.now() + 8 * 3600e3)); $('#pw').value = ''; $('#lerr').textContent = ''; start(); }
+    else { f.n = (f.n || 0) + 1; if (f.n >= 5) { f.until = Date.now() + 30000; f.n = 0; } lsSet(LKEY, JSON.stringify(f)); $('#lerr').textContent = 'Wrong password.'; }
+  });
+  $('#logout').addEventListener('click', function () { ssSet(SKEY, '0'); location.reload(); });
+
+  /* ---- data ---- */
+  var FILES = { quotes: [], poetry: [], stories: [], categories: [], 'story-categories': [] };
+  var DIRTY = {};
+  var TAB = 'quotes', UI = { q: '', cat: '', n: 30 };
+  function draftKey(n) { return 'sd_draft_' + n; }
+  function loadAll() {
+    return Promise.all(Object.keys(FILES).map(function (n) {
+      return fetch('../data/' + n + '.json?t=' + Date.now()).then(function (r) { if (!r.ok) throw new Error(n + '.json ' + r.status); return r.json(); }).then(function (d) {
+        var dr = lsGet(draftKey(n)); if (dr) { try { d = JSON.parse(dr); DIRTY[n] = true; } catch (e) { } } FILES[n] = d;
+      });
+    }));
+  }
+  function save(n) { DIRTY[n] = true; lsSet(draftKey(n), JSON.stringify(FILES[n])); badge(); }
+  function badge() { var k = Object.keys(DIRTY).filter(function (x) { return DIRTY[x]; }); var b = $('#state'); b.textContent = k.length ? 'Unpublished changes: ' + k.join(', ') : 'Saved'; b.className = 'badge' + (k.length ? '' : ' ok'); }
+  function catList(type) { return type === 'stories' ? FILES['story-categories'] : FILES.categories; }
+  function catLabel(type, slug) { var c = catList(type).find(function (x) { return x.slug === slug; }); return c ? c.en : slug; }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function nextId(type) { var pre = type === 'quotes' ? 'q' : 'p', m = 0; FILES[type].forEach(function (i) { var n = parseInt(i.id.slice(1), 10); if (n > m) m = n; }); return pre + String(m + 1).padStart(3, '0'); }
+  function slugify(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'story-' + Date.now(); }
+  function resolveCat(type, v) { v = String(v).trim().toLowerCase(); var c = catList(type).find(function (x) { return x.slug === v || x.en.toLowerCase() === v || x.ur === v.trim(); }); return c ? c.slug : null; }
+
+  /* ---- UI ---- */
+  var TABS = [['quotes', 'Quotes'], ['poetry', 'Poetry'], ['stories', 'Stories'], ['bulk', 'Bulk add'], ['publish', 'Publish'], ['settings', 'Settings']];
+  function renderTabs() { $('#tabs').innerHTML = TABS.map(function (t) { return '<button class="tab' + (t[0] === TAB ? ' on' : '') + '" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join(''); }
+  $('#tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (!b) return; TAB = b.getAttribute('data-t'); UI = { q: '', cat: '', n: 30 }; render(); });
+  function render() { renderTabs(); badge(); ({ quotes: listView, poetry: listView, stories: listView, bulk: bulkView, publish: publishView, settings: settingsView })[TAB](); }
+
+  function listView() {
+    var type = TAB, items = FILES[type].slice().sort(function (a, b) { return (b.date || '') < (a.date || '') ? -1 : 1; });
+    var q = UI.q.toLowerCase();
+    var list = items.filter(function (i) { return (!UI.cat || i.cat === UI.cat) && (!q || (JSON.stringify(i)).toLowerCase().indexOf(q) >= 0); });
+    var cats = catList(type);
+    var h = '<div class="stats"><div><b>' + FILES.quotes.length + '</b>Quotes</div><div><b>' + FILES.poetry.length + '</b>Poetry</div><div><b>' + FILES.stories.length + '</b>Stories</div></div>';
+    h += '<div class="bar"><input id="s" type="search" placeholder="Search…" value="' + esc(UI.q) + '"><select id="c"><option value="">All categories</option>' + cats.map(function (c) { return '<option value="' + c.slug + '"' + (UI.cat === c.slug ? ' selected' : '') + '>' + esc(c.en) + '</option>'; }).join('') + '</select><button class="btn" id="add">+ Add new</button></div>';
+    h += '<p style="color:var(--mut);font-size:.85rem">' + list.length + ' item(s)</p>';
+    h += list.slice(0, UI.n).map(function (i) {
+      return '<div class="row"><div class="u">' + esc(type === 'stories' ? i.title : i.ur) + '</div>' + (type === 'stories' ? '<div style="font-size:.9rem">' + esc(i.title_en || '') + '</div>' : '<div style="font-size:.9rem;color:var(--mut)">' + esc(i.en) + '</div>') + '<div class="m"><span class="tag">' + esc(catLabel(type, i.cat)) + '</span><span>' + esc(i.id) + '</span><span>' + esc(i.date || '') + '</span></div><div class="a"><button class="btn ghost sm" data-edit="' + esc(i.id) + '">Edit</button><button class="btn danger sm" data-del="' + esc(i.id) + '">Delete</button></div></div>';
+    }).join('');
+    if (list.length > UI.n) h += '<p style="text-align:center"><button class="btn ghost" id="more">Show more</button></p>';
+    $('#main').innerHTML = h;
+    $('#s').addEventListener('input', function (e) { UI.q = e.target.value; UI.n = 30; var p = e.target.selectionStart; listView(); var s = $('#s'); s.focus(); try { s.setSelectionRange(p, p); } catch (x) { } });
+    $('#c').addEventListener('change', function (e) { UI.cat = e.target.value; UI.n = 30; listView(); });
+    $('#add').addEventListener('click', function () { editor(null); });
+    var m = $('#more'); if (m) m.addEventListener('click', function () { UI.n += 30; listView(); });
+  }
+  $('#main').addEventListener('click', function (e) {
+    var ed = e.target.closest('[data-edit]'), de = e.target.closest('[data-del]');
+    if (ed) editor(ed.getAttribute('data-edit'));
+    if (de && confirm('Delete this item?')) { FILES[TAB] = FILES[TAB].filter(function (i) { return i.id !== de.getAttribute('data-del'); }); save(TAB); listView(); }
+  });
+
+  function overlay(html) { $('#ovbox').innerHTML = html; $('#ov').classList.add('on'); }
+  function closeOv() { $('#ov').classList.remove('on'); }
+  $('#ov').addEventListener('mousedown', function (e) { if (e.target.id === 'ov') closeOv(); });
+  function editor(id) {
+    var type = TAB, it = id ? FILES[type].find(function (i) { return i.id === id; }) : null, cats = catList(type);
+    var catSel = '<label>Category</label><select id="f_cat">' + cats.map(function (c) { return '<option value="' + c.slug + '"' + (it && it.cat === c.slug ? ' selected' : '') + '>' + esc(c.en) + '</option>'; }).join('') + '</select>';
+    var h = '<h1>' + (it ? 'Edit' : 'Add') + ' ' + (type === 'stories' ? 'story' : type === 'poetry' ? 'poetry' : 'quote') + '</h1>' + catSel;
+    if (type === 'stories') {
+      h += '<label>Title (Urdu)</label><input class="ur" id="f_title" value="' + esc(it ? it.title : '') + '"><label>Title (English)</label><input id="f_te" value="' + esc(it ? it.title_en : '') + '"><label>Story text (Urdu) — separate paragraphs with a blank line</label><textarea class="ur" id="f_body" rows="9">' + esc(it ? it.body.join('\n\n') : '') + '</textarea><label>Short summary (English)</label><textarea id="f_en" rows="2">' + esc(it ? it.en : '') + '</textarea><label>Moral (Urdu)</label><input class="ur" id="f_moral" value="' + esc(it ? it.moral : '') + '">';
+    } else {
+      h += '<label>Urdu text' + (type === 'poetry' ? ' (use a new line between the two misras)' : '') + '</label><textarea class="ur" id="f_ur" rows="' + (type === 'poetry' ? 3 : 4) + '">' + esc(it ? it.ur : '') + '</textarea><label>English meaning</label><textarea id="f_en" rows="3">' + esc(it ? it.en : '') + '</textarea>';
+    }
+    h += '<p class="err" id="ferr"></p><div style="display:flex;gap:8px"><button class="btn" id="fs">Save</button><button class="btn ghost" id="fc">Cancel</button></div>';
+    overlay(h);
+    $('#fc').onclick = closeOv;
+    $('#fs').onclick = function () {
+      var v = function (i) { return ($('#' + i).value || '').trim(); }, err = $('#ferr');
+      if (type === 'stories') {
+        if (!v('f_title') || !v('f_body')) { err.textContent = 'Title and story text are required.'; return; }
+        var body = v('f_body').split(/\n\s*\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+        if (it) { it.cat = v('f_cat'); it.title = v('f_title'); it.title_en = v('f_te'); it.body = body; it.en = v('f_en'); it.moral = v('f_moral'); }
+        else { var sl = slugify(v('f_te') || v('f_title')); while (FILES.stories.some(function (s) { return s.id === sl; })) sl += '-2'; FILES.stories.push({ id: sl, cat: v('f_cat'), title: v('f_title'), title_en: v('f_te'), body: body, en: v('f_en'), moral: v('f_moral'), date: today() }); }
+      } else {
+        if (!v('f_ur')) { err.textContent = 'Urdu text is required.'; return; }
+        if (it) { it.cat = v('f_cat'); it.ur = v('f_ur'); it.en = v('f_en'); }
+        else FILES[type].push({ id: nextId(type), cat: v('f_cat'), ur: v('f_ur'), en: v('f_en'), date: today() });
+      }
+      save(type); closeOv(); listView();
+    };
+  }
+
+  function bulkView() {
+    $('#main').innerHTML = '<div class="card"><h2>Bulk add quotes / poetry</h2><p class="h">One item per line: <code>category | Urdu text | English meaning</code>. For poetry, put <code> / </code> between the two lines. Category can be the slug or English name (e.g. <code>yaad</code>, <code>Maa Baap</code>).</p><label>Add to</label><select id="bt"><option value="quotes">Quotes</option><option value="poetry">Poetry</option></select><label>Lines</label><textarea class="ur" id="bl" rows="10" placeholder="yaad | یاد وہ مہمان ہے... | Memory is a guest..."></textarea><p class="err" id="berr"></p><button class="btn" id="bgo">Import</button></div><div class="card"><h2>Available categories</h2><p class="h">' + FILES.categories.map(function (c) { return '<code>' + esc(c.slug) + '</code>'; }).join(' · ') + '</p></div>';
+    $('#bgo').onclick = function () {
+      var type = $('#bt').value, lines = $('#bl').value.split('\n').map(function (l) { return l.trim(); }).filter(Boolean), ok = 0, bad = [];
+      lines.forEach(function (l, n) {
+        var p = l.split('|').map(function (x) { return x.trim(); });
+        var cat = p.length >= 3 ? resolveCat('quotes', p[0]) : null;
+        if (!cat || !p[1]) { bad.push(n + 1); return; }
+        var ur = type === 'poetry' ? p[1].replace(/\s+\/\s+/g, '\n') : p[1];
+        var id = nextId(type); FILES[type].push({ id: id, cat: cat, ur: ur, en: p.slice(2).join(' | '), date: today() }); ok++;
+      });
+      if (ok) save(type);
+      $('#berr').style.color = bad.length ? '' : '#16a34a';
+      $('#berr').textContent = 'Imported ' + ok + ' item(s).' + (bad.length ? ' Skipped line(s): ' + bad.join(', ') + ' (check format/category).' : '');
+      if (ok && !bad.length) $('#bl').value = '';
+      badge();
+    };
+  }
+
+  /* ---- publish ---- */
+  function gh() { try { return JSON.parse(lsGet('sd_gh') || '{}'); } catch (e) { return {}; } }
+  function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
+  function publishView() {
+    var g = gh(), dirty = Object.keys(DIRTY).filter(function (k) { return DIRTY[k]; });
+    $('#main').innerHTML = '<div class="note">Changes are saved as a draft in this browser. Choose <b>Publish to GitHub</b> to commit them to your repository (your host/GitHub Pages redeploys automatically), or <b>Download JSON</b> and upload the files to <code>data/</code> yourself.</div>' +
+      '<div class="card"><h2>Publish to GitHub</h2><p class="h">Needs a fine-grained personal access token with <b>Contents: Read and write</b> for this repo only. The token is stored only in this browser.</p><div class="grid2"><div><label>Owner</label><input id="g_o" value="' + esc(g.owner || '') + '" placeholder="your-github-username"></div><div><label>Repository</label><input id="g_r" value="' + esc(g.repo || '') + '"></div><div><label>Branch</label><input id="g_b" value="' + esc(g.branch || 'main') + '"></div><div><label>Data folder in repo</label><input id="g_p" value="' + esc(g.path || 'data/') + '"></div></div><label>Token</label><input id="g_t" type="password" value="' + esc(g.token || '') + '" autocomplete="off"><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn" id="pub"' + (dirty.length ? '' : ' disabled') + '>Publish ' + (dirty.length ? '(' + dirty.join(', ') + ')' : '(nothing to publish)') + '</button></div><div class="log" id="log" hidden></div></div>' +
+      '<div class="card"><h2>Download / import JSON</h2><p class="h">Export any data file, or replace one with a file you edited elsewhere.</p><div style="display:flex;gap:8px;flex-wrap:wrap">' + Object.keys(FILES).map(function (n) { return '<button class="btn ghost sm" data-dl="' + n + '">⬇ ' + n + '.json</button>'; }).join('') + '</div><label>Import (replaces the chosen file)</label><div class="grid2"><select id="imp_n">' + Object.keys(FILES).map(function (n) { return '<option>' + n + '</option>'; }).join('') + '</select><input type="file" id="imp_f" accept="application/json,.json"></div><p class="err" id="imp_e"></p></div>';
+    var log = function (m) { var l = $('#log'); l.hidden = false; l.textContent += m + '\n'; l.scrollTop = l.scrollHeight; };
+    $('#pub').onclick = function () {
+      var cfg = { owner: $('#g_o').value.trim(), repo: $('#g_r').value.trim(), branch: $('#g_b').value.trim() || 'main', path: ($('#g_p').value.trim() || 'data/').replace(/^\/+/, '').replace(/\/?$/, '/'), token: $('#g_t').value.trim() };
+      lsSet('sd_gh', JSON.stringify(cfg));
+      if (!cfg.owner || !cfg.repo || !cfg.token) { log('Fill owner, repository and token first.'); return; }
+      $('#pub').disabled = true; $('#log').textContent = '';
+      var hd = { Authorization: 'Bearer ' + cfg.token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' };
+      var chain = Promise.resolve();
+      dirty.forEach(function (n) {
+        chain = chain.then(function () {
+          var url = 'https://api.github.com/repos/' + cfg.owner + '/' + cfg.repo + '/contents/' + cfg.path + n + '.json';
+          log('→ ' + n + '.json: checking…');
+          return fetch(url + '?ref=' + encodeURIComponent(cfg.branch), { headers: hd }).then(function (r) { if (r.status === 404) return null; if (!r.ok) throw new Error('GET ' + r.status); return r.json(); }).then(function (cur) {
+            var body = { message: 'Update ' + n + '.json via admin panel', content: b64(JSON.stringify(FILES[n], null, 1) + '\n'), branch: cfg.branch }; if (cur && cur.sha) body.sha = cur.sha;
+            return fetch(url, { method: 'PUT', headers: hd, body: JSON.stringify(body) });
+          }).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error('PUT ' + r.status + ' ' + t.slice(0, 160)); }); DIRTY[n] = false; try { localStorage.removeItem(draftKey(n)); } catch (e) { } log('✓ ' + n + '.json published'); });
+        });
+      });
+      chain.then(function () { log('Done. The live site updates after your host redeploys (GitHub Pages: ~1 min).'); badge(); }).catch(function (e) { log('✗ ' + e.message); }).then(function () { $('#pub').disabled = false; badge(); });
+    };
+    $('#main').onclick = function (e) {
+      var d = e.target.closest('[data-dl]'); if (!d) return; var n = d.getAttribute('data-dl');
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(FILES[n], null, 1) + '\n'], { type: 'application/json' })); a.download = n + '.json'; document.body.appendChild(a); a.click(); a.remove();
+    };
+    $('#imp_f').onchange = function (e) {
+      var f = e.target.files[0]; if (!f) return; var n = $('#imp_n').value, r = new FileReader();
+      r.onload = function () { try { var d = JSON.parse(r.result); if (!Array.isArray(d)) throw new Error('JSON must be a list'); if (!confirm('Replace ' + n + '.json with ' + d.length + ' items?')) return; FILES[n] = d; save(n); $('#imp_e').style.color = '#16a34a'; $('#imp_e').textContent = 'Imported ' + d.length + ' items into ' + n; render(); } catch (x) { $('#imp_e').style.color = ''; $('#imp_e').textContent = 'Invalid file: ' + x.message; } };
+      r.readAsText(f);
+    };
+  }
+
+  function settingsView() {
+    $('#main').innerHTML = '<div class="card"><h2>Change password</h2><p class="h">Type a new password, copy the hash, and paste it as <code>adminHash</code> in <code>js/config.js</code> (edit on GitHub, then commit).</p><label>New password</label><input id="np" type="text" autocomplete="off"><button class="btn" style="margin-top:10px" id="mk">Generate hash</button><label>Hash</label><textarea id="nh" rows="2" readonly></textarea></div>' +
+      '<div class="card"><h2>Categories</h2><p class="h">Used by quotes &amp; poetry. Adding one here creates it in categories.json (publish to apply).</p>' + FILES.categories.map(function (c) { return '<span class="tag" style="display:inline-block;margin:2px">' + esc(c.emoji + ' ' + c.en + ' · ' + c.slug) + '</span>'; }).join('') + '<div class="grid2" style="margin-top:10px"><div><label>Slug (a-z, 0-9, -)</label><input id="k_s"></div><div><label>English name</label><input id="k_e"></div><div><label>Urdu name</label><input class="ur" id="k_u"></div><div><label>Emoji</label><input id="k_m" value="✨"></div></div><p class="err" id="k_err"></p><button class="btn" id="k_add">Add category</button></div>' +
+      '<div class="card"><h2>Drafts</h2><p class="h">Discard unpublished changes and reload the published data.</p><button class="btn danger" id="rs">Discard all drafts</button></div>';
+    $('#mk').onclick = function () { $('#nh').value = sha256((CFG.adminSalt || '') + $('#np').value); };
+    $('#k_add').onclick = function () {
+      var s = $('#k_s').value.trim().toLowerCase(), e = $('#k_e').value.trim(), u = $('#k_u').value.trim();
+      if (!/^[a-z0-9-]+$/.test(s) || !e) { $('#k_err').textContent = 'Valid slug and English name required.'; return; }
+      if (FILES.categories.some(function (c) { return c.slug === s; })) { $('#k_err').textContent = 'Slug already exists.'; return; }
+      FILES.categories.push({ slug: s, ur: u, en: e, emoji: $('#k_m').value.trim() || '✨', desc: e }); save('categories'); settingsView();
+    };
+    $('#rs').onclick = function () { if (!confirm('Discard all unpublished drafts?')) return; Object.keys(FILES).forEach(function (n) { try { localStorage.removeItem(draftKey(n)); } catch (e) { } }); DIRTY = {}; start(); };
+  }
+
+  function start() {
+    $('#login').hidden = true; $('#panel').hidden = false;
+    loadAll().then(render).catch(function (e) { $('#main').innerHTML = '<div class="note">Could not load data files: ' + esc(e.message) + '. Open the site through a web server (not file://).</div>'; renderTabs(); });
+  }
+  if (loggedIn()) start();
+})();

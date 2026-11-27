@@ -1,0 +1,86 @@
+[
+ {
+  "slug": "yaad",
+  "ur": "یاد",
+  "en": "Yaad",
+  "emoji": "💭",
+  "desc": "Memories"
+ },
+ {
+  "slug": "barish",
+  "ur": "بارش",
+  "en": "Barish",
+  "emoji": "🌧️",
+  "desc": "Rain"
+ },
+ {
+  "slug": "tanhai",
+  "ur": "تنہائی",
+  "en": "Tanhai",
+  "emoji": "🌙",
+  "desc": "Loneliness"
+ },
+ {
+  "slug": "mohabbat",
+  "ur": "محبت",
+  "en": "Mohabbat",
+  "emoji": "❤️",
+  "desc": "Love"
+ },
+ {
+  "slug": "sad",
+  "ur": "اداس",
+  "en": "Sad",
+  "emoji": "🥀",
+  "desc": "Sad"
+ },
+ {
+  "slug": "dosti",
+  "ur": "دوستی",
+  "en": "Dosti",
+  "emoji": "🤝",
+  "desc": "Friendship"
+ },
+ {
+  "slug": "maa-baap",
+  "ur": "ماں باپ",
+  "en": "Maa Baap",
+  "emoji": "🤲",
+  "desc": "Parents"
+ },
+ {
+  "slug": "behan-bhai",
+  "ur": "بہن بھائی",
+  "en": "Behan Bhai",
+  "emoji": "👫",
+  "desc": "Siblings"
+ },
+ {
+  "slug": "zindagi",
+  "ur": "زندگی",
+  "en": "Zindagi",
+  "emoji": "🌿",
+  "desc": "Life"
+ },
+ {
+  "slug": "islamic",
+  "ur": "اسلامی",
+  "en": "Islamic",
+  "emoji": "🕌",
+  "desc": "Islamic"
+ },
+ {
+  "slug": "motivational",
+  "ur": "حوصلہ",
+  "en": "Motivational",
+  "emoji": "🔥",
+  "desc": "Motivation"
+ },
+ {
+  "slug": "waqt",
+  "ur": "وقت",
+  "en": "Waqt",
+  "emoji": "⏳",
+  "desc": "Time"
+ }
+]
