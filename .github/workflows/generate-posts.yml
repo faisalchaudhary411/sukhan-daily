@@ -1,0 +1,34 @@
+# SukhanDaily — Auto-generate HTML pages from data/posts.json
+# Trigger: push to main when data/posts.json changes, or manual
+
+name: Generate Post Pages
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'data/posts.json'
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate HTML pages from posts.json
+        run: node scripts/generate-pages.js
+
+      - name: Commit generated pages (if any change)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add quotes/ poetry/ stories/ blog/ || true
+          git diff --staged --quiet || git commit -m "chore: auto-generate post pages from posts.json"
+          git push || true

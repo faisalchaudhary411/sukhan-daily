@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — SukhanDaily</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="login-section">
+    <div class="login-box">
+      <h1>Sukhan<span style="color:var(--accent)">Daily</span></h1>
+      <p class="sub">Admin Panel</p>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="admin-password">Password</label>
+          <input class="form-control" type="password" id="admin-password" required placeholder="Enter password" autocomplete="current-password" />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Login</button>
+      </form>
+      <p style="margin-top:18px;font-size:0.8rem;color:var(--text-muted);text-align:center">
+        Demo password: <code>sukhan2024</code>
+      </p>
+      <p style="margin-top:10px;text-align:center"><a href="../index.html">← Back to site</a></p>
+    </div>
+  </div>
+
+  <div id="admin-dashboard" class="hidden">
+    <div class="admin-layout">
+      <aside class="admin-sidebar">
+        <a href="../index.html" class="logo">Sukhan<span>Daily</span></a>
+        <ul class="admin-nav">
+          <li><a href="#" class="active">📊 Dashboard</a></li>
+          <li><a href="#" onclick="openAddModal();return false">➕ Add Post</a></li>
+          <li><a href="#" onclick="exportJSON();return false">⬇️ Export JSON</a></li>
+          <li>
+            <label style="cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 14px;color:var(--text-secondary);font-weight:500;font-size:0.92rem">
+              ⬆️ Import JSON
+              <input type="file" accept=".json" onchange="importJSON(event)" style="display:none" />
+            </label>
+          </li>
+          <li><a href="../index.html">🌐 View Site</a></li>
+          <li><a href="#" onclick="logout();return false" style="color:var(--danger)">🚪 Logout</a></li>
+        </ul>
+      </aside>
+
+      <main class="admin-main">
+        <div class="admin-header">
+          <h1>Dashboard</h1>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn btn-primary" onclick="openAddModal()">+ New Post</button>
+            <button class="btn btn-ghost" onclick="exportJSON()">Export JSON</button>
+          </div>
+        </div>
+
+        <div class="admin-stats">
+          <div class="stat-card"><div class="label">Total Posts</div><div class="value" id="stat-total">0</div></div>
+          <div class="stat-card"><div class="label">Quotes / Islamic</div><div class="value" id="stat-quotes">0</div></div>
+          <div class="stat-card"><div class="label">Poetry</div><div class="value" id="stat-poetry">0</div></div>
+          <div class="stat-card"><div class="label">Stories</div><div class="value" id="stat-stories">0</div></div>
+        </div>
+
+        <h2 style="margin-bottom:14px;font-size:1.1rem">All Posts</h2>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="posts-tbody"></tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:36px;padding:20px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius)">
+          <h3 style="color:var(--accent);margin-bottom:10px;font-size:1rem">Workflow for publishing</h3>
+          <ol style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;padding-left:18px">
+            <li>Add / edit posts here (saved in browser localStorage).</li>
+            <li>Click <strong>Export JSON</strong> → download <code>sukhandaily-posts.json</code>.</li>
+            <li>Replace <code>data/posts.json</code> in your GitHub repo with the exported file.</li>
+            <li>GitHub Action will auto-generate full HTML pages and commit them.</li>
+            <li>Or click the <strong>HTML</strong> button next to any post to download a ready-to-use page immediately.</li>
+          </ol>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="post-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <h2 id="modal-title">Add New Post</h2>
+      <form id="post-form">
+        <input type="hidden" id="post-id" />
+        <div class="form-group">
+          <label for="post-title">Title *</label>
+          <input class="form-control" type="text" id="post-title" required placeholder="e.g. 30 Yaad Quotes in Urdu" />
+        </div>
+        <div class="form-group">
+          <label for="post-slug">Slug (URL)</label>
+          <input class="form-control" type="text" id="post-slug" placeholder="auto-generated if empty" />
+        </div>
+        <div class="form-group">
+          <label for="post-category">Category</label>
+          <div class="custom-select-wrapper">
+            <select class="custom-select" id="post-category">
+              <option value="quotes">Quotes</option>
+              <option value="islamic">Islamic</option>
+              <option value="poetry">Poetry</option>
+              <option value="stories">Stories</option>
+              <option value="blog">Blog</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="post-date">Date</label>
+          <input class="form-control" type="date" id="post-date" />
+        </div>
+        <div class="form-group">
+          <label for="post-excerpt">Excerpt</label>
+          <textarea class="form-control" id="post-excerpt" rows="2" placeholder="Short summary for cards"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="post-content">Content (HTML allowed)</label>
+          <textarea class="form-control" id="post-content" rows="8" placeholder="Full post content. You can use &lt;div class='urdu-block'&gt; for Urdu verses."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Post</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/admin.js"></script>
+</body>
+</html>
