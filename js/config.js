@@ -6,6 +6,6 @@ window.SITE = {
   "whatsappChannel": "",
   "contactEmail": "",
   "perPage": 24,
-  "adminHash": "41ed3dffee7b68ec68cfe1dec9222414f40cde7c8ec002b796ac8c87b0c39785",
+  "adminHash": "fb6035d13abcb2eed5d081c6da3abcc5a378ea34e797345ac814a9f12e8fb517",
   "adminSalt": "sd-salt::"
 };
