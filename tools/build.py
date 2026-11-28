@@ -96,23 +96,26 @@ def head(title, desc, path, root, jsonld=(), noindex=False, og='website', prev=N
             '<meta property="og:site_name" content="%s"><meta property="og:type" content="%s"><meta property="og:title" content="%s"><meta property="og:description" content="%s">%s<meta property="og:image" content="%s"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ur_PK">\n'
             '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%s"><meta name="twitter:description" content="%s"><meta name="twitter:image" content="%s">\n'
             '%s<link rel="alternate" type="application/rss+xml" title="%s" href="%sfeed.xml">\n'
-            '<link rel="manifest" href="%smanifest.webmanifest"><link rel="icon" href="%sfavicon.svg" type="image/svg+xml">\n'
+            '<link rel="manifest" href="%smanifest.webmanifest"><link rel="icon" href="%sfavicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="%sapple-touch-icon.png">\n'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
             '<link rel="stylesheet" href="%s">\n<link rel="stylesheet" href="%scss/style.css">\n%s%s%s\n</head>\n') % (
         t, d, robots, canon, gsc, E(NAME), og, t, d,
         ('<meta property="og:url" content="%s">' % E(url(path))) if BASE else '', E(ogimg), t, d, E(ogimg),
-        rel, E(NAME), root, root, root, FONTS, root, ''.join(jl(j) for j in jsonld), ga, ads)
+        rel, E(NAME), root, root, root, root, FONTS, root, ''.join(jl(j) for j in jsonld), ga, ads)
 
 def header(active, root):
     nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories')]
     links = ''.join('<a href="%s%s"%s>%s</a>' % (root, p, ' class="on" aria-current="page"' if k == active else '', n) for k, p, n in nav)
     form = lambda i: '<form action="%ssearch/" method="get" role="search"><label class="sr" for="%s">Search</label><input id="%s" type="search" name="q" placeholder="Search quotes, poetry…" autocomplete="off"></form>' % (root, i, i)
-    return ('<body data-root="%s">\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><b>سخ</b><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
+    return ('<body data-root="%s">\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
             '<nav class="nav" aria-label="Main">%s</nav><div class="hsearch">%s</div><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer">☰</button></div>'
-            '<div class="drawer" id="drawer">%s%s</div></header>\n') % (root, root or './', E(NAME), links, form('hq'), form('hq2'), links)
+            '<div class="drawer" id="drawer">%s%s</div></header>\n') % (root, root or './', root, E(NAME), links, form('hq'), form('hq2'), links)
 
 def footer(root):
-    return _footer(root).replace('>All Categories</a>', '>All Categories</a><a href="%spoets/">Famous Poets</a>' % root, 1)
+    f = _footer(root).replace('>All Categories</a>', '>All Categories</a><a href="%spoets/">Famous Poets</a>' % root, 1)
+    wa = SITE.get('whatsappChannel')
+    if wa: f = f.replace('<nav aria-label="Explore">', '<nav aria-label="Explore">', 1).replace('</p></div>', '</p><a class="ft-wa" href="%s" target="_blank" rel="noopener">Join WhatsApp Channel</a></div>' % E(wa), 1)
+    return f
 
 def _footer(root):
     pop = ''.join('<a href="%squotes/%s/">%s Quotes</a>' % (root, c['slug'], E(c['en'])) for c in CATS[:8])
@@ -364,6 +367,9 @@ def build_poets():
 
 # ---------- other pages ----------
 def build_home():
+    mood_def = [('sad', '🥀', 'اداس', 'Sad'), ('mohabbat', '❤️', 'محبت', 'In love'), ('yaad', '💭', 'یاد', 'Missing someone'), ('motivational', '🔥', 'حوصلہ', 'Need courage'),
+                ('sabr', '🌱', 'صبر', 'Need patience'), ('islamic', '🕌', 'ایمان', 'Islamic'), ('dosti', '🤝', 'دوستی', 'Friendship'), ('maa-baap', '🤲', 'ماں باپ', 'Family')]
+    MOODS = ''.join('<a class="md" style="--c:var(--g%d)" href="{ROOT}quotes/%s/"><span class="e">%s</span><span class="ur" lang="ur">%s</span><small>%s</small></a>' % (CATIDX[k], k, e, u, n) for k, e, u, n in mood_def if k in CATIDX)
     n_q, n_p, n_s = len(QUOTES), len(POEMS), len(STORIES)
     feat = POEMS[0]; fc = CAT[feat['cat']]
     cats = ''.join('<a class="cat" style="--c:var(--g%d)" href="{ROOT}quotes/%s/"><span class="e">%s</span><span class="ur" lang="ur">%s</span><b>%s</b><small>%d quotes · %d poetry</small></a>' % (
@@ -384,11 +390,12 @@ def build_home():
     if BASE:
         sites[0]["url"] = BASE + '/'
         sites[0]["potentialAction"] = {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": BASE + '/search/?q={search_term_string}'}, "query-input": "required name=search_term_string"}
-        sites[1]["url"] = BASE + '/'; sites[1]["logo"] = BASE + '/favicon.svg'
+        sites[1]["url"] = BASE + '/'; sites[1]["logo"] = BASE + '/icon-512.png'
     body = ('<section class="hero wrap"><h1>Urdu Quotes, Poetry &amp; Stories<span class="ur" lang="ur">اردو اقوال، شاعری اور کہانیاں</span></h1>'
             '<p>%d original Urdu quotes, %d two-line poems and %d moral stories — with English meanings. Copy, share on WhatsApp or save as an image.</p>'
             '<form action="{ROOT}search/" role="search"><label class="sr" for="hero-q">Search</label><input id="hero-q" type="search" name="q" placeholder="Search quotes, poetry, stories…" autocomplete="off"></form></section>'
             '<section class="wrap"><div class="chips">%s</div></section>'
+            '<section class="sec wrap moods"><h2 class="mh">آپ کا موڈ کیسا ہے؟ <span>How are you feeling?</span></h2><div class="mood">%s</div></section>'
             '<section class="sec wrap"><div class="feat" id="feat" style="--g0:var(--g%d)"><span class="lbl">✨ آج کا نمایاں کلام</span><p class="ur" lang="ur" dir="rtl" id="feat-ur">%s</p><p class="en" id="feat-en">%s</p><div class="row"><a class="btn alt" id="feat-link" href="{ROOT}poem/%s/">Read poem</a><a class="btn alt" href="{ROOT}poetry/">مزید شاعری پڑھیں</a></div></div></section>'
             '<section class="sec wrap">%s</section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Latest Quotes <span class="ur" lang="ur">تازہ ترین اقوال</span></h2><a href="{ROOT}quotes/">View all %d →</a></div><div class="grid">%s</div></section>'
@@ -396,7 +403,7 @@ def build_home():
             '<section class="sec wrap"><div class="sec-h"><h2>Stories <span class="ur" lang="ur">کہانیاں</span></h2><a href="{ROOT}stories/">View all %d →</a></div><div class="grid">%s</div></section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Browse by Topic <span class="ur" lang="ur">موضوعات</span></h2><a href="{ROOT}categories/">All →</a></div><div class="cats">%s</div></section>'
             '<section class="sec wrap">%s</section>') % (
-        n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS), CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
+        n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS), MOODS, CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
         wab, n_q, ''.join(card(q, 'quote') for q in QUOTES[:12]), n_p, ''.join(card(p, 'poem') for p in POEMS[:6]), n_s, ''.join(story_card(s) for s in STORIES[:6]), cats, fh)
     if POETS:
         feat_p = [POET[k] for k in ('allama-iqbal', 'mirza-ghalib', 'mir-taqi-mir', 'faiz-ahmed-faiz', 'jaun-elia', 'parveen-shakir', 'ahmed-faraz', 'tehzeeb-hafi') if k in POET]
@@ -488,8 +495,7 @@ def build_files():
         except Exception: rfc = ''
         items += '<item><title>%s</title><link>%s</link><guid isPermaLink="true">%s</guid><pubDate>%s</pubDate><description>%s</description></item>\n' % (E(title), E(url('%s/%s/' % (k, it['slug']))), E(url('%s/%s/' % (k, it['slug']))), rfc, E(it.get('ur', it.get('title', '')) + ' — ' + it['en']))
     wr('feed.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>%s</title><link>%s</link><description>%s</description><language>ur</language>\n%s</channel></rss>\n' % (E(NAME), E(BASE + '/' if BASE else '/'), E(SITE.get('tagline', '')), items if BASE else ''))
-    wr('manifest.webmanifest', json.dumps({"name": NAME, "short_name": NAME, "start_url": "./", "display": "standalone", "background_color": "#faf6ee", "theme_color": "#0f766e", "lang": "ur", "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}, ensure_ascii=False, indent=1))
-    wr('favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#0f766e"/><text x="50" y="66" font-size="52" text-anchor="middle" fill="#fff" font-family="serif">سخ</text></svg>\n')
+    wr('manifest.webmanifest', json.dumps({"name": NAME, "short_name": NAME, "start_url": "./", "display": "standalone", "background_color": "#faf6ee", "theme_color": "#0f766e", "lang": "ur", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}]}, ensure_ascii=False, indent=1))
     wr('.nojekyll', '')
 
 # ---------- run ----------

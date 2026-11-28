@@ -28,7 +28,7 @@ button{font:inherit;cursor:pointer}
 .hd{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
 .hd .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.15rem;white-space:nowrap}
-.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-d));color:#fff;font-size:1.1rem}
+.logo img{width:38px;height:38px;border-radius:10px;flex:none;box-shadow:0 2px 8px rgba(15,118,110,.35)}
 .logo small{display:block;font:500 .72rem var(--ui);color:var(--muted);margin-top:-3px}
 .nav{display:none;margin-left:auto;gap:4px}
 .nav a{padding:8px 12px;border-radius:999px;font-weight:600;font-size:.92rem;color:var(--muted)}
@@ -202,3 +202,17 @@ h1.page .ur{color:var(--brand);font-size:1.5rem;margin-left:6px}
 .art.wide{max-width:900px}
 .attrib{margin:10px 0 0;color:var(--muted)}.attrib a{color:var(--brand);font-weight:700}
 .note-s{color:var(--muted);font-size:.88rem;margin-top:12px}
+
+/* v7.4 mood picker */
+.moods .mh{margin:0 0 12px;font-size:1.1rem;text-align:center}.moods .mh span{display:block;font:600 .82rem var(--ui);color:var(--muted);margin-top:2px}
+.mood{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.md{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 8px;border-radius:16px;color:#fff;background:linear-gradient(135deg,var(--c));text-align:center;position:relative;overflow:hidden;box-shadow:var(--shadow);transition:transform .15s}
+.md:hover,.md:active{transform:translateY(-2px)}
+.md::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.18),transparent 50%);pointer-events:none}
+.md .e{font-size:1.5rem;line-height:1.2}.md .ur{font-size:1.25rem;line-height:1.9;font-weight:600}.md small{font:600 .75rem var(--ui);opacity:.88}
+@media(min-width:700px){.mood{grid-template-columns:repeat(4,1fr)}}
+.ft-wa{display:inline-flex;margin-top:8px;padding:8px 14px;border-radius:999px;background:#1fa855;color:#fff!important;font-weight:700;font-size:.88rem}
+.sz{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.szb{background:var(--surface,#fff);width:100%;max-width:460px;border-radius:20px 20px 0 0;padding:18px 16px 22px;display:grid;gap:10px}
+.szb b{text-align:center;font-size:1.05rem}.szb button{padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--chip);font:700 .95rem var(--ui);color:inherit}.szb .cn{background:transparent;color:var(--muted)}
+@media(min-width:700px){.sz{align-items:center}.szb{border-radius:20px}}

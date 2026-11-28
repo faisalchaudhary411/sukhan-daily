@@ -25,26 +25,55 @@
     text.split('\n').forEach(function (para) { var words = para.split(/\s+/), line = ''; words.forEach(function (w) { var tt2 = line ? line + ' ' + w : w; if (ctx.measureText(tt2).width > maxW && line) { out.push(line); line = w; } else line = tt2; }); if (line) out.push(line); });
     return out;
   }
-  function saveImage(w) {
+  function drawCard(text, g, cat, W, H, logo) {
+    var c = document.createElement('canvas'); c.width = W; c.height = H; var x = c.getContext('2d'), m = Math.round(W * 0.05);
+    var gr = x.createLinearGradient(0, 0, W, H); gr.addColorStop(0, g[0]); gr.addColorStop(1, g[1]); x.fillStyle = gr; x.fillRect(0, 0, W, H);
+    var rg = x.createRadialGradient(W * .18, H * .15, 10, W * .18, H * .15, W * .8); rg.addColorStop(0, 'rgba(255,255,255,.2)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = rg; x.fillRect(0, 0, W, H);
+    var rg2 = x.createRadialGradient(W * .9, H * .95, 10, W * .9, H * .95, W * .7); rg2.addColorStop(0, 'rgba(0,0,0,.25)'); rg2.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = rg2; x.fillRect(0, 0, W, H);
+    x.strokeStyle = 'rgba(253,230,138,.55)'; x.lineWidth = 3; x.strokeRect(m, m, W - 2 * m, H - 2 * m);
+    x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 1.5; x.strokeRect(m + 14, m + 14, W - 2 * m - 28, H - 2 * m - 28);
+    var cy0 = m + Math.round(H * .075);
+    x.save(); x.beginPath(); x.rect(0, 0, W, H); x.arc(W / 2 + 12, cy0 - 6, 22, 0, 7); x.clip('evenodd'); x.fillStyle = '#fde68a'; x.beginPath(); x.arc(W / 2, cy0, 26, 0, 7); x.fill(); x.restore();
+    x.direction = 'rtl'; x.textAlign = 'center'; x.fillStyle = '#fff'; x.textBaseline = 'middle';
+    var top = cy0 + 60, bottom = H - m - Math.round(H * .13), avail = bottom - top, maxW = W - 2 * m - 110, size = Math.round(W * .062), lines;
+    for (; size >= 28; size -= 3) { x.font = '600 ' + size + 'px "Noto Nastaliq Urdu", serif'; lines = wrapLines(x, text, maxW); var lastW = lines.length > 1 ? lines[lines.length - 1].trim().split(/\s+/).length : 9; if (lines.length * size * 2.05 <= avail && (lastW > 1 || size <= 40)) break; }
+    var lh = size * 2.05, y = top + (avail - lines.length * lh) / 2 + lh / 2;
+    x.shadowColor = 'rgba(0,0,0,.25)'; x.shadowBlur = 8; lines.forEach(function (l, i) { x.fillText(l, W / 2, y + i * lh); }); x.shadowBlur = 0;
+    var ly = H - m - Math.round(H * .075);
+    x.strokeStyle = 'rgba(253,230,138,.7)'; x.lineWidth = 2; x.beginPath(); x.moveTo(W / 2 - 60, ly - Math.round(H * .055)); x.lineTo(W / 2 + 60, ly - Math.round(H * .055)); x.stroke();
+    x.direction = 'ltr'; x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '700 ' + Math.round(W * .03) + 'px Inter, sans-serif';
+    var lw = Math.round(W * .06), label = S.name || '', tw = x.measureText(label).width, gx = (W - (lw + 14 + tw)) / 2;
+    if (logo) x.drawImage(logo, gx, ly - lw / 2, lw, lw); else gx -= lw / 2 + 7;
+    x.fillText(label, gx + (logo ? lw + 14 : 0), ly - (cat ? 8 : 0));
+    if (cat) { x.font = '500 ' + Math.round(W * .022) + 'px Inter, sans-serif'; x.fillStyle = 'rgba(255,255,255,.75)'; x.fillText(cat, gx + (logo ? lw + 14 : 0), ly + Math.round(W * .026)); }
+    return c;
+  }
+  function saveImage(w, kind) {
     var text = textOf(w), g = GR[+w.getAttribute('data-g') || 0], cat = w.getAttribute('data-cat') || '';
-    var go = function () {
-      var W = 1080, c = document.createElement('canvas'); c.width = W; c.height = W; var x = c.getContext('2d');
-      var gr = x.createLinearGradient(0, 0, W, W); gr.addColorStop(0, g[0]); gr.addColorStop(1, g[1]); x.fillStyle = gr; x.fillRect(0, 0, W, W);
-      var rg = x.createRadialGradient(180, 200, 20, 180, 200, 600); rg.addColorStop(0, 'rgba(255,255,255,.18)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = rg; x.fillRect(0, 0, W, W);
-      x.direction = 'rtl'; x.textAlign = 'center'; x.fillStyle = '#fff'; x.textBaseline = 'middle';
-      var size = 58, lines; for (; size >= 30; size -= 4) { x.font = '600 ' + size + 'px "Noto Nastaliq Urdu", serif'; lines = wrapLines(x, text, W - 220); if (lines.length * size * 2.1 < W - 340) break; }
-      var lh = size * 2.1, y = (W - lines.length * lh) / 2 + lh / 2; lines.forEach(function (l, i) { x.fillText(l, W / 2, y + i * lh); });
-      x.direction = 'ltr'; x.font = '600 30px Inter, sans-serif'; x.fillStyle = 'rgba(255,255,255,.8)'; x.fillText((S.name || '') + (cat ? ' · ' + cat : ''), W / 2, W - 70);
-      c.toBlob(function (bl) { var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = (S.name || 'quote').toLowerCase().replace(/\s+/g, '-') + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Image saved'); }, 'image/png');
+    var W = 1080, H = kind === 'story' ? 1920 : 1080;
+    var fin = function (logo) {
+      var c = drawCard(text, g, cat, W, H, logo);
+      c.toBlob(function (bl) {
+        if (!bl) { if (logo) return fin(null); toast('Could not save image'); return; }
+        var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = (S.name || 'quote').toLowerCase().replace(/\s+/g, '-') + (kind === 'story' ? '-story' : '') + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Image saved');
+      }, 'image/png');
     };
+    var go = function () { var im = new Image(); var done = false; var run = function (l) { if (done) return; done = true; try { fin(l); } catch (e) { fin(null); } }; im.onload = function () { run(im); }; im.onerror = function () { run(null); }; im.src = ROOT + 'logo.svg'; setTimeout(function () { run(null); }, 1500); };
     if (document.fonts && document.fonts.load) document.fonts.load('600 40px "Noto Nastaliq Urdu"', text).then(go, go); else go();
+  }
+  function sizeSheet(w) {
+    var old = document.getElementById('sz'); if (old) old.remove();
+    var d = document.createElement('div'); d.id = 'sz'; d.className = 'sz';
+    d.innerHTML = '<div class="szb"><b>Save as image</b><button data-k="sq">⬜ Square post (1080×1080)</button><button data-k="story">📱 Status / Story (1080×1920)</button><button data-k="x" class="cn">Cancel</button></div>';
+    d.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k === 'sq' || k === 'story') saveImage(w, k); if (k || e.target === d) d.remove(); });
+    document.body.appendChild(d);
   }
   document.addEventListener('click', function (e) {
     var bt = e.target.closest('[data-act]'); if (!bt) return;
     var w = wrapOf(bt); if (!w) return; var act = bt.getAttribute('data-act');
     if (act === 'copy') { var txt = textOf(w) + '\n\n— ' + (S.name || ''); var ok = function () { toast('Copied!'); }; if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(ok, function () { fallbackCopy(txt, ok); }); else fallbackCopy(txt, ok); }
     else if (act === 'wa') window.open('https://wa.me/?text=' + encodeURIComponent(textOf(w) + '\n\n' + urlOf(w)), '_blank', 'noopener');
-    else if (act === 'img') saveImage(w);
+    else if (act === 'img') sizeSheet(w);
   });
 
   /* WhatsApp links that need the live URL when no domain is configured */
