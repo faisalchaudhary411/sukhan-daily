@@ -16,3 +16,14 @@ On GitHub the Action in `.github/workflows/build.yml` runs it automatically when
 
 See `SEO-GUIDE.md` for the SEO / AEO / GEO setup and keyword map.
 Admin password: change via admin → Settings → Change password → paste hash into `site.json`. (Client-side gate; real write-protection is your GitHub token.)
+
+
+## v8 additions
+- Logo (`logo.svg`, `favicon.svg`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`, `og-default.png`).
+- Image card: Square 1080x1080, Feed 1080x1350 and Story 1080x1920, with logo.
+- Home: "How are you feeling?" mood buttons; WhatsApp channel button in footer when `whatsappChannel` is set.
+- Saved (♥) quotes/poems in the browser, `/favorites/` page; text-size button (Aa).
+- Detail pages: "More ..." plus 3 cross-links (poetry on quote pages, quotes on poem pages).
+- Admin: "Social image" buttons (Square / 4:5 / Story) in the quote and poetry editor.
+- Contact form uses Web3Forms when `web3formsKey` is set in `site.json`.
+- 368 quotes, 179 poems, 49 stories, 22 poet profiles.

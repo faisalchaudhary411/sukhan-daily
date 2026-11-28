@@ -216,3 +216,10 @@ h1.page .ur{color:var(--brand);font-size:1.5rem;margin-left:6px}
 .szb{background:var(--surface,#fff);width:100%;max-width:460px;border-radius:20px 20px 0 0;padding:18px 16px 22px;display:grid;gap:10px}
 .szb b{text-align:center;font-size:1.05rem}.szb button{padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--chip);font:700 .95rem var(--ui);color:inherit}.szb .cn{background:transparent;color:var(--muted)}
 @media(min-width:700px){.sz{align-items:center}.szb{border-radius:20px}}
+
+/* v8 favourites, text size */
+.acts .fv{flex:0 0 auto;min-width:44px;font-size:1.1rem;line-height:1}.acts .fv.on{color:#e11d48;border-color:#e11d48}
+.fsb{border:1px solid var(--line);background:var(--chip);color:inherit;border-radius:12px;width:44px;height:44px;font:700 1.05rem var(--ui);cursor:pointer;flex:none}.fsb small{font-size:.75rem}
+html[data-fs="1"]{font-size:112.5%}html[data-fs="2"]{font-size:125%}
+.acts{flex-wrap:wrap}.acts button{white-space:nowrap;flex:1 1 auto;min-width:0}
+html[data-fs="2"] .acts button{font-size:.72rem}

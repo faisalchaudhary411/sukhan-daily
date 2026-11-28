@@ -104,11 +104,11 @@ def head(title, desc, path, root, jsonld=(), noindex=False, og='website', prev=N
         rel, E(NAME), root, root, root, root, FONTS, root, ''.join(jl(j) for j in jsonld), ga, ads)
 
 def header(active, root):
-    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories')]
+    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories'), ('favorites', 'favorites/', '♥ Saved')]
     links = ''.join('<a href="%s%s"%s>%s</a>' % (root, p, ' class="on" aria-current="page"' if k == active else '', n) for k, p, n in nav)
     form = lambda i: '<form action="%ssearch/" method="get" role="search"><label class="sr" for="%s">Search</label><input id="%s" type="search" name="q" placeholder="Search quotes, poetry…" autocomplete="off"></form>' % (root, i, i)
-    return ('<body data-root="%s">\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
-            '<nav class="nav" aria-label="Main">%s</nav><div class="hsearch">%s</div><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer">☰</button></div>'
+    return ('<body data-root="%s"><script>try{var f=localStorage.getItem("sd-fs");if(f)document.documentElement.setAttribute("data-fs",f)}catch(e){}</script>\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
+            '<nav class="nav" aria-label="Main">%s</nav><div class="hsearch">%s</div><button class="fsb" id="fsb" type="button" aria-label="Change text size" title="Text size">A<small>a</small></button><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer">☰</button></div>'
             '<div class="drawer" id="drawer">%s%s</div></header>\n') % (root, root or './', root, E(NAME), links, form('hq'), form('hq2'), links)
 
 def footer(root):
@@ -142,7 +142,7 @@ def page(path, title, desc, body, active='', jsonld=(), noindex=False, og='websi
 
 # ---------- components ----------
 def actions():
-    return '<div class="acts"><button type="button" data-act="copy">📋 Copy</button><button type="button" data-act="wa">💬 WhatsApp</button><button type="button" data-act="img">🖼️ Image</button></div>'
+    return '<div class="acts"><button type="button" data-act="copy">📋 Copy</button><button type="button" data-act="wa">💬 WhatsApp</button><button type="button" data-act="img">🖼️ Image</button><button type="button" class="fv" data-act="fav" aria-label="Save to favourites" title="Save">♡</button></div>'
 
 def card(it, kind):
     cat = CAT[it['cat']]
@@ -249,14 +249,20 @@ def build_details(kind, items, label_plural):
               "name": short(it['en'], 90), "description": it['en'], "datePublished": it.get('date', TODAY), "genre": "Poetry" if kind == 'poem' else "Quotation", "about": c['en'],
               "author": {"@type": "Organization", "name": NAME}, "publisher": {"@type": "Organization", "name": NAME}, "translation": {"@type": "CreativeWork", "text": it['en'], "inLanguage": "en"}}
         if BASE: ld["url"] = url(path); ld["mainEntityOfPage"] = url(path)
+        other = POEMS if kind == 'quote' else QUOTES; okind = 'poem' if kind == 'quote' else 'quote'
+        osame = [x for x in other if x['cat'] == it['cat']]
+        if osame:
+            o0 = idx % len(osame); osel = (osame[o0:] + osame[:o0])[:3]
+            cross = '<h2 class="h2s">%s %s in Urdu</h2><div class="grid">%s</div>' % (E(c['en']), 'Poetry' if kind == 'quote' else 'Quotes', ''.join(card(x, okind) for x in osel))
+        else: cross = ''
         body = ('<div class="wrap"><article class="art">%s<p class="eyebrow"><a href="{ROOT}%s/%s/">%s %s</a></p><h1>%s</h1>'
                 '<div class="qwrap card" data-g="%d" data-cat="%s"><a class="tile big-tile" style="--c:var(--g%d)" href="{ROOT}%s"><span class="tag">%s</span><p class="ur" lang="ur" dir="rtl">%s</p></a>%s</div>'
                 '<section class="mean"><h2>Meaning in English</h2><p>%s</p></section>%s'
                 '<p class="xlink">Browse all <a href="{ROOT}%s/%s/">%s %s in Urdu</a> · <a href="{ROOT}%s/">all %s</a></p></article>'
-                '<h2 class="h2s">More %s %s</h2><div class="grid">%s</div></div>') % (
+                '<h2 class="h2s">مزید پڑھیں · More %s %s</h2><div class="grid">%s</div>%s</div>') % (
             bc_h, base, it['cat'], E(c['en']), 'Quotes' if kind == 'quote' else 'Poetry', E(short(it['en'], 90)),
             CATIDX[it['cat']], E(c['en']), CATIDX[it['cat']], path, E(c['en']), E(it['ur']), '<div class="cbody">' + actions() + '</div>',
-            E(it['en']), pn, base, it['cat'], E(c['en']), 'quotes' if kind == 'quote' else 'poetry', base, label_plural.lower(), E(c['en']), 'quotes' if kind == 'quote' else 'poetry', ''.join(card(x, kind) for x in rel))
+            E(it['en']), pn, base, it['cat'], E(c['en']), 'quotes' if kind == 'quote' else 'poetry', base, label_plural.lower(), E(c['en']), 'quotes' if kind == 'quote' else 'poetry', ''.join(card(x, kind) for x in rel), cross)
         poet = POET.get(it.get('poet'))
         if poet:
             src = it.get('source') or ''; su = it.get('source_url') or ''
@@ -427,6 +433,11 @@ def build_search():
             '<p class="lead" id="sinfo">Type to search %d quotes, %d poems and %d stories.</p><div class="grid" id="sres"></div><noscript><p class="empty">Search needs JavaScript. Browse <a href="{ROOT}quotes/">quotes</a>, <a href="{ROOT}poetry/">poetry</a> or <a href="{ROOT}stories/">stories</a>.</p></noscript></div>') % (len(QUOTES), len(POEMS), len(STORIES))
     page('search/', 'Search | %s' % NAME, 'Search Urdu quotes, poetry and stories.', body, '', [], noindex=True, in_sitemap=False)
 
+def build_favorites():
+    body = ('<div class="wrap"><h1 class="page">♥ Saved</h1><p class="lead" id="favinfo">Your saved quotes and poems. They are stored only in this browser.</p><div class="grid" id="favres"></div>'
+            '<noscript><p class="empty">Saved items need JavaScript.</p></noscript></div>')
+    page('favorites/', 'Saved Quotes & Poetry | %s' % NAME, 'Your saved Urdu quotes and poetry.', body, 'favorites', [], noindex=True, in_sitemap=False)
+
 def static_page(path, title, desc, inner, h1=None):
     bc_h, bc_j = crumbs([('Home', ''), (h1 or title.split(' | ')[0], None)], '{ROOT}')
     page(path, title + ' | ' + NAME, desc, '<div class="wrap">%s<div class="prose"><h1>%s</h1>%s</div></div>' % (bc_h, E(h1 or title), inner), '', [bc_j])
@@ -508,5 +519,5 @@ build_home()
 build_collection('quote', QUOTES, 'Urdu Quotes', 'اردو اقوال', 'Browse %d original Urdu quotes (aqwal) by topic — yaad, barish, tanhai, mohabbat, dosti, family, life, time, patience, gratitude, knowledge, motivation and Islamic reminders. Each quote has an English meaning and can be copied, shared on WhatsApp or saved as an image.' % len(QUOTES))
 build_collection('poem', POEMS, 'Urdu Poetry', 'اردو شاعری', 'Read %d original two-line Urdu poems (ashaar / shayari) on love, loneliness, rain, memories, friendship, family, life and faith — each with an English meaning. Copy, share on WhatsApp or save as an image.' % len(POEMS))
 build_details('quote', QUOTES, 'Quotes'); build_details('poem', POEMS, 'Poetry')
-build_stories(); build_poets(); build_categories(); build_search(); build_static(); build_files()
+build_stories(); build_poets(); build_categories(); build_search(); build_favorites(); build_static(); build_files()
 print('Built %d pages. Items: %d quotes, %d poems, %d stories.%s' % (len(PAGES), len(QUOTES), len(POEMS), len(STORIES), '' if BASE else '  (set "url" in site.json for canonical/sitemap)'))

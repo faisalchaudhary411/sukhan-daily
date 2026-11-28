@@ -100,6 +100,37 @@
     if (de && confirm('Delete this item?')) { FILES[TAB] = FILES[TAB].filter(function (i) { return i.id !== de.getAttribute('data-del'); }); save(TAB); listView(); }
   });
 
+
+  /* social image generator */
+  var GRAD = [['#0f766e', '#134e4a'], ['#1e40af', '#1e1b4b'], ['#6d28d9', '#1e1b4b'], ['#be123c', '#7f1d1d'], ['#4b5563', '#111827'], ['#b45309', '#78350f'], ['#047857', '#064e3b'], ['#c2410c', '#7c2d12'], ['#0369a1', '#164e63'], ['#15803d', '#14532d'], ['#a21caf', '#581c87'], ['#475569', '#1e293b']];
+  function wrapL(ctx, text, maxW) { var out = []; text.split('\n').forEach(function (para) { var line = ''; para.split(/\s+/).forEach(function (w) { var t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line) { out.push(line); line = w; } else line = t; }); if (line) out.push(line); }); return out; }
+  function drawSocial(text, g, cat, W, H, logo) {
+    var c = document.createElement('canvas'); c.width = W; c.height = H; var x = c.getContext('2d'), m = Math.round(W * .05);
+    var gr = x.createLinearGradient(0, 0, W, H); gr.addColorStop(0, g[0]); gr.addColorStop(1, g[1]); x.fillStyle = gr; x.fillRect(0, 0, W, H);
+    var rg = x.createRadialGradient(W * .18, H * .15, 10, W * .18, H * .15, W * .8); rg.addColorStop(0, 'rgba(255,255,255,.2)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = rg; x.fillRect(0, 0, W, H);
+    x.strokeStyle = 'rgba(253,230,138,.55)'; x.lineWidth = 3; x.strokeRect(m, m, W - 2 * m, H - 2 * m); x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 1.5; x.strokeRect(m + 14, m + 14, W - 2 * m - 28, H - 2 * m - 28);
+    var cy0 = m + Math.round(H * .075);
+    x.save(); x.beginPath(); x.rect(0, 0, W, H); x.arc(W / 2 + 12, cy0 - 6, 22, 0, 7); x.clip('evenodd'); x.fillStyle = '#fde68a'; x.beginPath(); x.arc(W / 2, cy0, 26, 0, 7); x.fill(); x.restore();
+    x.direction = 'rtl'; x.textAlign = 'center'; x.fillStyle = '#fff'; x.textBaseline = 'middle';
+    var top = cy0 + 60, bottom = H - m - Math.round(H * .13), avail = bottom - top, maxW = W - 2 * m - 110, size = Math.round(W * .062), lines;
+    for (; size >= 28; size -= 3) { x.font = '600 ' + size + 'px "Noto Nastaliq Urdu", serif'; lines = wrapL(x, text, maxW); var lw0 = lines.length > 1 ? lines[lines.length - 1].trim().split(/\s+/).length : 9; if (lines.length * size * 2.05 <= avail && (lw0 > 1 || size <= 40)) break; }
+    var lh = size * 2.05, y = top + (avail - lines.length * lh) / 2 + lh / 2; x.shadowColor = 'rgba(0,0,0,.25)'; x.shadowBlur = 8; lines.forEach(function (l, i) { x.fillText(l, W / 2, y + i * lh); }); x.shadowBlur = 0;
+    var ly = H - m - Math.round(H * .075); x.strokeStyle = 'rgba(253,230,138,.7)'; x.lineWidth = 2; x.beginPath(); x.moveTo(W / 2 - 60, ly - Math.round(H * .055)); x.lineTo(W / 2 + 60, ly - Math.round(H * .055)); x.stroke();
+    x.direction = 'ltr'; x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '700 ' + Math.round(W * .03) + 'px Inter, sans-serif';
+    var lw = Math.round(W * .06), label = CFG.name || '', tw = x.measureText(label).width, gx = (W - (lw + 14 + tw)) / 2;
+    if (logo) x.drawImage(logo, gx, ly - lw / 2, lw, lw); else gx -= lw / 2 + 7;
+    x.fillText(label, gx + (logo ? lw + 14 : 0), ly - (cat ? 8 : 0));
+    if (cat) { x.font = '500 ' + Math.round(W * .022) + 'px Inter, sans-serif'; x.fillStyle = 'rgba(255,255,255,.75)'; x.fillText(cat, gx + (logo ? lw + 14 : 0), ly + Math.round(W * .026)); }
+    return c;
+  }
+  function socialImage(text, catSlug, kind) {
+    if (!text) { alert('Write the Urdu text first.'); return; }
+    var ci = FILES.categories.findIndex(function (c) { return c.slug === catSlug; }), g = GRAD[(ci < 0 ? 0 : ci) % 12], cat = catLabel('quotes', catSlug);
+    var W = 1080, H = kind === 'story' ? 1920 : kind === 'portrait' ? 1350 : 1080;
+    var fin = function (logo) { var c = drawSocial(text, g, cat, W, H, logo); c.toBlob(function (bl) { if (!bl) { if (logo) return fin(null); alert('Could not create image'); return; } var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = 'sukhan-' + kind + '-' + Date.now() + '.png'; document.body.appendChild(a); a.click(); a.remove(); }, 'image/png'); };
+    var go = function () { var im = new Image(), done = false, run = function (l) { if (done) return; done = true; try { fin(l); } catch (e) { fin(null); } }; im.onload = function () { run(im); }; im.onerror = function () { run(null); }; im.src = '../logo.svg'; setTimeout(function () { run(null); }, 1500); };
+    if (document.fonts && document.fonts.load) document.fonts.load('600 40px "Noto Nastaliq Urdu"', text).then(go, go); else go();
+  }
   function overlay(html) { $('#ovbox').innerHTML = html; $('#ov').classList.add('on'); }
   function closeOv() { $('#ov').classList.remove('on'); }
   $('#ov').addEventListener('mousedown', function (e) { if (e.target.id === 'ov') closeOv(); });
@@ -116,9 +147,11 @@
       }
       h += '<label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="f_idx" style="width:auto"' + (it && it.index ? ' checked' : '') + '> Let Google index this page (otherwise only category pages are indexed)</label>';
     }
+    if (type !== 'stories') h += '<div class="note" style="margin-top:12px"><b>Social image</b> — make a picture of this text for WhatsApp / Instagram / Facebook<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn ghost sm" type="button" data-si="sq">⬜ Square</button><button class="btn ghost sm" type="button" data-si="portrait">🖼️ 4:5 Feed</button><button class="btn ghost sm" type="button" data-si="story">📱 Story</button></div></div>';
     h += '<p class="err" id="ferr"></p><div style="display:flex;gap:8px"><button class="btn" id="fs">Save</button><button class="btn ghost" id="fc">Cancel</button></div>';
     overlay(h);
     $('#fc').onclick = closeOv;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-si]'), function (b) { b.onclick = function () { socialImage(($('#f_ur').value || '').trim(), $('#f_cat').value, b.getAttribute('data-si')); }; });
     $('#fs').onclick = function () {
       var v = function (i) { return ($('#' + i).value || '').trim(); }, err = $('#ferr');
       if (type === 'stories') {

@@ -50,12 +50,12 @@
   }
   function saveImage(w, kind) {
     var text = textOf(w), g = GR[+w.getAttribute('data-g') || 0], cat = w.getAttribute('data-cat') || '';
-    var W = 1080, H = kind === 'story' ? 1920 : 1080;
+    var W = 1080, H = kind === 'story' ? 1920 : kind === 'portrait' ? 1350 : 1080;
     var fin = function (logo) {
       var c = drawCard(text, g, cat, W, H, logo);
       c.toBlob(function (bl) {
         if (!bl) { if (logo) return fin(null); toast('Could not save image'); return; }
-        var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = (S.name || 'quote').toLowerCase().replace(/\s+/g, '-') + (kind === 'story' ? '-story' : '') + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Image saved');
+        var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = (S.name || 'quote').toLowerCase().replace(/\s+/g, '-') + (kind === 'sq' ? '' : '-' + kind) + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Image saved');
       }, 'image/png');
     };
     var go = function () { var im = new Image(); var done = false; var run = function (l) { if (done) return; done = true; try { fin(l); } catch (e) { fin(null); } }; im.onload = function () { run(im); }; im.onerror = function () { run(null); }; im.src = ROOT + 'logo.svg'; setTimeout(function () { run(null); }, 1500); };
@@ -64,8 +64,8 @@
   function sizeSheet(w) {
     var old = document.getElementById('sz'); if (old) old.remove();
     var d = document.createElement('div'); d.id = 'sz'; d.className = 'sz';
-    d.innerHTML = '<div class="szb"><b>Save as image</b><button data-k="sq">⬜ Square post (1080×1080)</button><button data-k="story">📱 Status / Story (1080×1920)</button><button data-k="x" class="cn">Cancel</button></div>';
-    d.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k === 'sq' || k === 'story') saveImage(w, k); if (k || e.target === d) d.remove(); });
+    d.innerHTML = '<div class="szb"><b>Save as image</b><button data-k="sq">⬜ Square post (1080×1080)</button><button data-k="portrait">🖼️ Instagram / Facebook (1080×1350)</button><button data-k="story">📱 Status / Story (1080×1920)</button><button data-k="x" class="cn">Cancel</button></div>';
+    d.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k === 'sq' || k === 'story' || k === 'portrait') saveImage(w, k); if (k || e.target === d) d.remove(); });
     document.body.appendChild(d);
   }
   document.addEventListener('click', function (e) {
@@ -74,7 +74,27 @@
     if (act === 'copy') { var txt = textOf(w) + '\n\n— ' + (S.name || ''); var ok = function () { toast('Copied!'); }; if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(ok, function () { fallbackCopy(txt, ok); }); else fallbackCopy(txt, ok); }
     else if (act === 'wa') window.open('https://wa.me/?text=' + encodeURIComponent(textOf(w) + '\n\n' + urlOf(w)), '_blank', 'noopener');
     else if (act === 'img') sizeSheet(w);
+    else if (act === 'fav') toggleFav(w);
   });
+
+
+  /* favourites (stored in this browser only) */
+  function favs() { try { return JSON.parse(localStorage.getItem('sd-fav') || '[]'); } catch (e) { return []; } }
+  function keyOf(w) { var a = w.querySelector('a.tile'), m = a && a.getAttribute('href').match(/(quote|poem)\/([^\/]+)\/?$/); return m ? m[1] + '/' + m[2] : null; }
+  function markFavs() {
+    var f = favs(); document.querySelectorAll('[data-g]').forEach(function (w) { var b = w.querySelector('[data-act="fav"]'); if (!b) return; var on = f.indexOf(keyOf(w)) >= 0; b.textContent = on ? '♥' : '♡'; b.classList.toggle('on', on); });
+  }
+  function toggleFav(w) {
+    var k = keyOf(w); if (!k) return; var f = favs(), i = f.indexOf(k);
+    if (i >= 0) f.splice(i, 1); else f.unshift(k);
+    try { localStorage.setItem('sd-fav', JSON.stringify(f)); } catch (e) { toast('Saving is blocked in this browser'); return; }
+    markFavs(); toast(i >= 0 ? 'Removed from saved' : 'Saved ♥');
+    if ($('#favres') && i >= 0) w.remove(), drawFavInfo();
+  }
+  function drawFavInfo() { var n = favs().length, el = $('#favinfo'); if (el) el.textContent = n ? n + ' saved item' + (n === 1 ? '' : 's') + ' (stored only in this browser).' : 'Nothing saved yet. Tap ♡ on any quote or poem to keep it here.'; }
+  var fsb = $('#fsb');
+  if (fsb) fsb.addEventListener('click', function () { var d = document.documentElement, n = ((+d.getAttribute('data-fs') || 0) + 1) % 3; if (n) d.setAttribute('data-fs', n); else d.removeAttribute('data-fs'); try { localStorage.setItem('sd-fs', n); } catch (e) { } toast(['Text size: normal', 'Text size: large', 'Text size: extra large'][n]); });
+  markFavs();
 
   /* WhatsApp links that need the live URL when no domain is configured */
   document.querySelectorAll('[data-wa-site]').forEach(function (a) { a.href = 'https://wa.me/?text=' + encodeURIComponent((S.name || '') + ' ' + (S.url && S.url.indexOf('YOUR-') < 0 ? S.url : location.origin + '/')); });
@@ -101,6 +121,20 @@
     $('#feat-ur').textContent = it.ur; $('#feat-en').textContent = it.en; $('#feat-link').href = ROOT + 'poem/' + it.slug + '/';
   }).catch(function () { });
 
+  /* saved page */
+  var favres = $('#favres');
+  if (favres) {
+    drawFavInfo();
+    Promise.all([getJSON('categories'), getJSON('quotes'), getJSON('poetry')]).then(function (r) {
+      var cats = {}, idx = {}; r[0].forEach(function (c, i) { cats[c.slug] = c; idx[c.slug] = i % 12; });
+      favres.innerHTML = favs().map(function (key) {
+        var p = key.split('/'), list = p[0] === 'quote' ? r[1] : r[2], i = list.filter(function (x) { return x.slug === p[1]; })[0]; if (!i) return '';
+        var c = cats[i.cat] || { en: i.cat }, g = idx[i.cat] || 0;
+        return '<article class="card" data-g="' + g + '" data-cat="' + esc(c.en) + '"><a class="tile" style="--c:var(--g' + g + ')" href="' + ROOT + p[0] + '/' + i.slug + '/"><span class="tag">' + esc(c.en) + '</span><p class="ur" lang="ur" dir="rtl">' + esc(i.ur) + '</p></a><div class="cbody"><p class="en">' + esc(i.en) + '</p><div class="acts"><button type="button" data-act="copy">📋 Copy</button><button type="button" data-act="wa">💬 WhatsApp</button><button type="button" data-act="img">🖼️ Image</button><button type="button" class="fv" data-act="fav" aria-label="Save">♡</button></div></div></article>';
+      }).join(''); markFavs();
+    }).catch(function () { var el = $('#favinfo'); if (el) el.textContent = 'Could not load saved items.'; });
+  }
+
   /* search page */
   var sres = $('#sres');
   if (sres) {
@@ -121,8 +155,8 @@
         var k = o[0], i = o[1]; if (!i.slug) return '';
         if (k === 'story') return '<article class="card scard"><a class="tile" style="--c:var(--g5)" href="' + ROOT + 'story/' + i.slug + '/"><span class="tag">Story</span><p class="ur" lang="ur" dir="rtl">' + esc(i.title) + '</p></a><div class="cbody"><h3><a href="' + ROOT + 'story/' + i.slug + '/">' + esc(i.title_en) + '</a></h3><p>' + esc(i.en) + '</p></div></article>';
         var c = cats[i.cat] || { en: i.cat }, g = idx[i.cat] || 0;
-        return '<article class="card" data-g="' + g + '" data-cat="' + esc(c.en) + '"><a class="tile" style="--c:var(--g' + g + ')" href="' + ROOT + k + '/' + i.slug + '/"><span class="tag">' + esc(c.en) + '</span><p class="ur" lang="ur" dir="rtl">' + esc(i.ur) + '</p></a><div class="cbody"><p class="en">' + esc(i.en) + '</p><div class="acts"><button type="button" data-act="copy">📋 Copy</button><button type="button" data-act="wa">💬 WhatsApp</button><button type="button" data-act="img">🖼️ Image</button></div></div></article>';
-      }).join('');
+        return '<article class="card" data-g="' + g + '" data-cat="' + esc(c.en) + '"><a class="tile" style="--c:var(--g' + g + ')" href="' + ROOT + k + '/' + i.slug + '/"><span class="tag">' + esc(c.en) + '</span><p class="ur" lang="ur" dir="rtl">' + esc(i.ur) + '</p></a><div class="cbody"><p class="en">' + esc(i.en) + '</p><div class="acts"><button type="button" data-act="copy">📋 Copy</button><button type="button" data-act="wa">💬 WhatsApp</button><button type="button" data-act="img">🖼️ Image</button><button type="button" class="fv" data-act="fav" aria-label="Save">♡</button></div></div></article>';
+      }).join(''); markFavs();
     }
     input.addEventListener('input', draw);
   }

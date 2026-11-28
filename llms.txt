@@ -1,6 +1,6 @@
 # Sukhan Daily (سخن ڈیلی)
 
-> Sukhan Daily is an independent Urdu website with 308 original quotes, 139 two-line poems and 49 moral stories, each with an English meaning. All content is original and free to read and share with a link back.
+> Sukhan Daily is an independent Urdu website with 368 original quotes, 179 two-line poems and 49 moral stories, each with an English meaning. All content is original and free to read and share with a link back.
 
 ## Main sections
 - [Urdu Quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/): original Urdu quotes (aqwal) by topic
