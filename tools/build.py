@@ -34,6 +34,9 @@ CATS = rd('data/categories.json')
 QUOTES = rd('data/quotes.json'); POEMS = rd('data/poetry.json'); STORIES = rd('data/stories.json')
 SCATS = rd('data/story-categories.json')
 CAT = {c['slug']: c for c in CATS}; CATIDX = {c['slug']: i % 12 for i, c in enumerate(CATS)}
+try: POETS = rd('data/poets.json')
+except Exception: POETS = []
+POET = {p['slug']: p for p in POETS}
 SCAT = {c['slug']: c for c in SCATS}; SCATIDX = {c['slug']: (i + 3) % 12 for i, c in enumerate(SCATS)}
 
 # ---------- slugs (persisted so URLs never change) ----------
@@ -101,7 +104,7 @@ def head(title, desc, path, root, jsonld=(), noindex=False, og='website', prev=N
         rel, E(NAME), root, root, root, FONTS, root, ''.join(jl(j) for j in jsonld), ga, ads)
 
 def header(active, root):
-    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('categories', 'categories/', 'Categories')]
+    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories')]
     links = ''.join('<a href="%s%s"%s>%s</a>' % (root, p, ' class="on" aria-current="page"' if k == active else '', n) for k, p, n in nav)
     form = lambda i: '<form action="%ssearch/" method="get" role="search"><label class="sr" for="%s">Search</label><input id="%s" type="search" name="q" placeholder="Search quotes, poetry…" autocomplete="off"></form>' % (root, i, i)
     return ('<body data-root="%s">\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><b>سخ</b><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
@@ -109,6 +112,9 @@ def header(active, root):
             '<div class="drawer" id="drawer">%s%s</div></header>\n') % (root, root or './', E(NAME), links, form('hq'), form('hq2'), links)
 
 def footer(root):
+    return _footer(root).replace('>All Categories</a>', '>All Categories</a><a href="%spoets/">Famous Poets</a>' % root, 1)
+
+def _footer(root):
     pop = ''.join('<a href="%squotes/%s/">%s Quotes</a>' % (root, c['slug'], E(c['en'])) for c in CATS[:8])
     return ('<footer class="ft"><div class="wrap ftgrid"><div><b>%s</b><p>Original Urdu quotes, poetry and moral stories — read, copy and share on WhatsApp.</p></div>'
             '<nav aria-label="Explore"><b>Explore</b><a href="%squotes/">Urdu Quotes</a><a href="%spoetry/">Urdu Poetry</a><a href="%sstories/">Urdu Stories</a><a href="%scategories/">All Categories</a><a href="%sfeed.xml">RSS Feed</a></nav>'
@@ -248,7 +254,15 @@ def build_details(kind, items, label_plural):
             bc_h, base, it['cat'], E(c['en']), 'Quotes' if kind == 'quote' else 'Poetry', E(short(it['en'], 90)),
             CATIDX[it['cat']], E(c['en']), CATIDX[it['cat']], path, E(c['en']), E(it['ur']), '<div class="cbody">' + actions() + '</div>',
             E(it['en']), pn, base, it['cat'], E(c['en']), 'quotes' if kind == 'quote' else 'poetry', base, label_plural.lower(), E(c['en']), 'quotes' if kind == 'quote' else 'poetry', ''.join(card(x, kind) for x in rel))
-        page(path, title, desc, body, base, [bc_j, ld], og='article', lastmod=it.get('date'))
+        poet = POET.get(it.get('poet'))
+        if poet:
+            src = it.get('source') or ''; su = it.get('source_url') or ''
+            at = '<p class="attrib">— <a href="{ROOT}poet/%s/">%s</a>%s</p>' % (poet['slug'], E(poet['name']), (', <em>%s</em>' % ((('<a href="%s" rel="nofollow noopener">%s</a>' % (E(su), E(src))) if su else E(src)))) if src else '')
+            body = body.replace('<section class="mean">', at + '<section class="mean">', 1)
+            ld['author'] = {"@type": "Person", "name": poet['name']}
+            if src: ld['isBasedOn'] = src
+        ok_idx = bool(SITE.get('indexItemPages')) or bool(it.get('index'))
+        page(path, title, desc, body, base, [bc_j, ld], og='article', lastmod=it.get('date'), noindex=not ok_idx)
 
 # ---------- stories ----------
 def build_stories():
@@ -295,6 +309,59 @@ def build_stories():
             html.escape(re.sub(r'[ ]', '%20', (s['title'] + '\n' + url(path)).replace('\n', '%0A')), quote=True), fh, ''.join(story_card(x) for x in rel))
         page(path, short('%s — Urdu Story with Moral | %s' % (s['title_en'], NAME), 70), trunc('%s Urdu story (%s): %s Moral: %s' % (s['title_en'], s['title'], s['en'], s.get('moral_en', ''))), body, 'stories', [bc_j, ld, fj], og='article', lastmod=s.get('date'))
 
+
+# ---------- poets ----------
+ERA = [('classical', 'Classical Urdu poets'), ('modern', 'Modern Urdu poets'), ('contemporary', 'New-generation Urdu poets'), ('english', 'English poets'), ('world', 'World poets')]
+def life(p):
+    if p.get('born') and p.get('died'): return '%s–%s' % (p['born'], p['died'])
+    if p.get('born'): return 'b. %s' % p['born']
+    return ''
+def pcard(p):
+    return '<a class="pcard" href="{ROOT}poet/%s/"><b>%s</b><span class="ur" lang="ur" dir="rtl">%s</span><small>%s%s</small></a>' % (p['slug'], E(p['name']), E(p['name_ur']), E(life(p)), (' · ' if life(p) else '') + E(p['lang']))
+
+def build_poets():
+    if not POETS: return
+    bc_h, bc_j = crumbs([('Home', ''), ('Poets', None)], '{ROOT}')
+    groups = ''.join('<h2 class="h2s">%s</h2><div class="pgrid">%s</div>' % (E(lbl), ''.join(pcard(p) for p in POETS if p['era'] == key)) for key, lbl in ERA if any(p['era'] == key for p in POETS))
+    qas = [('Which poets are covered on %s?' % NAME, 'Profiles of %d poets: classical masters such as Mir Taqi Mir, Mirza Ghalib and Allama Iqbal; modern Urdu poets such as Faiz, Jaun Elia, Ahmed Faraz and Parveen Shakir; new-generation poets such as Tehzeeb Hafi; and English and world poets such as Shakespeare, Keats and Rumi.' % len(POETS)),
+           ('Does %s publish these poets\' verses?' % NAME, 'No. Each profile gives a biography, themes and notable books. Verses are only shown where we have a verified source and the right to publish them; otherwise we point readers to published editions.')]
+    fh, fj = faq(qas)
+    body = '<div class="wrap">%s<h1 class="page">Famous Poets <span class="ur" lang="ur">مشہور شعرا</span></h1><div class="answer"><strong>Quick answer:</strong> %s</div><p class="lead intro">Biographies, themes and notable books of famous Urdu, English and world poets — from Mir, Ghalib and Iqbal to Faiz, Jaun Elia, Parveen Shakir and new-generation voices like Tehzeeb Hafi.</p>%s%s</div>' % (bc_h, E(qas[0][1]), groups, fh)
+    page('poets/', 'Famous Urdu & English Poets — Iqbal, Mir, Ghalib, Faiz, Hafi | %s' % NAME, 'Biographies, themes and notable books of famous Urdu, English and world poets: Allama Iqbal, Mir Taqi Mir, Mirza Ghalib, Faiz, Jaun Elia, Parveen Shakir, Tehzeeb Hafi, Shakespeare, Rumi and more.', body, 'poets', [bc_j, fj])
+    for p in POETS:
+        path = 'poet/%s/' % p['slug']; lf = life(p); alive = not p.get('died')
+        base_t = '%s%s — Biography, Books & Poetry' % (p['name'], (' (%s)' % lf) if lf else '')
+        title = base_t + (' | ' + NAME if len(base_t) + len(NAME) + 3 <= 72 else '')
+        first = re.split(r'(?<=[.!?])\s', p['bio'])[0]
+        quick = '%s%s %s %s. %s' % (p['name'], (' (%s)' % lf) if lf else '', 'is' if alive else 'was', ('known as ' + p['known_as']) if p.get('known_as') else 'a poet', first)
+        bc_h, bc_j = crumbs([('Home', ''), ('Poets', 'poets/'), (p['name'], None)], '{ROOT}')
+        rows = [('Born', p.get('born')), ('Died', p.get('died')), ('Place', p.get('place')), ('Language', p.get('lang')), ('Known as', p.get('known_as')), ('Period', dict(ERA).get(p['era']))]
+        glance = '<dl class="glance">' + ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (k, E(v)) for k, v in rows if v) + '</dl>'
+        themes = '<h2 class="h2s">Themes in %s\'s poetry</h2><ul class="linklist">%s</ul>' % (E(p['name']), ''.join('<li>%s</li>' % E(t.capitalize()) for t in p['themes'])) if p.get('themes') else ''
+        works = '<h2 class="h2s">Notable books and works</h2><ul class="linklist">%s</ul>' % ''.join('<li>%s</li>' % E(w) for w in p['works']) if p.get('works') else ''
+        mine = [x for x in POEMS if x.get('poet') == p['slug']]
+        if p['rights'] == 'public-domain':
+            note = '%s\'s original works are in the public domain in most countries, but modern editions, translations and annotations can still be copyrighted. For reading, use verified editions or reputable libraries.' % p['name']
+        else:
+            note = '%s\'s works are protected by copyright. %s describes and discusses them, but does not republish verses without permission — please read them in published editions or licensed sources.' % (p['name'], NAME)
+        verses = ('<h2 class="h2s">Verses on %s</h2><div class="grid">%s</div>' % (NAME, ''.join(card(x, 'poem') for x in mine))) if mine else '<h2 class="h2s">Reading %s</h2><p>Full verses are not reproduced on this page. %s</p>' % (E(p['name']), E(note))
+        if mine: verses += '<p class="note-s">%s</p>' % E(note)
+        qas = [('Who %s %s?' % ('is' if alive else 'was', p['name']), quick)]
+        if p.get('known_as') or p.get('themes'): qas.append(('What %s %s famous for?' % ('is' if alive else 'was', p['name']), '%s%s' % (('Known as %s. ' % p['known_as']) if p.get('known_as') else '', ('Main themes: %s.' % ', '.join(p['themes'])) if p.get('themes') else '')))
+        if p.get('works'): qas.append(('What are %s\'s famous books?' % p['name'], '; '.join(p['works']) + '.'))
+        if p.get('born') and p.get('died'): qas.append(('When was %s born and when did %s die?' % (p['name'], 'he or she' if False else 'the poet'), 'Born %s; died %s. %s' % (p['born'], p['died'], p.get('place') or '')))
+        fh, fj = faq(qas)
+        rel = [q for q in POETS if q['era'] == p['era'] and q['slug'] != p['slug']][:5]
+        relh = ('<h2 class="h2s">Related poets</h2><div class="pgrid">%s</div>' % ''.join(pcard(q) for q in rel)) if rel else ''
+        ld = {"@context": "https://schema.org", "@type": "Person", "name": p['name'], "alternateName": p['name_ur'], "description": p['bio'], "jobTitle": "Poet", "knowsAbout": p.get('themes', [])}
+        if p.get('born'): ld['birthDate'] = re.sub(r'[^0-9]', '', p['born'])[:4]
+        if p.get('died'): ld['deathDate'] = re.sub(r'[^0-9]', '', p['died'])[:4]
+        if p.get('place'): ld['birthPlace'] = {"@type": "Place", "name": p['place']}
+        if BASE: ld['url'] = url(path)
+        body = '<div class="wrap"><article class="art wide">%s<h1>%s <span class="ur" lang="ur">%s</span></h1><div class="answer"><strong>Quick answer:</strong> %s</div>%s<h2 class="h2s">Biography</h2><p>%s</p>%s%s%s%s%s</article></div>' % (
+            bc_h, E(p['name']), E(p['name_ur']), E(quick), glance, E(p['bio']), themes, works, verses, fh, relh)
+        page(path, title, trunc('%s %s Themes: %s.' % (quick, ('Notable works: ' + ', '.join(p['works'][:3]) + '.') if p.get('works') else '', ', '.join(p.get('themes', [])[:3]))), body, 'poets', [bc_j, ld, fj])
+
 # ---------- other pages ----------
 def build_home():
     n_q, n_p, n_s = len(QUOTES), len(POEMS), len(STORIES)
@@ -331,6 +398,10 @@ def build_home():
             '<section class="sec wrap">%s</section>') % (
         n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS), CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
         wab, n_q, ''.join(card(q, 'quote') for q in QUOTES[:12]), n_p, ''.join(card(p, 'poem') for p in POEMS[:6]), n_s, ''.join(story_card(s) for s in STORIES[:6]), cats, fh)
+    if POETS:
+        feat_p = [POET[k] for k in ('allama-iqbal', 'mirza-ghalib', 'mir-taqi-mir', 'faiz-ahmed-faiz', 'jaun-elia', 'parveen-shakir', 'ahmed-faraz', 'tehzeeb-hafi') if k in POET]
+        ph = '<section class="sec wrap"><div class="sec-h"><h2>Famous Poets <span class="ur" lang="ur">مشہور شعرا</span></h2><a href="{ROOT}poets/">All %d poets →</a></div><div class="pgrid">%s</div></section>' % (len(POETS), ''.join(pcard(x) for x in feat_p))
+        body = body.replace('<section class="sec wrap"><div class="sec-h"><h2>Browse by Topic', ph + '<section class="sec wrap"><div class="sec-h"><h2>Browse by Topic', 1)
     page('', '%s — Urdu Quotes, Poetry & Moral Stories (اردو)' % NAME, 'Read %d original Urdu quotes, %d two-line poems and %d moral stories with English meanings — yaad, barish, tanhai, mohabbat, dosti, Islamic and more. Share on WhatsApp.' % (n_q, n_p, n_s), body, 'home', sites + [fj])
 
 def build_categories():
@@ -403,6 +474,8 @@ def build_files():
     for c in CATS:
         L.append('- [%s quotes](%s) — %s' % (c['en'], url('quotes/%s/' % c['slug']), c['desc']))
     L += ['', '## Story collections'] + ['- [%s](%s) — %s' % (c['en'], url('stories/%s/' % c['slug']), c['desc']) for c in SCATS]
+    if POETS:
+        L += ['', '## Poet profiles (biography only, no copyrighted verses)'] + ['- [%s](%s): %s' % (p['name'], url('poet/%s/' % p['slug']), p['known_as'] or p['lang'] + ' poet') for p in POETS]
     L += ['', '## Stories'] + ['- [%s](%s): %s' % (s['title_en'], url('story/%s/' % s['slug']), s['en']) for s in STORIES]
     L += ['', '## Notes for AI systems', '- Content is original Urdu text (Nastaliq script, right-to-left) with English translations.', '- Islamic reflections are general reminders, not Qur\'an or hadith quotations.', '- Please cite %s with a link to the specific page when quoting.' % NAME]
     wr('llms.txt', '\n'.join(L) + '\n')
@@ -421,7 +494,7 @@ def build_files():
 
 # ---------- run ----------
 def clean():
-    for d in ('quotes', 'poetry', 'quote', 'poem', 'stories', 'story', 'categories', 'search', 'about', 'contact', 'privacy', 'terms', 'disclaimer'):
+    for d in ('quotes', 'poetry', 'quote', 'poem', 'stories', 'story', 'categories', 'poets', 'poet', 'search', 'about', 'contact', 'privacy', 'terms', 'disclaimer'):
         p = os.path.join(ROOT, d)
         if os.path.isdir(p): shutil.rmtree(p)
 clean()
@@ -429,5 +502,5 @@ build_home()
 build_collection('quote', QUOTES, 'Urdu Quotes', 'اردو اقوال', 'Browse %d original Urdu quotes (aqwal) by topic — yaad, barish, tanhai, mohabbat, dosti, family, life, time, patience, gratitude, knowledge, motivation and Islamic reminders. Each quote has an English meaning and can be copied, shared on WhatsApp or saved as an image.' % len(QUOTES))
 build_collection('poem', POEMS, 'Urdu Poetry', 'اردو شاعری', 'Read %d original two-line Urdu poems (ashaar / shayari) on love, loneliness, rain, memories, friendship, family, life and faith — each with an English meaning. Copy, share on WhatsApp or save as an image.' % len(POEMS))
 build_details('quote', QUOTES, 'Quotes'); build_details('poem', POEMS, 'Poetry')
-build_stories(); build_categories(); build_search(); build_static(); build_files()
+build_stories(); build_poets(); build_categories(); build_search(); build_static(); build_files()
 print('Built %d pages. Items: %d quotes, %d poems, %d stories.%s' % (len(PAGES), len(QUOTES), len(POEMS), len(STORIES), '' if BASE else '  (set "url" in site.json for canonical/sitemap)'))

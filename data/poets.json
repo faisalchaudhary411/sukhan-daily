@@ -1,0 +1,516 @@
+[
+ {
+  "slug": "mir-taqi-mir",
+  "name": "Mir Taqi Mir",
+  "name_ur": "میر تقی میر",
+  "era": "classical",
+  "lang": "Urdu",
+  "born": "c. 1723",
+  "died": "1810",
+  "place": "Born in Agra; lived in Delhi and later Lucknow",
+  "known_as": "Khuda-e-Sukhan (\"God of Poetry\")",
+  "bio": "Mir Taqi Mir is regarded as one of the greatest masters of the Urdu ghazal. He lived through the decline of Mughal Delhi and spent his last decades in Lucknow, and the sorrow of those years colours his poetry. His plain, musical language and gift for expressing heartbreak made him a model for later poets, Ghalib among them.",
+  "themes": [
+   "love and heartbreak",
+   "melancholy and loss",
+   "the fall of Delhi",
+   "simple, musical language"
+  ],
+  "works": [
+   "Kulliyat-e-Mir (six diwans)",
+   "Nikat-ush-Shu'ara (a survey of Urdu poets)",
+   "Zikr-e-Mir (autobiography, in Persian)"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "mirza-ghalib",
+  "name": "Mirza Ghalib",
+  "name_ur": "مرزا غالب",
+  "era": "classical",
+  "lang": "Urdu & Persian",
+  "born": "1797",
+  "died": "1869",
+  "place": "Born in Agra; lived in Delhi",
+  "known_as": "Mirza Asadullah Khan Ghalib",
+  "bio": "Ghalib is the towering figure of nineteenth-century Urdu and Persian poetry, admired for philosophical depth, wit and a strikingly modern sensibility. He lived in Delhi through the 1857 uprising and the end of Mughal rule. His letters are also considered a landmark of Urdu prose.",
+  "themes": [
+   "philosophy and doubt",
+   "love and longing",
+   "irony and humour",
+   "the human condition"
+  ],
+  "works": [
+   "Diwan-e-Ghalib (Urdu)",
+   "Persian poetry collections",
+   "Khutoot-e-Ghalib (letters)",
+   "Dastanbu (diary of 1857, in Persian)"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "bahadur-shah-zafar",
+  "name": "Bahadur Shah Zafar",
+  "name_ur": "بہادر شاہ ظفر",
+  "era": "classical",
+  "lang": "Urdu",
+  "born": "1775",
+  "died": "1862",
+  "place": "Born in Delhi; died in exile in Rangoon",
+  "known_as": "Last Mughal emperor",
+  "bio": "Bahadur Shah Zafar was the last Mughal emperor and a respected Urdu poet. After the 1857 uprising he was exiled by the British to Rangoon (Yangon), where he died. His ghazals are remembered for their themes of loss, exile and longing for home.",
+  "themes": [
+   "exile and homesickness",
+   "loss and mortality",
+   "spiritual reflection"
+  ],
+  "works": [
+   "Kulliyat-e-Zafar (collected ghazals)"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "allama-iqbal",
+  "name": "Allama Iqbal",
+  "name_ur": "علامہ اقبال",
+  "era": "classical",
+  "lang": "Urdu & Persian",
+  "born": "1877",
+  "died": "1938",
+  "place": "Born in Sialkot; died in Lahore",
+  "known_as": "Shair-e-Mashriq (\"Poet of the East\"); national poet of Pakistan",
+  "bio": "Muhammad Iqbal was a poet-philosopher who wrote in Urdu and Persian and is regarded as the national poet of Pakistan. He studied in Lahore, Cambridge and Munich, and his poetry centres on selfhood (khudi), action and the awakening of the Muslim world. In his 1930 Allahabad address he put forward the idea of a separate Muslim-majority state in the north-west of India.",
+  "themes": [
+   "selfhood (khudi)",
+   "awakening and action",
+   "faith and philosophy",
+   "love of the homeland",
+   "hope for the youth"
+  ],
+  "works": [
+   "Bang-e-Dra (1924)",
+   "Bal-e-Jibril (1935)",
+   "Zarb-e-Kaleem (1936)",
+   "Asrar-e-Khudi (Persian, 1915)",
+   "Payam-e-Mashriq (Persian, 1923)",
+   "Armaghan-e-Hijaz (published 1938)",
+   "The Reconstruction of Religious Thought in Islam (lectures)"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "faiz-ahmed-faiz",
+  "name": "Faiz Ahmed Faiz",
+  "name_ur": "فیض احمد فیض",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1911",
+  "died": "1984",
+  "place": "Born in Sialkot district; died in Lahore",
+  "known_as": "Poet of love and revolution",
+  "bio": "Faiz Ahmed Faiz is one of the most celebrated Urdu poets of the twentieth century. A leading voice of the Progressive Writers' Movement, he blended the classical ghazal's tenderness with themes of social justice. He was jailed in the Rawalpindi Conspiracy Case and won the Lenin Peace Prize in 1962.",
+  "themes": [
+   "love and revolution",
+   "social justice",
+   "imprisonment and exile",
+   "hope"
+  ],
+  "works": [
+   "Naqsh-e-Faryadi",
+   "Dast-e-Saba",
+   "Zindan Nama",
+   "Dast-e-Tah-e-Sang",
+   "Sar-e-Wadi-e-Sina",
+   "Shaam-e-Shehr-e-Yaaran"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "jaun-elia",
+  "name": "Jaun Elia",
+  "name_ur": "جون ایلیا",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1931",
+  "died": "2002",
+  "place": "Born in Amroha; lived in Karachi",
+  "known_as": "The rebel of the modern ghazal",
+  "bio": "Jaun Elia is loved for his confessional, ironic and philosophical ghazals, delivered in a distinctive conversational voice. He was also a scholar of Arabic, Persian and philosophy. His poetry, much of it published late in life or after his death, has found a huge new audience among young readers.",
+  "themes": [
+   "love and separation",
+   "self-doubt",
+   "philosophy",
+   "irony and defiance"
+  ],
+  "works": [
+   "Shayad",
+   "Yaani",
+   "Goya",
+   "Lekin",
+   "Gumaan"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "ahmed-faraz",
+  "name": "Ahmed Faraz",
+  "name_ur": "احمد فراز",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1931",
+  "died": "2008",
+  "place": "Born in Kohat; died in Islamabad",
+  "known_as": "Poet of romance and resistance",
+  "bio": "Ahmed Faraz wrote ghazals and nazms that combine romantic lyricism with a voice of protest, and he is among the most widely recited Urdu poets in the Subcontinent. His accessible language and emotional directness made him popular at mushairas for decades.",
+  "themes": [
+   "romantic love",
+   "separation",
+   "protest and freedom"
+  ],
+  "works": [
+   "Tanha Tanha",
+   "Dard-e-Ashob",
+   "Nayaft",
+   "Shab Khoon"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "parveen-shakir",
+  "name": "Parveen Shakir",
+  "name_ur": "پروین شاکر",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1952",
+  "died": "1994",
+  "place": "Born in Karachi; died in Islamabad",
+  "known_as": "Pioneering voice of women's love poetry in Urdu",
+  "bio": "Parveen Shakir brought a fresh, honest woman's perspective to Urdu love poetry. Her first collection, Khushbu, made her famous at a young age and she received national honours including the Adamjee Prize and the Pride of Performance. She died in a road accident in Islamabad in 1994.",
+  "themes": [
+   "love and femininity",
+   "identity and independence",
+   "longing and heartbreak"
+  ],
+  "works": [
+   "Khushbu",
+   "Sad-barg",
+   "Khud-Kalami",
+   "Inkaar",
+   "Mah-e-Tamam"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "habib-jalib",
+  "name": "Habib Jalib",
+  "name_ur": "حبیب جالب",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1928",
+  "died": "1993",
+  "place": "Born near Hoshiarpur; lived in Lahore",
+  "known_as": "Poet of the people",
+  "bio": "Habib Jalib is remembered as a fearless poet of protest who wrote for ordinary people and challenged power under successive governments. He was imprisoned several times for his poetry, and his public recitations remain a symbol of resistance in Pakistan.",
+  "themes": [
+   "protest and justice",
+   "the common people",
+   "freedom of speech"
+  ],
+  "works": [
+   "Barg-e-Awara",
+   "Sar-e-Maqtal",
+   "Ehd-e-Sitam"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "nasir-kazmi",
+  "name": "Nasir Kazmi",
+  "name_ur": "ناصر کاظمی",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1925",
+  "died": "1972",
+  "place": "Born in Ambala; lived in Lahore",
+  "known_as": "Poet of loneliness and nostalgia",
+  "bio": "Nasir Kazmi is known for ghazals of quiet melancholy, night, memory and the longing left by Partition. His simple, flowing language and fresh imagery influenced many poets who came after him.",
+  "themes": [
+   "loneliness",
+   "nostalgia and Partition",
+   "night and nature"
+  ],
+  "works": [
+   "Barg-e-Nai",
+   "Deewan",
+   "Pehli Baarish"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "munir-niazi",
+  "name": "Munir Niazi",
+  "name_ur": "منیر نیازی",
+  "era": "modern",
+  "lang": "Urdu & Punjabi",
+  "born": "1923",
+  "died": "2006",
+  "place": "Born near Hoshiarpur; lived in Lahore",
+  "known_as": "Poet of mystery and solitude",
+  "bio": "Munir Niazi wrote in Urdu and Punjabi with a unique voice — haunting images, a sense of mystery and a feeling of being alone in a vast world. He is regarded as one of the major modern Urdu poets.",
+  "themes": [
+   "mystery and fear",
+   "loneliness",
+   "nature and memory"
+  ],
+  "works": [
+   "Tez Hawa Aur Tanha Phool",
+   "Jangal Mein Dhanak",
+   "Mah-e-Munir"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "mohsin-naqvi",
+  "name": "Mohsin Naqvi",
+  "name_ur": "محسن نقوی",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1947",
+  "died": "1996",
+  "place": "Born in Dera Ghazi Khan; lived in Lahore",
+  "known_as": "Poet of love and elegy",
+  "bio": "Mohsin Naqvi is a popular poet whose ghazals of love and pain, and religious elegies (marsiya), are widely recited. He was killed in Lahore in 1996, and his lines remain very popular on social media.",
+  "themes": [
+   "love and pain",
+   "sorrow",
+   "elegy"
+  ],
+  "works": [
+   "Azab-e-Deed",
+   "Khaima-e-Jaan",
+   "Rida-e-Khwab"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "sahir-ludhianvi",
+  "name": "Sahir Ludhianvi",
+  "name_ur": "ساحر لدھیانوی",
+  "era": "modern",
+  "lang": "Urdu",
+  "born": "1921",
+  "died": "1980",
+  "place": "Born in Ludhiana; died in Mumbai",
+  "known_as": "Poet and film lyricist",
+  "bio": "Sahir Ludhianvi was a progressive poet who also became one of the best-known lyricists of Hindi-Urdu cinema. His poetry combines tenderness with a sharp social conscience.",
+  "themes": [
+   "love and society",
+   "social criticism",
+   "disillusionment"
+  ],
+  "works": [
+   "Talkhiyan",
+   "Parchhaiyan"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "tehzeeb-hafi",
+  "name": "Tehzeeb Hafi",
+  "name_ur": "تہذیب حافی",
+  "era": "contemporary",
+  "lang": "Urdu",
+  "born": "1989",
+  "died": "",
+  "place": "Born near Taunsa Sharif, Dera Ghazi Khan; based in Lahore",
+  "known_as": "Popular new-generation ghazal poet",
+  "bio": "Tehzeeb Hafi is a contemporary Urdu poet from the Taunsa Sharif area of Dera Ghazi Khan. He studied software engineering and later Urdu literature, and writes ghazals and nazms in a style described as classical-modern. He is especially popular with young audiences and is often invited to recite at major mushairas.",
+  "themes": [
+   "love and longing",
+   "vivid imagery",
+   "modern sensibility in classical form"
+  ],
+  "works": [],
+  "rights": "copyright"
+ },
+ {
+  "slug": "ali-zaryoun",
+  "name": "Ali Zaryoun",
+  "name_ur": "علی زریون",
+  "era": "contemporary",
+  "lang": "Urdu (also Hindi, Persian, Punjabi, English)",
+  "born": "",
+  "died": "",
+  "place": "Pakistan",
+  "known_as": "Poet and lyricist",
+  "bio": "Ali Zaryoun is a contemporary poet and lyricist who writes in Urdu and in several other languages and began his poetic career in 1999. He has written lyrics for television and mentors young poets, and his work is widely shared online.",
+  "themes": [
+   "social and cultural themes",
+   "love and spirituality",
+   "contemporary life"
+  ],
+  "works": [],
+  "rights": "copyright"
+ },
+ {
+  "slug": "wasi-shah",
+  "name": "Wasi Shah",
+  "name_ur": "وسی شاہ",
+  "era": "contemporary",
+  "lang": "Urdu",
+  "born": "1976",
+  "died": "",
+  "place": "Associated with Lahore",
+  "known_as": "Ghazal poet, columnist and TV writer",
+  "bio": "Wasi Shah is a contemporary poet best known for his ghazals, and he has also worked as a playwright and columnist and appeared on television. His simple, emotional poetry is popular with a wide readership.",
+  "themes": [
+   "love and heartbreak",
+   "everyday emotion",
+   "social observation"
+  ],
+  "works": [],
+  "rights": "copyright"
+ },
+ {
+  "slug": "william-shakespeare",
+  "name": "William Shakespeare",
+  "name_ur": "ولیم شیکسپیئر",
+  "era": "english",
+  "lang": "English",
+  "born": "1564",
+  "died": "1616",
+  "place": "Born in Stratford-upon-Avon; died there",
+  "known_as": "The Bard of Avon",
+  "bio": "William Shakespeare is widely considered the greatest writer in the English language. Besides his plays, he wrote 154 sonnets that explore love, beauty, time and mortality. His work has been translated into virtually every major language, including Urdu.",
+  "themes": [
+   "love and beauty",
+   "time and mortality",
+   "jealousy and ambition",
+   "human nature"
+  ],
+  "works": [
+   "Sonnets (1609)",
+   "Venus and Adonis",
+   "The Rape of Lucrece",
+   "Hamlet, Macbeth, Othello and other plays"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "william-wordsworth",
+  "name": "William Wordsworth",
+  "name_ur": "ولیم ورڈز ورتھ",
+  "era": "english",
+  "lang": "English",
+  "born": "1770",
+  "died": "1850",
+  "place": "Born in Cockermouth; died at Rydal Mount",
+  "known_as": "Romantic poet of nature",
+  "bio": "William Wordsworth was a leading English Romantic poet who found deep meaning in nature, memory and everyday life. With Samuel Taylor Coleridge he published Lyrical Ballads in 1798, and he became Poet Laureate in 1843.",
+  "themes": [
+   "nature",
+   "memory and childhood",
+   "simple life"
+  ],
+  "works": [
+   "Lyrical Ballads (1798, with Coleridge)",
+   "The Prelude",
+   "Poems in Two Volumes"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "john-keats",
+  "name": "John Keats",
+  "name_ur": "جان کیٹس",
+  "era": "english",
+  "lang": "English",
+  "born": "1795",
+  "died": "1821",
+  "place": "Born in London; died in Rome",
+  "known_as": "Romantic poet of beauty",
+  "bio": "John Keats was an English Romantic poet who wrote some of the most admired odes in the language before dying of tuberculosis at the age of 25. His poetry is rich in sensory imagery and a love of beauty, art and transience.",
+  "themes": [
+   "beauty and art",
+   "transience and mortality",
+   "imagination"
+  ],
+  "works": [
+   "Endymion (1818)",
+   "Lamia, Isabella and The Eve of St Agnes (1820)",
+   "the great odes of 1819"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "robert-frost",
+  "name": "Robert Frost",
+  "name_ur": "رابرٹ فراسٹ",
+  "era": "english",
+  "lang": "English",
+  "born": "1874",
+  "died": "1963",
+  "place": "Born in San Francisco; died in Boston",
+  "known_as": "Poet of rural New England",
+  "bio": "Robert Frost was an American poet known for plain-spoken poems about rural life in New England that hold deeper reflections on choice, nature and human isolation. He won the Pulitzer Prize for Poetry four times.",
+  "themes": [
+   "nature and rural life",
+   "choices",
+   "solitude"
+  ],
+  "works": [
+   "A Boy's Will (1913)",
+   "North of Boston (1914)",
+   "Mountain Interval (1916)",
+   "New Hampshire (1923)"
+  ],
+  "rights": "copyright"
+ },
+ {
+  "slug": "rumi",
+  "name": "Jalaluddin Rumi",
+  "name_ur": "مولانا جلال الدین رومی",
+  "era": "world",
+  "lang": "Persian",
+  "born": "1207",
+  "died": "1273",
+  "place": "Born in the Balkh region; lived and died in Konya",
+  "known_as": "Mawlana — the Sufi master poet",
+  "bio": "Jalaluddin Rumi was a thirteenth-century Persian Sufi poet whose works on divine love, longing and spiritual transformation are read around the world. He spent most of his life in Konya (in present-day Turkey). His Masnavi is often called the Qur'an in Persian by admirers.",
+  "themes": [
+   "divine love",
+   "longing and union",
+   "Sufi spirituality"
+  ],
+  "works": [
+   "Masnavi-e-Ma'navi",
+   "Diwan-e-Shams-e-Tabrizi",
+   "Fihi Ma Fihi (discourses)"
+  ],
+  "rights": "public-domain"
+ },
+ {
+  "slug": "khalil-gibran",
+  "name": "Khalil Gibran",
+  "name_ur": "خلیل جبران",
+  "era": "world",
+  "lang": "Arabic & English",
+  "born": "1883",
+  "died": "1931",
+  "place": "Born in Bsharri, Lebanon; died in New York",
+  "known_as": "Poet and painter of The Prophet",
+  "bio": "Khalil Gibran was a Lebanese-American poet, writer and painter. His book The Prophet, a collection of poetic essays on love, work, joy and sorrow, became one of the best-selling books of the twentieth century.",
+  "themes": [
+   "love and friendship",
+   "spirituality",
+   "life and death"
+  ],
+  "works": [
+   "The Madman (1918)",
+   "The Prophet (1923)",
+   "Sand and Foam (1926)",
+   "Broken Wings (Arabic, 1912)"
+  ],
+  "rights": "public-domain"
+ }
+]

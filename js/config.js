@@ -2,7 +2,7 @@
 window.SITE = {
   "name": "Sukhan Daily",
   "nameUr": "سخن ڈیلی",
-  "url": "https://yourdomain.com",
+  "url": "https://faisalchaudhary411.github.io/sukhan-daily",
   "whatsappChannel": "",
   "contactEmail": "",
   "perPage": 24,

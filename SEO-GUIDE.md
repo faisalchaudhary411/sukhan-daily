@@ -54,3 +54,8 @@ Research method: live SERP checks for "sad poetry in urdu 2 lines", "urdu moral 
 
 ## 5. AdSense readiness checklist
 About, Contact, Privacy, Terms, Disclaimer pages exist ✔ · original content ✔ · no copied poets ✔ · fast mobile ✔. Before applying: set your real domain + contact email, have 30–50 days of traffic history, and keep the editorial policy on the About page accurate.
+
+## 6. Poets and thin-content protection (added in v7)
+- `/poets/` and `/poet/<name>/` — 22 poet profiles (biography, themes, notable books, FAQ, `Person` schema). Biographies only: **no copyrighted verses are republished**. Add verses of a poet only in admin → Poetry → *Poet* + *Source* + the rights confirmation (public-domain or permission). Poets are managed in admin → Poets.
+- **Single quote/poem pages are `noindex` by default** (`"indexItemPages": false` in `site.json`). Category, poet, story and hub pages carry the SEO weight; thin one-line pages stay out of Google's index and the sitemap but still work for sharing. Set `"indexItemPages": true` later, or tick *Let Google index this page* for individual items you have enriched.
+- Grow gradually (about 20–50 quality items/week) and watch Search Console → Pages for "Crawled – currently not indexed" before adding more.

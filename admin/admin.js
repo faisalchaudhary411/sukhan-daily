@@ -50,7 +50,7 @@
   $('#logout').addEventListener('click', function () { ssSet(SKEY, '0'); location.reload(); });
 
   /* ---- data ---- */
-  var FILES = { quotes: [], poetry: [], stories: [], categories: [], 'story-categories': [] };
+  var FILES = { quotes: [], poetry: [], stories: [], poets: [], categories: [], 'story-categories': [] };
   var DIRTY = {};
   var TAB = 'quotes', UI = { q: '', cat: '', n: 30 };
   function draftKey(n) { return 'sd_draft_' + n; }
@@ -71,10 +71,10 @@
   function resolveCat(type, v) { v = String(v).trim().toLowerCase(); var c = catList(type).find(function (x) { return x.slug === v || x.en.toLowerCase() === v || x.ur === v.trim(); }); return c ? c.slug : null; }
 
   /* ---- UI ---- */
-  var TABS = [['quotes', 'Quotes'], ['poetry', 'Poetry'], ['stories', 'Stories'], ['bulk', 'Bulk add'], ['publish', 'Publish'], ['settings', 'Settings']];
+  var TABS = [['quotes', 'Quotes'], ['poetry', 'Poetry'], ['stories', 'Stories'], ['poets', 'Poets'], ['bulk', 'Bulk add'], ['publish', 'Publish'], ['settings', 'Settings']];
   function renderTabs() { $('#tabs').innerHTML = TABS.map(function (t) { return '<button class="tab' + (t[0] === TAB ? ' on' : '') + '" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join(''); }
   $('#tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (!b) return; TAB = b.getAttribute('data-t'); UI = { q: '', cat: '', n: 30 }; render(); });
-  function render() { renderTabs(); badge(); ({ quotes: listView, poetry: listView, stories: listView, bulk: bulkView, publish: publishView, settings: settingsView })[TAB](); }
+  function render() { renderTabs(); badge(); ({ quotes: listView, poetry: listView, stories: listView, poets: poetsView, bulk: bulkView, publish: publishView, settings: settingsView })[TAB](); }
 
   function listView() {
     var type = TAB, items = FILES[type].slice().sort(function (a, b) { return (b.date || '') < (a.date || '') ? -1 : 1; });
@@ -111,6 +111,10 @@
       h += '<label>Title (Urdu)</label><input class="ur" id="f_title" value="' + esc(it ? it.title : '') + '"><label>Title (English)</label><input id="f_te" value="' + esc(it ? it.title_en : '') + '"><label>Story text (Urdu) — separate paragraphs with a blank line</label><textarea class="ur" id="f_body" rows="9">' + esc(it ? it.body.join('\n\n') : '') + '</textarea><label>Short summary (English)</label><textarea id="f_en" rows="2">' + esc(it ? it.en : '') + '</textarea><label>Moral (Urdu)</label><input class="ur" id="f_moral" value="' + esc(it ? it.moral : '') + '"><label>Moral (English)</label><input id="f_me" value="' + esc(it ? it.moral_en || '' : '') + '">';
     } else {
       h += '<label>Urdu text' + (type === 'poetry' ? ' (use a new line between the two misras)' : '') + '</label><textarea class="ur" id="f_ur" rows="' + (type === 'poetry' ? 3 : 4) + '">' + esc(it ? it.ur : '') + '</textarea><label>English meaning</label><textarea id="f_en" rows="3">' + esc(it ? it.en : '') + '</textarea>';
+      if (type === 'poetry') {
+        h += '<div class="note" style="margin-top:12px">Only add verses by a named poet if they are <b>public domain</b> or you have <b>permission</b>, and give the source. Leave Poet empty for your own original lines.</div><label>Poet (optional)</label><select id="f_poet"><option value="">— original (Sukhan Daily) —</option>' + FILES.poets.map(function (p) { return '<option value="' + esc(p.slug) + '"' + (it && it.poet === p.slug ? ' selected' : '') + '>' + esc(p.name) + '</option>'; }).join('') + '</select><label>Source (book / edition / page)</label><input id="f_src" value="' + esc(it ? it.source || '' : '') + '"><label>Source link (optional)</label><input id="f_surl" value="' + esc(it ? it.source_url || '' : '') + '"><label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="f_rc" style="width:auto"' + (it && it.rights_confirmed ? ' checked' : '') + '> I confirm this verse is public domain or I have permission to publish it</label>';
+      }
+      h += '<label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="f_idx" style="width:auto"' + (it && it.index ? ' checked' : '') + '> Let Google index this page (otherwise only category pages are indexed)</label>';
     }
     h += '<p class="err" id="ferr"></p><div style="display:flex;gap:8px"><button class="btn" id="fs">Save</button><button class="btn ghost" id="fc">Cancel</button></div>';
     overlay(h);
@@ -124,8 +128,15 @@
         else { var sl = slugify(v('f_te') || v('f_title')); while (FILES.stories.some(function (s) { return s.id === sl; })) sl += '-2'; FILES.stories.push({ id: sl, cat: v('f_cat'), title: v('f_title'), title_en: v('f_te'), body: body, en: v('f_en'), moral: v('f_moral'), moral_en: v('f_me'), date: today() }); }
       } else {
         if (!v('f_ur')) { err.textContent = 'Urdu text is required.'; return; }
-        if (it) { it.cat = v('f_cat'); it.ur = v('f_ur'); it.en = v('f_en'); }
-        else FILES[type].push({ id: nextId(type), cat: v('f_cat'), ur: v('f_ur'), en: v('f_en'), date: today() });
+        var extra = { index: $('#f_idx').checked };
+        if (type === 'poetry') {
+          extra.poet = v('f_poet'); extra.source = v('f_src'); extra.source_url = v('f_surl'); extra.rights_confirmed = $('#f_rc').checked;
+          if (extra.poet && (!extra.source || !extra.rights_confirmed)) { err.textContent = 'For a named poet, enter the source and confirm you have the right to publish it.'; return; }
+          if (!extra.poet) { delete extra.poet; delete extra.source; delete extra.source_url; delete extra.rights_confirmed; }
+        }
+        if (!extra.index) delete extra.index;
+        if (it) { it.cat = v('f_cat'); it.ur = v('f_ur'); it.en = v('f_en'); ['poet', 'source', 'source_url', 'rights_confirmed', 'index'].forEach(function (k) { delete it[k]; }); Object.keys(extra).forEach(function (k) { it[k] = extra[k]; }); }
+        else { var ni = { id: nextId(type), cat: v('f_cat'), ur: v('f_ur'), en: v('f_en'), date: today() }; Object.keys(extra).forEach(function (k) { ni[k] = extra[k]; }); FILES[type].push(ni); }
       }
       save(type); closeOv(); listView();
     };
@@ -188,6 +199,32 @@
       r.readAsText(f);
     };
   }
+
+
+  function poetsView() {
+    var h = '<div class="bar"><span style="align-self:center;color:var(--mut)">' + FILES.poets.length + ' poet profiles (biography only)</span><button class="btn" id="padd">+ Add poet</button></div>';
+    h += FILES.poets.map(function (p) { return '<div class="row"><div><b>' + esc(p.name) + '</b> <span class="u" style="display:inline">' + esc(p.name_ur) + '</span></div><div class="m"><span class="tag">' + esc(p.era) + '</span><span>' + esc(p.born || '') + (p.died ? '–' + esc(p.died) : '') + '</span><span>' + esc(p.rights) + '</span></div><div class="a"><button class="btn ghost sm" data-pedit="' + esc(p.slug) + '">Edit</button><button class="btn danger sm" data-pdel="' + esc(p.slug) + '">Delete</button></div></div>'; }).join('');
+    $('#main').innerHTML = h;
+    $('#padd').onclick = function () { poetEditor(null); };
+  }
+  function poetEditor(slug) {
+    var p = slug ? FILES.poets.find(function (x) { return x.slug === slug; }) : null; p = p || { era: 'modern', rights: 'copyright', themes: [], works: [] };
+    var sel = function (id, opts, cur) { return '<select id="' + id + '">' + opts.map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === cur ? ' selected' : '') + '>' + o[1] + '</option>'; }).join('') + '</select>'; };
+    overlay('<h1>' + (slug ? 'Edit' : 'Add') + ' poet</h1><div class="note">Write the biography in your own words. Do not paste verses here — verses go in the Poetry tab with a source.</div><div class="grid2"><div><label>Name (English)</label><input id="p_n" value="' + esc(p.name || '') + '"></div><div><label>Name (Urdu)</label><input class="ur" id="p_u" value="' + esc(p.name_ur || '') + '"></div><div><label>Born (year)</label><input id="p_b" value="' + esc(p.born || '') + '"></div><div><label>Died (year, blank if living)</label><input id="p_d" value="' + esc(p.died || '') + '"></div></div><label>Place</label><input id="p_pl" value="' + esc(p.place || '') + '"><div class="grid2"><div><label>Language(s)</label><input id="p_l" value="' + esc(p.lang || 'Urdu') + '"></div><div><label>Known as</label><input id="p_k" value="' + esc(p.known_as || '') + '"></div><div><label>Period</label>' + sel('p_e', [['classical', 'Classical Urdu'], ['modern', 'Modern Urdu'], ['contemporary', 'New-generation Urdu'], ['english', 'English'], ['world', 'World']], p.era) + '</div><div><label>Copyright status of verses</label>' + sel('p_r', [['public-domain', 'Public domain'], ['copyright', 'Copyright protected']], p.rights) + '</div></div><label>Biography (2–4 sentences)</label><textarea id="p_bio" rows="5">' + esc(p.bio || '') + '</textarea><label>Themes (comma separated)</label><input id="p_t" value="' + esc((p.themes || []).join(', ')) + '"><label>Notable works (one per line)</label><textarea id="p_w" rows="4">' + esc((p.works || []).join('\n')) + '</textarea><p class="err" id="p_err"></p><div style="display:flex;gap:8px"><button class="btn" id="p_s">Save</button><button class="btn ghost" id="p_c">Cancel</button></div>');
+    $('#p_c').onclick = closeOv;
+    $('#p_s').onclick = function () {
+      var v = function (i) { return ($('#' + i).value || '').trim(); };
+      if (!v('p_n') || !v('p_bio')) { $('#p_err').textContent = 'Name and biography are required.'; return; }
+      var o = { slug: p.slug || slugify(v('p_n')), name: v('p_n'), name_ur: v('p_u'), era: v('p_e'), lang: v('p_l'), born: v('p_b'), died: v('p_d'), place: v('p_pl'), known_as: v('p_k'), bio: v('p_bio'), themes: v('p_t').split(',').map(function (x) { return x.trim(); }).filter(Boolean), works: v('p_w').split('\n').map(function (x) { return x.trim(); }).filter(Boolean), rights: v('p_r') };
+      if (slug) { var i = FILES.poets.findIndex(function (x) { return x.slug === slug; }); FILES.poets[i] = o; } else { if (FILES.poets.some(function (x) { return x.slug === o.slug; })) { $('#p_err').textContent = 'A poet with this name already exists.'; return; } FILES.poets.push(o); }
+      save('poets'); closeOv(); poetsView();
+    };
+  }
+  $('#main').addEventListener('click', function (e) {
+    var ed = e.target.closest('[data-pedit]'), de = e.target.closest('[data-pdel]');
+    if (ed) poetEditor(ed.getAttribute('data-pedit'));
+    if (de && confirm('Delete this poet profile?')) { FILES.poets = FILES.poets.filter(function (x) { return x.slug !== de.getAttribute('data-pdel'); }); save('poets'); poetsView(); }
+  });
 
   function settingsView() {
     $('#main').innerHTML = '<div class="card"><h2>Change password</h2><p class="h">Type a new password, copy the hash, and paste it as <code>adminHash</code> in <code>site.json</code> (edit on GitHub, then commit — the site rebuilds automatically).</p><label>New password</label><input id="np" type="text" autocomplete="off"><button class="btn" style="margin-top:10px" id="mk">Generate hash</button><label>Hash</label><textarea id="nh" rows="2" readonly></textarea></div>' +

@@ -189,3 +189,16 @@ h1.page .ur{color:var(--brand);font-size:1.5rem;margin-left:6px}
 .empty a{color:var(--brand)}
 .prose .answer{margin-bottom:16px}
 .scard h3{margin:0}.scard h3 a{color:inherit}
+
+/* poets */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.pgrid{grid-template-columns:repeat(3,1fr)}}@media(min-width:960px){.pgrid{grid-template-columns:repeat(4,1fr)}}
+.pcard{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow);min-width:0}
+.pcard b{font-size:1rem}.pcard .ur{color:var(--brand);font-size:1.15rem;line-height:2}.pcard small{color:var(--muted)}
+.pcard:hover{border-color:var(--brand)}
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 6px}
+.glance div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.glance dt{font-size:.78rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px}.glance dd{margin:2px 0 0}
+.art.wide{max-width:900px}
+.attrib{margin:10px 0 0;color:var(--muted)}.attrib a{color:var(--brand);font-weight:700}
+.note-s{color:var(--muted);font-size:.88rem;margin-top:12px}
