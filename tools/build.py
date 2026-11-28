@@ -437,12 +437,12 @@ def build_static():
 <h2>How to share</h2><p>Each item can be copied, sent on WhatsApp or saved as an image. Please link back to %(n)s when you share.</p>''' % dict(n=E(NAME), u=NAME_UR, q=nq, p=npo, s=ns, c=len(CATS)))
     mail = SITE.get('contactEmail') or ''
     static_page('contact/', 'Contact Us', 'Contact %s for feedback, corrections or suggestions.' % NAME, '''
-<p>Have feedback, a correction or a request for a topic? Send us a message — it opens in your email app.</p>
-<form class="form" id="cf"><div><label for="n">Name</label><input id="n" type="text" required></div><div><label for="e">Your email</label><input id="e" type="email" required></div><div><label for="m">Message</label><textarea id="m" rows="5" required></textarea></div><button class="btn" type="submit">Send message</button></form>
+<p>Have feedback, a correction or a request for a topic? Send us a message — it comes straight to us.</p>
+<form class="form" id="cf"><div><label for="n">Name</label><input id="n" type="text" required></div><div><label for="e">Your email</label><input id="e" type="email" required></div><div><label for="m">Message</label><textarea id="m" rows="5" required></textarea></div><input type="checkbox" id="bc" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"><button class="btn" type="submit">Send message</button><p id="cs" role="status" style="margin-top:10px"></p></form>
 %s''' % ('<p>Or email us at <a href="mailto:%s">%s</a>.</p>' % (E(mail), E(mail)) if mail else ''))
     static_page('privacy/', 'Privacy Policy', 'Privacy policy of %s.' % NAME, '''
 <p><em>Last updated: %s</em></p>
-<h2>Information we collect</h2><p>%s does not require an account and does not collect personal information directly. Messages you send through the contact form are sent by your own email app.</p>
+<h2>Information we collect</h2><p>%s does not require an account and does not collect personal information directly. Messages you send through the contact form are delivered to us by the Web3Forms service, and we use them only to reply to you.</p>
 <h2>Cookies and advertising</h2><p>If we show ads (for example Google AdSense), third-party vendors may use cookies to serve ads based on your previous visits. You can opt out of personalised advertising in your Google Ads settings.</p>
 <h2>Analytics</h2><p>We may use analytics (for example Google Analytics) to understand which pages are read. No personal data is sold.</p>
 <h2>Local storage</h2><p>Your browser may store small preferences on your device. You can clear them at any time.</p>
@@ -461,7 +461,7 @@ def build_static():
 
 # ---------- machine files ----------
 def build_files():
-    cfg = {k: SITE.get(k, '') for k in ('name', 'nameUr', 'url', 'whatsappChannel', 'contactEmail', 'perPage', 'adminHash', 'adminSalt')}
+    cfg = {k: SITE.get(k, '') for k in ('name', 'nameUr', 'url', 'whatsappChannel', 'contactEmail', 'web3formsKey', 'perPage', 'adminHash', 'adminSalt')}
     wr('js/config.js', '/* GENERATED from site.json by tools/build.py — edit site.json instead. */\nwindow.SITE = %s;\n' % json.dumps(cfg, ensure_ascii=False, indent=2))
     ent = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (E(url(p)), d) for p, d in PAGES) if BASE else ''
     if BASE: wr('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ent + '</urlset>\n')

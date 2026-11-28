@@ -53,7 +53,16 @@
 
   /* contact form (mailto) */
   var cf = $('#cf');
-  if (cf) cf.addEventListener('submit', function (e) { e.preventDefault(); var to = S.contactEmail || ''; var body = 'Name: ' + $('#n').value + '\nEmail: ' + $('#e').value + '\n\n' + $('#m').value; location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Message from ' + (S.name || 'website')) + '&body=' + encodeURIComponent(body); });
+  if (cf) cf.addEventListener('submit', function (e) {
+    e.preventDefault(); var st = $('#cs'), btn = cf.querySelector('button'), say = function (m) { if (st) st.textContent = m; };
+    if ($('#bc') && $('#bc').checked) return;
+    if (!S.web3formsKey) { var to = S.contactEmail || ''; location.href = 'mailto:' + to + '?subject=' + encodeURIComponent('Message from ' + (S.name || 'website')) + '&body=' + encodeURIComponent('Name: ' + $('#n').value + '\nEmail: ' + $('#e').value + '\n\n' + $('#m').value); return; }
+    btn.disabled = true; say('Sending…');
+    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ access_key: S.web3formsKey, subject: 'Message from ' + (S.name || 'website'), from_name: S.name || 'website', name: $('#n').value, email: $('#e').value, message: $('#m').value }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.success) { say('Thank you! Your message has been sent.'); cf.reset(); } else { say('Could not send. ' + ((d && d.message) || 'Please try again.')); } btn.disabled = false; })
+      .catch(function () { say('Network error. Please try again.'); btn.disabled = false; });
+  });
 
   /* daily poem on the home page */
   var feat = $('#feat');
