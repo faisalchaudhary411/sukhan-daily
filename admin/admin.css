@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 :root{--bg:#f4f1ea;--s:#fff;--ink:#1c2230;--mut:#626a7a;--line:#e3dccb;--brand:#0f766e;--brand-d:#0b5d57;--danger:#b91c1c;--chip:#efe9da;--ur:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif}
 @media(prefers-color-scheme:dark){:root{--bg:#11151c;--s:#1a2029;--ink:#eef0f4;--mut:#9aa3b2;--line:#2a3340;--chip:#232b37}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
