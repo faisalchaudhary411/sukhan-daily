@@ -4,384 +4,1111 @@
   "cat": "yaad",
   "ur": "تری یاد جب بھی دل میں اتر آتی ہے\nمری ہر خوشی کی گھڑی ٹھہر جاتی ہے",
   "en": "When your memory descends into my heart, every happy hour of mine stands still.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "when-your-memory-descends-into-my-heart-every-happy-hour"
  },
  {
   "id": "p002",
   "cat": "barish",
   "ur": "بادل برسے تو دل بھی بھیگ گیا\nپرانا کوئی غم پھر سے جاگ گیا",
   "en": "The clouds rained and the heart got drenched; some old sorrow woke again.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "the-clouds-rained-and-the-heart-got-drenched-some-old"
  },
  {
   "id": "p003",
   "cat": "tanhai",
   "ur": "بھری محفل میں تنہا ہو گئے ہم\nہنستے ہنستے خود میں گم ہو گئے ہم",
   "en": "In a crowded gathering we became alone; laughing, we got lost within ourselves.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "in-a-crowded-gathering-we-became-alone-laughing-we-got"
  },
  {
   "id": "p004",
   "cat": "mohabbat",
   "ur": "محبت کا سفر آسان کب تھا\nہر اک رستہ یہاں انجان کب تھا",
   "en": "When was the journey of love ever easy? When was every road here ever known?",
-  "date": "2026-11-26"
+  "date": "2026-11-27",
+  "slug": "when-was-the-journey-of-love-ever-easy-when-was-every-road"
  },
  {
   "id": "p005",
   "cat": "sad",
   "ur": "دل ٹوٹا تو آواز نہ آئی\nدرد اٹھا تو آنکھ بھر آئی",
   "en": "The heart broke without a sound; when pain rose, the eyes filled.",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "slug": "the-heart-broke-without-a-sound-when-pain-rose-the-eyes"
  },
  {
   "id": "p006",
   "cat": "dosti",
   "ur": "دوستی وہ ہے جو دکھ میں ساتھ رہے\nہاتھ میں ہاتھ ہو اور بات رہے",
   "en": "Friendship is what stays through sorrow — hand in hand, and talk going on.",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "slug": "friendship-is-what-stays-through-sorrow-hand-in-hand-and"
  },
  {
   "id": "p007",
   "cat": "maa-baap",
   "ur": "ماں کی دعا سے ہر مشکل آساں ہوئی\nماں کے آنچل میں ہر دکھ کی دوا ہوئی",
   "en": "By a mother's prayer every hardship became easy; in her scarf lay the cure of every pain.",
-  "date": "2026-11-25"
+  "date": "2026-11-26",
+  "slug": "by-a-mother-s-prayer-every-hardship-became-easy-in-her"
  },
  {
   "id": "p008",
-  "cat": "zindagi",
-  "ur": "زندگی اک سفر ہے چلتے رہو\nہر قدم پر نیا ہنر سیکھتے رہو",
-  "en": "Life is a journey; keep walking, learning a new skill with every step.",
-  "date": "2026-11-25"
+  "cat": "behan-bhai",
+  "ur": "بہن کی دعا بھائی کی ڈھال ہے\nبھائی کی محبت بہن کا کمال ہے",
+  "en": "A sister's prayer is a brother's shield; a brother's love is a sister's pride.",
+  "date": "2026-11-26",
+  "slug": "a-sister-s-prayer-is-a-brother-s-shield-a-brother-s-love"
  },
  {
   "id": "p009",
-  "cat": "islamic",
-  "ur": "ہر مشکل میں تیرا ہی سہارا ہے مولا\nتو ہی میرا آخری کنارا ہے مولا",
-  "en": "In every hardship, You alone are my support, O Lord; You are my final shore.",
-  "date": "2026-11-25"
+  "cat": "zindagi",
+  "ur": "زندگی اک سفر ہے چلتے رہو\nہر قدم پر نیا ہنر سیکھتے رہو",
+  "en": "Life is a journey; keep walking, learning a new skill with every step.",
+  "date": "2026-11-25",
+  "slug": "life-is-a-journey-keep-walking-learning-a-new-skill-with"
  },
  {
   "id": "p010",
-  "cat": "motivational",
-  "ur": "ہوا سے لڑ کے چراغ جلتا رہا\nاندھیری رات میں راستہ دکھاتا رہا",
-  "en": "Fighting the wind, the lamp kept burning, showing the way through the dark night.",
-  "date": "2026-11-24"
+  "cat": "islamic",
+  "ur": "ہر مشکل میں تیرا ہی سہارا ہے مولا\nتو ہی میرا آخری کنارا ہے مولا",
+  "en": "In every hardship, You alone are my support, O Lord; You are my final shore.",
+  "date": "2026-11-25",
+  "slug": "in-every-hardship-you-alone-are-my-support-o-lord-you-are"
  },
  {
   "id": "p011",
-  "cat": "waqt",
-  "ur": "وقت کی دھول میں چہرے کھو گئے\nجو اپنے تھے وہ غیر ہو گئے",
-  "en": "Faces were lost in the dust of time; those who were ours became strangers.",
-  "date": "2026-11-24"
+  "cat": "motivational",
+  "ur": "ہوا سے لڑ کے چراغ جلتا رہا\nاندھیری رات میں راستہ دکھاتا رہا",
+  "en": "Fighting the wind, the lamp kept burning, showing the way through the dark night.",
+  "date": "2026-11-25",
+  "slug": "fighting-the-wind-the-lamp-kept-burning-showing-the-way"
  },
  {
   "id": "p012",
-  "cat": "yaad",
-  "ur": "کتاب کھولی تو سوکھا ہوا گلاب ملا\nگئے دنوں کا وہی پھر سے اک حساب ملا",
-  "en": "Opening a book I found a dried rose — and the old account of bygone days came back.",
-  "date": "2026-11-24"
+  "cat": "waqt",
+  "ur": "وقت کی دھول میں چہرے کھو گئے\nجو اپنے تھے وہ غیر ہو گئے",
+  "en": "Faces were lost in the dust of time; those who were ours became strangers.",
+  "date": "2026-11-25",
+  "slug": "faces-were-lost-in-the-dust-of-time-those-who-were-ours"
  },
  {
   "id": "p013",
-  "cat": "barish",
-  "ur": "بارش میں بھیگنے کا بہانہ مل گیا\nآنسوؤں کو چھپانے کا ٹھکانہ مل گیا",
-  "en": "Rain gave me an excuse to get soaked, and a place to hide my tears.",
-  "date": "2026-11-23"
+  "cat": "sabr",
+  "ur": "صبر کر اے دل کہ ہر شب کی سحر ہوتی ہے\nہر اندھیرے کے بعد روشنی ہوتی ہے",
+  "en": "Be patient, O heart — every night has a dawn; after every darkness comes light.",
+  "date": "2026-11-24",
+  "slug": "be-patient-o-heart-every-night-has-a-dawn-after-every"
  },
  {
   "id": "p014",
-  "cat": "tanhai",
-  "ur": "تنہائی نے مجھ کو خود سے ملا دیا\nہر اک جھوٹے رشتے کا پردہ ہٹا دیا",
-  "en": "Solitude introduced me to myself and lifted the veil off every false relation.",
-  "date": "2026-11-23"
+  "cat": "shukar",
+  "ur": "شکر ہے مولا جو بھی تو نے دیا\nہر نعمت کا ہم نے شکر کیا",
+  "en": "Thanks, O Lord, for all You gave; for every blessing we gave thanks.",
+  "date": "2026-11-24",
+  "slug": "thanks-o-lord-for-all-you-gave-for-every-blessing-we-gave"
  },
  {
   "id": "p015",
-  "cat": "mohabbat",
-  "ur": "تری چاہت نے مجھ کو سنوار دیا\nمیرے ہر خواب کو نکھار دیا",
-  "en": "Your love refined me and polished every dream of mine.",
-  "date": "2026-11-23"
+  "cat": "ilm",
+  "ur": "علم کی روشنی سے دل روشن رہتے ہیں\nجاہلوں کے گھر اندھیرے رہتے ہیں",
+  "en": "Hearts remain bright with the light of knowledge; the homes of the ignorant stay dark.",
+  "date": "2026-11-24",
+  "slug": "hearts-remain-bright-with-the-light-of-knowledge-the-homes"
  },
  {
   "id": "p016",
-  "cat": "sad",
-  "ur": "ہنس کے سہہ لیتے ہیں ہر غم کو ہم\nآنکھ نم ہو تو بھی چپ رہتے ہیں ہم",
-  "en": "We bear every grief with a smile; even with wet eyes, we stay silent.",
-  "date": "2026-11-22"
+  "cat": "yaad",
+  "ur": "کتاب کھولی تو سوکھا ہوا گلاب ملا\nگئے دنوں کا وہی پھر سے اک حساب ملا",
+  "en": "Opening a book I found a dried rose — and the old account of bygone days came back.",
+  "date": "2026-11-24",
+  "slug": "opening-a-book-i-found-a-dried-rose-and-the-old-account-of"
  },
  {
   "id": "p017",
-  "cat": "dosti",
-  "ur": "تمہاری دوستی نے مجھ کو سنبھالا ہے\nاندھیری رات میں جیسے اجالا ہے",
-  "en": "Your friendship has held me up, like light in a dark night.",
-  "date": "2026-11-22"
+  "cat": "barish",
+  "ur": "بارش میں بھیگنے کا بہانہ مل گیا\nآنسوؤں کو چھپانے کا ٹھکانہ مل گیا",
+  "en": "Rain gave me an excuse to get soaked, and a place to hide my tears.",
+  "date": "2026-11-23",
+  "slug": "rain-gave-me-an-excuse-to-get-soaked-and-a-place-to-hide"
  },
  {
   "id": "p018",
-  "cat": "maa-baap",
-  "ur": "باپ کے سائے میں دھوپ بھی چھاؤں تھی\nباپ کے دم سے ہر خوشی میرے گاؤں تھی",
-  "en": "In my father's shade even the sun was shade; because of him every joy lived in my village.",
-  "date": "2026-11-22"
+  "cat": "tanhai",
+  "ur": "تنہائی نے مجھ کو خود سے ملا دیا\nہر اک جھوٹے رشتے کا پردہ ہٹا دیا",
+  "en": "Solitude introduced me to myself and lifted the veil off every false relation.",
+  "date": "2026-11-23",
+  "slug": "solitude-introduced-me-to-myself-and-lifted-the-veil-off"
  },
  {
   "id": "p019",
-  "cat": "zindagi",
-  "ur": "کبھی دھوپ ہے کبھی چھاؤں ہے زندگی\nکبھی شہر ہے کبھی گاؤں ہے زندگی",
-  "en": "Sometimes sun, sometimes shade is life; sometimes city, sometimes village is life.",
-  "date": "2026-11-21"
+  "cat": "mohabbat",
+  "ur": "تری چاہت نے مجھ کو سنوار دیا\nمیرے ہر خواب کو نکھار دیا",
+  "en": "Your love refined me and polished every dream of mine.",
+  "date": "2026-11-23",
+  "slug": "your-love-refined-me-and-polished-every-dream-of-mine"
  },
  {
   "id": "p020",
-  "cat": "islamic",
-  "ur": "دل کو سکوں ملتا ہے تیرے ذکر سے\nہر اندھیرا مٹتا ہے تیرے ذکر سے",
-  "en": "The heart finds peace through Your remembrance; every darkness fades through Your remembrance.",
-  "date": "2026-11-21"
+  "cat": "sad",
+  "ur": "ہنس کے سہہ لیتے ہیں ہر غم کو ہم\nآنکھ نم ہو تو بھی چپ رہتے ہیں ہم",
+  "en": "We bear every grief with a smile; even with wet eyes, we stay silent.",
+  "date": "2026-11-23",
+  "slug": "we-bear-every-grief-with-a-smile-even-with-wet-eyes-we"
  },
  {
   "id": "p021",
-  "cat": "motivational",
-  "ur": "مشکلوں سے نہ ڈر اے مسافر دل\nہر اندھیرے کے بعد ہے منزل",
-  "en": "Don't fear hardships, O traveller heart — after every darkness lies the destination.",
-  "date": "2026-11-21"
+  "cat": "dosti",
+  "ur": "تمہاری دوستی نے مجھ کو سنبھالا ہے\nاندھیری رات میں جیسے اجالا ہے",
+  "en": "Your friendship has held me up, like light in a dark night.",
+  "date": "2026-11-22",
+  "slug": "your-friendship-has-held-me-up-like-light-in-a-dark-night"
  },
  {
   "id": "p022",
-  "cat": "waqt",
-  "ur": "وقت نے کیسا ستم ڈھایا ہے\nجو اپنا تھا وہی پرایا ہے",
-  "en": "What cruelty time has wrought — the one who was mine is now another's.",
-  "date": "2026-11-20"
+  "cat": "maa-baap",
+  "ur": "باپ کے سائے میں دھوپ بھی چھاؤں تھی\nباپ کے دم سے ہر خوشی میرے گاؤں تھی",
+  "en": "In my father's shade even the sun was shade; because of him every joy lived in my village.",
+  "date": "2026-11-22",
+  "slug": "in-my-father-s-shade-even-the-sun-was-shade-because-of-him"
  },
  {
   "id": "p023",
-  "cat": "yaad",
-  "ur": "نہ وہ ملا نہ ہی اس کا کوئی پیغام آیا\nمگر یادوں کا قافلہ ہر شام آیا",
-  "en": "Neither he came nor any message of his — yet the caravan of memories arrived each evening.",
-  "date": "2026-11-20"
+  "cat": "behan-bhai",
+  "ur": "بھائی بہن کا رشتہ سب سے پیارا ہے\nہر دکھ سکھ میں بس یہی سہارا ہے",
+  "en": "The sibling bond is the dearest; in every joy and grief this is the support.",
+  "date": "2026-11-22",
+  "slug": "the-sibling-bond-is-the-dearest-in-every-joy-and-grief"
  },
  {
   "id": "p024",
-  "cat": "barish",
-  "ur": "کھڑکی پہ بوندیں رات بھر گاتی رہیں\nتیری کہانی مجھ کو سناتی رہیں",
-  "en": "All night the raindrops sang on my window, telling me your story.",
-  "date": "2026-11-20"
+  "cat": "zindagi",
+  "ur": "کبھی دھوپ ہے کبھی چھاؤں ہے زندگی\nکبھی شہر ہے کبھی گاؤں ہے زندگی",
+  "en": "Sometimes sun, sometimes shade is life; sometimes city, sometimes village is life.",
+  "date": "2026-11-22",
+  "slug": "sometimes-sun-sometimes-shade-is-life-sometimes-city"
  },
  {
   "id": "p025",
-  "cat": "tanhai",
-  "ur": "رات بھر ہم نے باتیں کیں چاند کے ساتھ\nاپنی تنہائی بانٹی ہے چاند کے ساتھ",
-  "en": "All night we talked with the moon, and shared our loneliness with the moon.",
-  "date": "2026-11-19"
+  "cat": "islamic",
+  "ur": "دل کو سکوں ملتا ہے تیرے ذکر سے\nہر اندھیرا مٹتا ہے تیرے ذکر سے",
+  "en": "The heart finds peace through Your remembrance; every darkness fades through Your remembrance.",
+  "date": "2026-11-21",
+  "slug": "the-heart-finds-peace-through-your-remembrance-every"
  },
  {
   "id": "p026",
-  "cat": "mohabbat",
-  "ur": "دل نے چپکے سے ایک نام لیا\nاور سب کچھ اسی کے نام کیا",
-  "en": "The heart quietly took a name, and gave everything away in that name.",
-  "date": "2026-11-19"
+  "cat": "motivational",
+  "ur": "مشکلوں سے نہ ڈر اے مسافر دل\nہر اندھیرے کے بعد ہے منزل",
+  "en": "Don't fear hardships, O traveller heart — after every darkness lies the destination.",
+  "date": "2026-11-21",
+  "slug": "don-t-fear-hardships-o-traveller-heart-after-every"
  },
  {
   "id": "p027",
-  "cat": "sad",
-  "ur": "اپنوں کے دیے زخم کا کیا ذکر کریں\nغیروں سے شکایت کا کیا فکر کریں",
-  "en": "What to say of wounds given by our own — why worry about complaints against strangers?",
-  "date": "2026-11-19"
+  "cat": "waqt",
+  "ur": "وقت نے کیسا ستم ڈھایا ہے\nجو اپنا تھا وہی پرایا ہے",
+  "en": "What cruelty time has wrought — the one who was mine is now another's.",
+  "date": "2026-11-21",
+  "slug": "what-cruelty-time-has-wrought-the-one-who-was-mine-is-now"
  },
  {
   "id": "p028",
-  "cat": "dosti",
-  "ur": "نہ کوئی غرض نہ کوئی حساب رکھا\nدوست کو دل میں بے حساب رکھا",
-  "en": "No motive, no accounting — I held my friend in my heart beyond measure.",
-  "date": "2026-11-18"
+  "cat": "sabr",
+  "ur": "صبر کا پھل میٹھا ہوتا ہے دوستو\nدیر سے سہی مگر ملتا ہے دوستو",
+  "en": "The fruit of patience is sweet, friends; late perhaps, but it comes.",
+  "date": "2026-11-21",
+  "slug": "the-fruit-of-patience-is-sweet-friends-late-perhaps-but-it"
  },
  {
   "id": "p029",
-  "cat": "maa-baap",
-  "ur": "ماں باپ کے قدموں میں جنت کے نشاں ہیں\nان کی دعاؤں میں ہی سب راحتیں نہاں ہیں",
-  "en": "At parents' feet are traces of paradise; in their prayers all comforts lie hidden.",
-  "date": "2026-11-18"
+  "cat": "shukar",
+  "ur": "نعمتیں گنتے ہیں تو گنتی نہیں آتی\nشکر کرتے ہیں تو آنکھ بھر آتی ہے",
+  "en": "Counting blessings, the count never ends; giving thanks, the eyes fill.",
+  "date": "2026-11-20",
+  "slug": "counting-blessings-the-count-never-ends-giving-thanks-the"
  },
  {
   "id": "p030",
-  "cat": "zindagi",
-  "ur": "جو ملا اس پہ شکر کرتے رہو\nجو نہ ملا اس پہ صبر کرتے رہو",
-  "en": "Be thankful for what you got; be patient about what you didn't.",
-  "date": "2026-11-18"
+  "cat": "ilm",
+  "ur": "کتابوں سے جو دوستی کر لے\nوہ زمانے کو روشن کر لے",
+  "en": "One who befriends books can illuminate the world.",
+  "date": "2026-11-20",
+  "slug": "one-who-befriends-books-can-illuminate-the-world"
  },
  {
   "id": "p031",
-  "cat": "islamic",
-  "ur": "سجدے میں جو سکون ملا ہے مجھ کو\nدنیا کے در پر وہ کہاں ملا ہے مجھ کو",
-  "en": "The calm I found in sajdah — where did I ever find it at the doors of the world?",
-  "date": "2026-11-17"
+  "cat": "yaad",
+  "ur": "نہ وہ ملا نہ ہی اس کا کوئی پیغام آیا\nمگر یادوں کا قافلہ ہر شام آیا",
+  "en": "Neither he came nor any message of his — yet the caravan of memories arrived each evening.",
+  "date": "2026-11-20",
+  "slug": "neither-he-came-nor-any-message-of-his-yet-the-caravan-of"
  },
  {
   "id": "p032",
-  "cat": "motivational",
-  "ur": "حوصلہ رکھ کہ وقت بدلتا ہے\nہر اندھیرا سحر میں ڈھلتا ہے",
-  "en": "Keep courage, for time changes; every darkness melts into dawn.",
-  "date": "2026-11-17"
+  "cat": "barish",
+  "ur": "کھڑکی پہ بوندیں رات بھر گاتی رہیں\nتیری کہانی مجھ کو سناتی رہیں",
+  "en": "All night the raindrops sang on my window, telling me your story.",
+  "date": "2026-11-20",
+  "slug": "all-night-the-raindrops-sang-on-my-window-telling-me-your"
  },
  {
   "id": "p033",
-  "cat": "waqt",
-  "ur": "یہ وقت بھی گزر جائے گا ایک دن\nہر غم کا نشاں مٹ جائے گا ایک دن",
-  "en": "This time too will pass one day; every trace of grief will fade one day.",
-  "date": "2026-11-17"
+  "cat": "tanhai",
+  "ur": "رات بھر ہم نے باتیں کیں چاند کے ساتھ\nاپنی تنہائی بانٹی ہے چاند کے ساتھ",
+  "en": "All night we talked with the moon, and shared our loneliness with the moon.",
+  "date": "2026-11-19",
+  "slug": "all-night-we-talked-with-the-moon-and-shared-our"
  },
  {
   "id": "p034",
-  "cat": "yaad",
-  "ur": "بھولنے کا ہنر ہم کو آیا ہی نہیں\nاس کا چہرہ نظر سے ہٹایا ہی نہیں",
-  "en": "I never learned the art of forgetting; I never moved his face from my sight.",
-  "date": "2026-11-16"
+  "cat": "mohabbat",
+  "ur": "دل نے چپکے سے ایک نام لیا\nاور سب کچھ اسی کے نام کیا",
+  "en": "The heart quietly took a name, and gave everything away in that name.",
+  "date": "2026-11-19",
+  "slug": "the-heart-quietly-took-a-name-and-gave-everything-away-in"
  },
  {
   "id": "p035",
-  "cat": "barish",
-  "ur": "مٹی کی خوشبو نے پھر ماضی جگا دیا\nبرسات نے ہر زخم کو ہرا دیا",
-  "en": "The scent of wet earth woke the past; the monsoon turned every wound green.",
-  "date": "2026-11-16"
+  "cat": "sad",
+  "ur": "اپنوں کے دیے زخم کا کیا ذکر کریں\nغیروں سے شکایت کا کیا فکر کریں",
+  "en": "What to say of wounds given by our own — why worry about complaints against strangers?",
+  "date": "2026-11-19",
+  "slug": "what-to-say-of-wounds-given-by-our-own-why-worry-about"
  },
  {
   "id": "p036",
-  "cat": "tanhai",
-  "ur": "خاموشیاں بھی اب مجھ سے باتیں کرتی ہیں\nتنہائیاں دل میں بسیرا کرتی ہیں",
-  "en": "Even silences now talk to me; loneliness has made its nest in my heart.",
-  "date": "2026-11-16"
+  "cat": "dosti",
+  "ur": "نہ کوئی غرض نہ کوئی حساب رکھا\nدوست کو دل میں بے حساب رکھا",
+  "en": "No motive, no accounting — I held my friend in my heart beyond measure.",
+  "date": "2026-11-19",
+  "slug": "no-motive-no-accounting-i-held-my-friend-in-my-heart"
  },
  {
   "id": "p037",
-  "cat": "mohabbat",
-  "ur": "نہ کوئی شکوہ نہ کوئی گلہ رکھا\nبس تری یاد کو دل میں سجا رکھا",
-  "en": "I kept no complaint, no grievance — only your memory adorned in my heart.",
-  "date": "2026-11-15"
+  "cat": "maa-baap",
+  "ur": "ماں باپ کے قدموں میں جنت کے نشاں ہیں\nان کی دعاؤں میں ہی سب راحتیں نہاں ہیں",
+  "en": "At parents' feet are traces of paradise; in their prayers all comforts lie hidden.",
+  "date": "2026-11-18",
+  "slug": "at-parents-feet-are-traces-of-paradise-in-their-prayers"
  },
  {
   "id": "p038",
-  "cat": "sad",
-  "ur": "رات روتی رہی میں جاگتا رہا\nدرد کا ہر لمحہ بس سہتا رہا",
-  "en": "The night wept while I stayed awake, enduring each moment of pain.",
-  "date": "2026-11-15"
+  "cat": "behan-bhai",
+  "ur": "بچپن کی وہ لڑائی یاد آتی ہے\nبہن بھائی کی ہنسی یاد آتی ہے",
+  "en": "Those childhood quarrels are remembered; siblings' laughter is remembered.",
+  "date": "2026-11-18",
+  "slug": "those-childhood-quarrels-are-remembered-siblings-laughter"
  },
  {
   "id": "p039",
-  "cat": "dosti",
-  "ur": "دوست مل جائے تو غم آدھا ہے\nہر مصیبت میں ساتھ کا وعدہ ہے",
-  "en": "With a friend found, grief is halved; there is a promise of company in every trouble.",
-  "date": "2026-11-15"
+  "cat": "zindagi",
+  "ur": "جو ملا اس پہ شکر کرتے رہو\nجو نہ ملا اس پہ صبر کرتے رہو",
+  "en": "Be thankful for what you got; be patient about what you didn't.",
+  "date": "2026-11-18",
+  "slug": "be-thankful-for-what-you-got-be-patient-about-what-you"
  },
  {
   "id": "p040",
-  "cat": "maa-baap",
-  "ur": "گھر کی رونق ہے ماں کی مسکراہٹ سے\nگھر کی عظمت ہے باپ کی آہٹ سے",
-  "en": "A home's glow is a mother's smile; its dignity is a father's footstep.",
-  "date": "2026-11-14"
+  "cat": "islamic",
+  "ur": "سجدے میں جو سکون ملا ہے مجھ کو\nدنیا کے در پر وہ کہاں ملا ہے مجھ کو",
+  "en": "The calm I found in sajdah — where did I ever find it at the doors of the world?",
+  "date": "2026-11-18",
+  "slug": "the-calm-i-found-in-sajdah-where-did-i-ever-find-it-at-the"
  },
  {
   "id": "p041",
-  "cat": "zindagi",
-  "ur": "زندگی نے ہر موڑ پر سکھایا مجھے\nگرتے گرتے بھی چلنا آیا مجھے",
-  "en": "Life taught me at every turn — even while falling, I learned to walk.",
-  "date": "2026-11-14"
+  "cat": "motivational",
+  "ur": "حوصلہ رکھ کہ وقت بدلتا ہے\nہر اندھیرا سحر میں ڈھلتا ہے",
+  "en": "Keep courage, for time changes; every darkness melts into dawn.",
+  "date": "2026-11-17",
+  "slug": "keep-courage-for-time-changes-every-darkness-melts-into"
  },
  {
   "id": "p042",
-  "cat": "islamic",
-  "ur": "دعا کے ہاتھ جب اٹھتے ہیں تیری بارگاہ میں\nہر حاجت پوری ہوتی ہے اسی پناہ میں",
-  "en": "When hands rise in dua in Your court, every need is fulfilled in that refuge.",
-  "date": "2026-11-14"
+  "cat": "waqt",
+  "ur": "یہ وقت بھی گزر جائے گا ایک دن\nہر غم کا نشاں مٹ جائے گا ایک دن",
+  "en": "This time too will pass one day; every trace of grief will fade one day.",
+  "date": "2026-11-17",
+  "slug": "this-time-too-will-pass-one-day-every-trace-of-grief-will"
  },
  {
   "id": "p043",
-  "cat": "motivational",
-  "ur": "خود پہ یقین ہو تو راستے بنتے ہیں\nہمت سے کانٹے بھی پھول بنتے ہیں",
-  "en": "With self-belief, roads appear; with courage, even thorns turn to flowers.",
-  "date": "2026-11-13"
+  "cat": "sabr",
+  "ur": "جس نے صبر کیا اس نے سب پایا\nبے صبرا ہمیشہ خالی ہاتھ آیا",
+  "en": "One who was patient gained all; the impatient always came away empty-handed.",
+  "date": "2026-11-17",
+  "slug": "one-who-was-patient-gained-all-the-impatient-always-came"
  },
  {
   "id": "p044",
-  "cat": "waqt",
-  "ur": "گھڑی کی سوئی کہتی ہے رک نہ جانا\nوقت کے ساتھ ہی چلتے جانا",
-  "en": "The clock's hand says: don't stop — keep moving with time.",
-  "date": "2026-11-13"
+  "cat": "shukar",
+  "ur": "جو بھی ہے رب کا کرم ہے دوستو\nشکر کرنا ہی عبادت ہے دوستو",
+  "en": "Whatever exists is the Lord's grace; giving thanks is worship.",
+  "date": "2026-11-17",
+  "slug": "whatever-exists-is-the-lord-s-grace-giving-thanks-is"
  },
  {
   "id": "p045",
-  "cat": "yaad",
-  "ur": "ایک خوشبو سی یاد کی آئی\nاور پھر رات بھر نہ نیند آئی",
-  "en": "A fragrance of memory drifted in, and then sleep never came all night.",
-  "date": "2026-11-13"
+  "cat": "ilm",
+  "ur": "علم والا ہی عزت پاتا ہے\nجاہل ٹھوکریں کھاتا ہے",
+  "en": "The knowledgeable gain respect; the ignorant stumble.",
+  "date": "2026-11-16",
+  "slug": "the-knowledgeable-gain-respect-the-ignorant-stumble"
  },
  {
   "id": "p046",
-  "cat": "barish",
-  "ur": "چائے کی بھاپ اور بارش کا سماں\nیاد کرتا ہے دل کسی کو یہاں",
-  "en": "Steam of tea and a rainy scene — here the heart is remembering someone.",
-  "date": "2026-11-12"
+  "cat": "yaad",
+  "ur": "بھولنے کا ہنر ہم کو آیا ہی نہیں\nاس کا چہرہ نظر سے ہٹایا ہی نہیں",
+  "en": "I never learned the art of forgetting; I never moved his face from my sight.",
+  "date": "2026-11-16",
+  "slug": "i-never-learned-the-art-of-forgetting-i-never-moved-his"
  },
  {
   "id": "p047",
-  "cat": "tanhai",
-  "ur": "اکیلا ہوں مگر کمزور نہیں ہوں میں\nٹوٹ کر بھی بے نور نہیں ہوں میں",
-  "en": "I am alone, but I am not weak; even broken, I am not without light.",
-  "date": "2026-11-12"
+  "cat": "barish",
+  "ur": "مٹی کی خوشبو نے پھر ماضی جگا دیا\nبرسات نے ہر زخم کو ہرا دیا",
+  "en": "The scent of wet earth woke the past; the monsoon turned every wound green.",
+  "date": "2026-11-16",
+  "slug": "the-scent-of-wet-earth-woke-the-past-the-monsoon-turned"
  },
  {
   "id": "p048",
-  "cat": "mohabbat",
-  "ur": "محبت میں ضروری ہے وفا کرنا\nکسی کے واسطے خود کو فنا کرنا",
-  "en": "In love, loyalty is essential — to dissolve yourself for someone.",
-  "date": "2026-11-12"
+  "cat": "tanhai",
+  "ur": "خاموشیاں بھی اب مجھ سے باتیں کرتی ہیں\nتنہائیاں دل میں بسیرا کرتی ہیں",
+  "en": "Even silences now talk to me; loneliness has made its nest in my heart.",
+  "date": "2026-11-16",
+  "slug": "even-silences-now-talk-to-me-loneliness-has-made-its-nest"
  },
  {
   "id": "p049",
-  "cat": "sad",
-  "ur": "زخم ایسا ملا جو دکھا نہ سکا\nدرد ایسا ملا جو بتا نہ سکا",
-  "en": "I got a wound I couldn't show, a pain I couldn't tell.",
-  "date": "2026-11-11"
+  "cat": "mohabbat",
+  "ur": "نہ کوئی شکوہ نہ کوئی گلہ رکھا\nبس تری یاد کو دل میں سجا رکھا",
+  "en": "I kept no complaint, no grievance — only your memory adorned in my heart.",
+  "date": "2026-11-15",
+  "slug": "i-kept-no-complaint-no-grievance-only-your-memory-adorned"
  },
  {
   "id": "p050",
-  "cat": "dosti",
-  "ur": "سچے دوست کی پہچان یہی ہے\nمشکل میں ساتھ ہو، پہچان یہی ہے",
-  "en": "This is how you know a true friend: he stands by you in difficulty.",
-  "date": "2026-11-11"
+  "cat": "sad",
+  "ur": "رات روتی رہی میں جاگتا رہا\nدرد کا ہر لمحہ بس سہتا رہا",
+  "en": "The night wept while I stayed awake, enduring each moment of pain.",
+  "date": "2026-11-15",
+  "slug": "the-night-wept-while-i-stayed-awake-enduring-each-moment"
  },
  {
   "id": "p051",
-  "cat": "maa-baap",
-  "ur": "جو ماں کو رلائے وہ خوش نہ رہے گا کبھی\nجو دعا لے لے وہ ناکام نہ رہے گا کبھی",
-  "en": "One who makes his mother cry will never be happy; one who earns her prayer will never fail.",
-  "date": "2026-11-11"
+  "cat": "dosti",
+  "ur": "دوست مل جائے تو غم آدھا ہے\nہر مصیبت میں ساتھ کا وعدہ ہے",
+  "en": "With a friend found, grief is halved; there is a promise of company in every trouble.",
+  "date": "2026-11-15",
+  "slug": "with-a-friend-found-grief-is-halved-there-is-a-promise-of"
  },
  {
   "id": "p052",
-  "cat": "zindagi",
-  "ur": "ہر صبح نئی امید لے کر آتی ہے\nہر شام کوئی سبق دے کر جاتی ہے",
-  "en": "Every morning brings a new hope; every evening leaves a lesson.",
-  "date": "2026-11-10"
+  "cat": "maa-baap",
+  "ur": "گھر کی رونق ہے ماں کی مسکراہٹ سے\nگھر کی عظمت ہے باپ کی آہٹ سے",
+  "en": "A home's glow is a mother's smile; its dignity is a father's footstep.",
+  "date": "2026-11-15",
+  "slug": "a-home-s-glow-is-a-mother-s-smile-its-dignity-is-a-father"
  },
  {
   "id": "p053",
-  "cat": "islamic",
-  "ur": "توبہ کا در کھلا ہے لوٹ آؤ\nرحمتِ رب کے سائے میں آ جاؤ",
-  "en": "The door of repentance is open — return, come into the shade of the Lord's mercy.",
-  "date": "2026-11-10"
+  "cat": "behan-bhai",
+  "ur": "بھائی کے ہوتے ہوئے کیا غم ہے مجھے\nبہن کی دعا سے کیا ڈر ہے مجھے",
+  "en": "With my brother here what grief have I? With a sister's prayer what fear have I?",
+  "date": "2026-11-14",
+  "slug": "with-my-brother-here-what-grief-have-i-with-a-sister-s"
  },
  {
   "id": "p054",
-  "cat": "motivational",
-  "ur": "ہار کر بھی جو چلنا نہیں چھوڑتے\nمنزلیں ان کے قدموں میں آتی ہیں خود",
-  "en": "Those who keep walking even after losing — destinations come to their feet by themselves.",
-  "date": "2026-11-10"
+  "cat": "zindagi",
+  "ur": "زندگی نے ہر موڑ پر سکھایا مجھے\nگرتے گرتے بھی چلنا آیا مجھے",
+  "en": "Life taught me at every turn — even while falling, I learned to walk.",
+  "date": "2026-11-14",
+  "slug": "life-taught-me-at-every-turn-even-while-falling-i-learned"
  },
  {
   "id": "p055",
+  "cat": "islamic",
+  "ur": "دعا کے ہاتھ جب اٹھتے ہیں تیری بارگاہ میں\nہر حاجت پوری ہوتی ہے اسی پناہ میں",
+  "en": "When hands rise in dua in Your court, every need is fulfilled in that refuge.",
+  "date": "2026-11-14",
+  "slug": "when-hands-rise-in-dua-in-your-court-every-need-is"
+ },
+ {
+  "id": "p056",
+  "cat": "motivational",
+  "ur": "خود پہ یقین ہو تو راستے بنتے ہیں\nہمت سے کانٹے بھی پھول بنتے ہیں",
+  "en": "With self-belief, roads appear; with courage, even thorns turn to flowers.",
+  "date": "2026-11-14",
+  "slug": "with-self-belief-roads-appear-with-courage-even-thorns"
+ },
+ {
+  "id": "p057",
+  "cat": "waqt",
+  "ur": "گھڑی کی سوئی کہتی ہے رک نہ جانا\nوقت کے ساتھ ہی چلتے جانا",
+  "en": "The clock's hand says: don't stop — keep moving with time.",
+  "date": "2026-11-13",
+  "slug": "the-clock-s-hand-says-don-t-stop-keep-moving-with-time"
+ },
+ {
+  "id": "p058",
+  "cat": "sabr",
+  "ur": "وقت لگتا ہے مگر وقت بدل جاتا ہے\nصبر والوں کا نصیب سنور جاتا ہے",
+  "en": "It takes time, but time changes; the fate of the patient is set right.",
+  "date": "2026-11-13",
+  "slug": "it-takes-time-but-time-changes-the-fate-of-the-patient-is"
+ },
+ {
+  "id": "p059",
+  "cat": "shukar",
+  "ur": "ہر سانس میں تیرا احسان ہے مولا\nہر خوشی تیری ہی مہربان ہے مولا",
+  "en": "In every breath is Your favour, O Lord; every joy is Your kindness.",
+  "date": "2026-11-13",
+  "slug": "in-every-breath-is-your-favour-o-lord-every-joy-is-your"
+ },
+ {
+  "id": "p060",
+  "cat": "ilm",
+  "ur": "پڑھتے رہو کہ پڑھنے سے راہیں کھلتی ہیں\nعلم سے ہی منزلیں ملتی ہیں",
+  "en": "Keep reading, for reading opens paths; only knowledge leads to destinations.",
+  "date": "2026-11-13",
+  "slug": "keep-reading-for-reading-opens-paths-only-knowledge-leads"
+ },
+ {
+  "id": "p061",
+  "cat": "yaad",
+  "ur": "ایک خوشبو سی یاد کی آئی\nاور پھر رات بھر نہ نیند آئی",
+  "en": "A fragrance of memory drifted in, and then sleep never came all night.",
+  "date": "2026-11-12",
+  "slug": "a-fragrance-of-memory-drifted-in-and-then-sleep-never-came"
+ },
+ {
+  "id": "p062",
+  "cat": "barish",
+  "ur": "چائے کی بھاپ اور بارش کا سماں\nیاد کرتا ہے دل کسی کو یہاں",
+  "en": "Steam of tea and a rainy scene — here the heart is remembering someone.",
+  "date": "2026-11-12",
+  "slug": "steam-of-tea-and-a-rainy-scene-here-the-heart-is"
+ },
+ {
+  "id": "p063",
+  "cat": "tanhai",
+  "ur": "اکیلا ہوں مگر کمزور نہیں ہوں میں\nٹوٹ کر بھی بے نور نہیں ہوں میں",
+  "en": "I am alone, but I am not weak; even broken, I am not without light.",
+  "date": "2026-11-12",
+  "slug": "i-am-alone-but-i-am-not-weak-even-broken-i-am-not-without"
+ },
+ {
+  "id": "p064",
+  "cat": "mohabbat",
+  "ur": "محبت میں ضروری ہے وفا کرنا\nکسی کے واسطے خود کو فنا کرنا",
+  "en": "In love, loyalty is essential — to dissolve yourself for someone.",
+  "date": "2026-11-12",
+  "slug": "in-love-loyalty-is-essential-to-dissolve-yourself-for"
+ },
+ {
+  "id": "p065",
+  "cat": "sad",
+  "ur": "زخم ایسا ملا جو دکھا نہ سکا\nدرد ایسا ملا جو بتا نہ سکا",
+  "en": "I got a wound I couldn't show, a pain I couldn't tell.",
+  "date": "2026-11-11",
+  "slug": "i-got-a-wound-i-couldn-t-show-a-pain-i-couldn-t-tell"
+ },
+ {
+  "id": "p066",
+  "cat": "dosti",
+  "ur": "سچے دوست کی پہچان یہی ہے\nمشکل میں ساتھ ہو، پہچان یہی ہے",
+  "en": "This is how you know a true friend: he stands by you in difficulty.",
+  "date": "2026-11-11",
+  "slug": "this-is-how-you-know-a-true-friend-he-stands-by-you-in"
+ },
+ {
+  "id": "p067",
+  "cat": "maa-baap",
+  "ur": "جو ماں کو رلائے وہ خوش نہ رہے گا کبھی\nجو دعا لے لے وہ ناکام نہ رہے گا کبھی",
+  "en": "One who makes his mother cry will never be happy; one who earns her prayer will never fail.",
+  "date": "2026-11-11",
+  "slug": "one-who-makes-his-mother-cry-will-never-be-happy-one-who"
+ },
+ {
+  "id": "p068",
+  "cat": "behan-bhai",
+  "ur": "دور رہ کر بھی بہن یاد آتی ہے\nآنگن کی ہر شے رلاتی ہے",
+  "en": "Even far away the sister is remembered; everything in the courtyard makes one cry.",
+  "date": "2026-11-11",
+  "slug": "even-far-away-the-sister-is-remembered-everything-in-the"
+ },
+ {
+  "id": "p069",
+  "cat": "zindagi",
+  "ur": "ہر صبح نئی امید لے کر آتی ہے\nہر شام کوئی سبق دے کر جاتی ہے",
+  "en": "Every morning brings a new hope; every evening leaves a lesson.",
+  "date": "2026-11-10",
+  "slug": "every-morning-brings-a-new-hope-every-evening-leaves-a"
+ },
+ {
+  "id": "p070",
+  "cat": "islamic",
+  "ur": "توبہ کا در کھلا ہے لوٹ آؤ\nرحمتِ رب کے سائے میں آ جاؤ",
+  "en": "The door of repentance is open — return, come into the shade of the Lord's mercy.",
+  "date": "2026-11-10",
+  "slug": "the-door-of-repentance-is-open-return-come-into-the-shade"
+ },
+ {
+  "id": "p071",
+  "cat": "motivational",
+  "ur": "ہار کر بھی جو چلنا نہیں چھوڑتے\nمنزلیں ان کے قدموں میں آتی ہیں خود",
+  "en": "Those who keep walking even after losing — destinations come to their feet by themselves.",
+  "date": "2026-11-10",
+  "slug": "those-who-keep-walking-even-after-losing-destinations-come"
+ },
+ {
+  "id": "p072",
   "cat": "waqt",
   "ur": "کل کی فکر میں آج گنوا بیٹھے\nہاتھ میں جو تھا وہ بھی گنوا بیٹھے",
   "en": "Worrying about tomorrow, we lost today — and lost even what was in our hands.",
-  "date": "2026-11-09"
+  "date": "2026-11-10",
+  "slug": "worrying-about-tomorrow-we-lost-today-and-lost-even-what"
+ },
+ {
+  "id": "p073",
+  "cat": "yaad",
+  "ur": "شام ہوتے ہی وہی یاد پرانی آئی\nدل کے آنگن میں وہی رات سہانی آئی",
+  "en": "At evening that same old memory came; into the heart's courtyard came that same lovely night.",
+  "date": "2026-11-09",
+  "slug": "at-evening-that-same-old-memory-came-into-the-heart-s"
+ },
+ {
+  "id": "p074",
+  "cat": "barish",
+  "ur": "برسات کی ہر بوند میں کوئی نام لکھا ہے\nہر قطرے میں اک پرانا پیغام لکھا ہے",
+  "en": "In every raindrop a name is written; in every drop an old message.",
+  "date": "2026-11-09",
+  "slug": "in-every-raindrop-a-name-is-written-in-every-drop-an-old"
+ },
+ {
+  "id": "p075",
+  "cat": "tanhai",
+  "ur": "کوئی ہمدم نہ ملا رات کے سناٹے میں\nچاند ہی ساتھ رہا رات کے سناٹے میں",
+  "en": "No companion was found in the night's silence; only the moon stayed with me.",
+  "date": "2026-11-09",
+  "slug": "no-companion-was-found-in-the-night-s-silence-only-the"
+ },
+ {
+  "id": "p076",
+  "cat": "mohabbat",
+  "ur": "تیرے بنا یہ دل ادھورا ہے\nتو ملے تو ہر خواب پورا ہے",
+  "en": "Without you this heart is incomplete; if I find you every dream is whole.",
+  "date": "2026-11-09",
+  "slug": "without-you-this-heart-is-incomplete-if-i-find-you-every"
+ },
+ {
+  "id": "p077",
+  "cat": "sad",
+  "ur": "درد ایسا ہے کہ سینے میں چھپایا نہ گیا\nزخم ایسا ہے کہ دنیا کو دکھایا نہ گیا",
+  "en": "The pain couldn't be hidden in the chest; the wound couldn't be shown to the world.",
+  "date": "2026-11-08",
+  "slug": "the-pain-couldn-t-be-hidden-in-the-chest-the-wound-couldn"
+ },
+ {
+  "id": "p078",
+  "cat": "dosti",
+  "ur": "دوستی کے بنا زندگی ادھوری ہے\nسچا دوست ہو تو ہر خوشی پوری ہے",
+  "en": "Life is incomplete without friendship; with a true friend every joy is complete.",
+  "date": "2026-11-08",
+  "slug": "life-is-incomplete-without-friendship-with-a-true-friend"
+ },
+ {
+  "id": "p079",
+  "cat": "maa-baap",
+  "ur": "ماں کی دعا میں وہ اثر ہے جو دوا میں نہیں\nماں کی گود میں وہ سکوں ہے جو کہیں نہیں",
+  "en": "A mother's prayer has an effect no medicine has; her lap has a peace found nowhere.",
+  "date": "2026-11-08",
+  "slug": "a-mother-s-prayer-has-an-effect-no-medicine-has-her-lap"
+ },
+ {
+  "id": "p080",
+  "cat": "behan-bhai",
+  "ur": "بھائی کا ساتھ ہو تو ہر راہ آسان\nبہن کی دعا ہو تو ہر دکھ آسان",
+  "en": "With a brother, every road is easy; with a sister's prayer every sorrow is easy.",
+  "date": "2026-11-08",
+  "slug": "with-a-brother-every-road-is-easy-with-a-sister-s-prayer"
+ },
+ {
+  "id": "p081",
+  "cat": "zindagi",
+  "ur": "زندگی کو مسکرا کر جینا سیکھو\nہر غم کو ہنس کر سہنا سیکھو",
+  "en": "Learn to live life smiling; learn to bear every grief laughingly.",
+  "date": "2026-11-07",
+  "slug": "learn-to-live-life-smiling-learn-to-bear-every-grief"
+ },
+ {
+  "id": "p082",
+  "cat": "islamic",
+  "ur": "مولا تری رحمت کا سہارا ہے مجھے\nتو ہی تو بس اک کنارہ ہے مجھے",
+  "en": "O Lord, I rely on Your mercy; You alone are my shore.",
+  "date": "2026-11-07",
+  "slug": "o-lord-i-rely-on-your-mercy-you-alone-are-my-shore"
+ },
+ {
+  "id": "p083",
+  "cat": "motivational",
+  "ur": "ہمت ہو تو پہاڑ بھی راستہ دیتے ہیں\nعزم ہو تو طوفان بھی جھک جاتے ہیں",
+  "en": "With courage even mountains give way; with resolve even storms bow.",
+  "date": "2026-11-07",
+  "slug": "with-courage-even-mountains-give-way-with-resolve-even"
+ },
+ {
+  "id": "p084",
+  "cat": "waqt",
+  "ur": "وقت کا کام ہے ہر زخم بھرنا\nہم کو آتا نہیں صبر کرنا",
+  "en": "It's time's job to heal every wound; we never learned to be patient.",
+  "date": "2026-11-07",
+  "slug": "it-s-time-s-job-to-heal-every-wound-we-never-learned-to-be"
+ },
+ {
+  "id": "p085",
+  "cat": "yaad",
+  "ur": "اس کی یادوں کا چراغ دل میں جلاتا ہوں میں\nرات کے سناٹے میں خود کو بہلاتا ہوں میں",
+  "en": "I light the lamp of his memory in my heart; in the silence of night I console myself.",
+  "date": "2026-11-06",
+  "slug": "i-light-the-lamp-of-his-memory-in-my-heart-in-the-silence"
+ },
+ {
+  "id": "p086",
+  "cat": "barish",
+  "ur": "بھیگے موسم میں تری یاد ستاتی ہے مجھے\nہر گھٹا آ کے تری بات سناتی ہے مجھے",
+  "en": "In the wet season your memory torments me; every cloud comes to tell me of you.",
+  "date": "2026-11-06",
+  "slug": "in-the-wet-season-your-memory-torments-me-every-cloud"
+ },
+ {
+  "id": "p087",
+  "cat": "tanhai",
+  "ur": "تنہا ہوں مگر تنہائی سے ڈرتا نہیں ہوں\nٹوٹا ہوں مگر بکھر کے مرتا نہیں ہوں",
+  "en": "I'm alone but not afraid of loneliness; broken, yet I don't die in pieces.",
+  "date": "2026-11-06",
+  "slug": "i-m-alone-but-not-afraid-of-loneliness-broken-yet-i-don-t"
+ },
+ {
+  "id": "p088",
+  "cat": "mohabbat",
+  "ur": "محبت کا یہ سفر کتنا حسین ہے\nتو ساتھ ہو تو ہر موڑ حسین ہے",
+  "en": "How beautiful this journey of love is; with you every turn is beautiful.",
+  "date": "2026-11-06",
+  "slug": "how-beautiful-this-journey-of-love-is-with-you-every-turn"
+ },
+ {
+  "id": "p089",
+  "cat": "sad",
+  "ur": "ہم نے ہنس کر ہر ستم سہہ لیا\nاور دل نے رو کر سب کہہ دیا",
+  "en": "We bore every cruelty with a smile; the heart wept and said it all.",
+  "date": "2026-11-05",
+  "slug": "we-bore-every-cruelty-with-a-smile-the-heart-wept-and-said"
+ },
+ {
+  "id": "p090",
+  "cat": "dosti",
+  "ur": "دوست وہ ہے جو دل کا حال سمجھے\nبن کہے ہر ایک سوال سمجھے",
+  "en": "A friend is who understands the heart's state; who understands every question unasked.",
+  "date": "2026-11-05",
+  "slug": "a-friend-is-who-understands-the-heart-s-state-who"
+ },
+ {
+  "id": "p091",
+  "cat": "maa-baap",
+  "ur": "ماں کی ممتا کا کوئی بدل نہیں\nباپ کی شفقت کا کوئی بدل نہیں",
+  "en": "A mother's affection has no substitute; a father's kindness has no substitute.",
+  "date": "2026-11-05",
+  "slug": "a-mother-s-affection-has-no-substitute-a-father-s-kindness"
+ },
+ {
+  "id": "p092",
+  "cat": "zindagi",
+  "ur": "ہر قدم پر ایک نیا امتحان ہے زندگی\nپھر بھی کتنی حسین داستان ہے زندگی",
+  "en": "Life is a new test at every step; yet what a beautiful tale life is.",
+  "date": "2026-11-05",
+  "slug": "life-is-a-new-test-at-every-step-yet-what-a-beautiful-tale"
+ },
+ {
+  "id": "p093",
+  "cat": "islamic",
+  "ur": "دعا میں اثر ہے تو بس تری رضا سے\nہر مشکل ٹلتی ہے تری عطا سے",
+  "en": "A prayer has effect only by Your will; every difficulty passes by Your grace.",
+  "date": "2026-11-04",
+  "slug": "a-prayer-has-effect-only-by-your-will-every-difficulty"
+ },
+ {
+  "id": "p094",
+  "cat": "motivational",
+  "ur": "گر کے اٹھنا ہی تو اصل کمال ہے\nہار کر بھی نہ ہارنا ہی کمال ہے",
+  "en": "Rising after falling is the true feat; not losing even after losing is the feat.",
+  "date": "2026-11-04",
+  "slug": "rising-after-falling-is-the-true-feat-not-losing-even"
+ },
+ {
+  "id": "p095",
+  "cat": "waqt",
+  "ur": "جو گزر جائے وہ وقت واپس نہیں آتا\nہاتھ سے چھوٹا لمحہ پھر نہیں آتا",
+  "en": "Time that has passed never returns; a moment slipped from the hand never comes again.",
+  "date": "2026-11-04",
+  "slug": "time-that-has-passed-never-returns-a-moment-slipped-from"
+ },
+ {
+  "id": "p096",
+  "cat": "yaad",
+  "ur": "وہ گلی، وہ در، وہ بام یاد آتے ہیں\nبچھڑے ہوئے سب نام یاد آتے ہیں",
+  "en": "That lane, that door, that rooftop come to mind; all the names that were lost come to mind.",
+  "date": "2026-11-04",
+  "slug": "that-lane-that-door-that-rooftop-come-to-mind-all-the"
+ },
+ {
+  "id": "p097",
+  "cat": "barish",
+  "ur": "رم جھم برسات میں دل جھوم اٹھا\nتیری یادوں کا موسم پھر سے آ گیا",
+  "en": "In the drizzling rain the heart swayed; the season of your memories arrived again.",
+  "date": "2026-11-03",
+  "slug": "in-the-drizzling-rain-the-heart-swayed-the-season-of-your"
+ },
+ {
+  "id": "p098",
+  "cat": "tanhai",
+  "ur": "اب کسی سے کوئی شکوہ نہیں کرتے ہم\nخود سے ہی باتیں کیا کرتے ہیں ہم",
+  "en": "Now we complain to no one; we only talk to ourselves.",
+  "date": "2026-11-03",
+  "slug": "now-we-complain-to-no-one-we-only-talk-to-ourselves"
+ },
+ {
+  "id": "p099",
+  "cat": "mohabbat",
+  "ur": "تری باتوں میں خوشبو ہے گلابوں کی\nتری آنکھوں میں گہرائی ہے خوابوں کی",
+  "en": "Your words carry the fragrance of roses; your eyes the depth of dreams.",
+  "date": "2026-11-03",
+  "slug": "your-words-carry-the-fragrance-of-roses-your-eyes-the"
+ },
+ {
+  "id": "p100",
+  "cat": "sad",
+  "ur": "ٹوٹ کر بکھرا ہوں مگر سمیٹا نہ گیا\nایک وعدہ تھا جو پھر نبھایا نہ گیا",
+  "en": "I shattered but couldn't be gathered; there was a promise that was never kept.",
+  "date": "2026-11-03",
+  "slug": "i-shattered-but-couldn-t-be-gathered-there-was-a-promise"
+ },
+ {
+  "id": "p101",
+  "cat": "dosti",
+  "ur": "دوستی کا رشتہ سب رشتوں سے پیارا ہے\nدوست ہی دکھ سکھ کا ہر سہارا ہے",
+  "en": "The bond of friendship is dearer than all; a friend is the support in every joy and grief.",
+  "date": "2026-11-02",
+  "slug": "the-bond-of-friendship-is-dearer-than-all-a-friend-is-the"
+ },
+ {
+  "id": "p102",
+  "cat": "maa-baap",
+  "ur": "باپ کی محنت سے گھر کا چراغ جلتا ہے\nماں کی دعا سے ہر دکھ ٹلتا ہے",
+  "en": "A father's labour lights the home's lamp; a mother's prayer averts every sorrow.",
+  "date": "2026-11-02",
+  "slug": "a-father-s-labour-lights-the-home-s-lamp-a-mother-s-prayer"
+ },
+ {
+  "id": "p103",
+  "cat": "zindagi",
+  "ur": "چار دن کی زندگی میں نفرت کیسی\nپیار بانٹو کہ شکایت کیسی",
+  "en": "In a four-day life, what use is hatred? Share love — what use is complaint?",
+  "date": "2026-11-02",
+  "slug": "in-a-four-day-life-what-use-is-hatred-share-love-what-use"
+ },
+ {
+  "id": "p104",
+  "cat": "islamic",
+  "ur": "سجدے میں سر رکھ کر دل ہلکا ہو گیا\nہر بوجھ اللہ کے در پہ اتر گیا",
+  "en": "Placing my head in sajdah, the heart grew light; every burden fell at Allah's door.",
+  "date": "2026-11-02",
+  "slug": "placing-my-head-in-sajdah-the-heart-grew-light-every"
+ },
+ {
+  "id": "p105",
+  "cat": "motivational",
+  "ur": "محنت کا ہر قطرہ موتی بن جاتا ہے\nصبر کا ہر لمحہ روشنی بن جاتا ہے",
+  "en": "Every drop of effort becomes a pearl; every moment of patience becomes light.",
+  "date": "2026-11-01",
+  "slug": "every-drop-of-effort-becomes-a-pearl-every-moment-of"
+ },
+ {
+  "id": "p106",
+  "cat": "waqt",
+  "ur": "وقت بدلے تو سب چہرے بدل جاتے ہیں\nجو اپنے تھے وہ بھی غیر ہو جاتے ہیں",
+  "en": "When time changes all faces change; even those who were ours turn strangers.",
+  "date": "2026-11-01",
+  "slug": "when-time-changes-all-faces-change-even-those-who-were"
+ },
+ {
+  "id": "p107",
+  "cat": "yaad",
+  "ur": "یاد کی بارش میں بھیگ جاتا ہوں اکثر\nہر پرانی بات دہراتا ہوں اکثر",
+  "en": "I often get drenched in the rain of memory; I often repeat every old word.",
+  "date": "2026-11-01",
+  "slug": "i-often-get-drenched-in-the-rain-of-memory-i-often-repeat"
+ },
+ {
+  "id": "p108",
+  "cat": "barish",
+  "ur": "بارشوں میں بھی تری خوشبو ملتی ہے\nہر ہوا میں تری یاد ملتی ہے",
+  "en": "Even in rains your fragrance is found; in every breeze your memory is found.",
+  "date": "2026-11-01",
+  "slug": "even-in-rains-your-fragrance-is-found-in-every-breeze-your"
+ },
+ {
+  "id": "p109",
+  "cat": "tanhai",
+  "ur": "بھیڑ میں رہ کر بھی تنہا رہے ہم\nسب میں رہ کر بھی اکیلا رہے ہم",
+  "en": "Even in the crowd we stayed alone; among all, we remained single.",
+  "date": "2026-10-31",
+  "slug": "even-in-the-crowd-we-stayed-alone-among-all-we-remained"
+ },
+ {
+  "id": "p110",
+  "cat": "mohabbat",
+  "ur": "دل نے چاہا ہے تجھے ہر پل ہر لمحہ\nتو ہی میری دعا ہے ہر پل ہر لمحہ",
+  "en": "The heart has wanted you every moment; you are my prayer every moment.",
+  "date": "2026-10-31",
+  "slug": "the-heart-has-wanted-you-every-moment-you-are-my-prayer"
+ },
+ {
+  "id": "p111",
+  "cat": "sad",
+  "ur": "جس پہ مرتے تھے وہی ہم سے خفا نکلا\nزندگی کا ہر سہارا ہی بے وفا نکلا",
+  "en": "The one we died for turned out upset with us; every support of life proved unfaithful.",
+  "date": "2026-10-31",
+  "slug": "the-one-we-died-for-turned-out-upset-with-us-every-support"
+ },
+ {
+  "id": "p112",
+  "cat": "dosti",
+  "ur": "دوستوں کے بنا محفل سونی ہے\nدوستی ہی تو زندگی کی ہنسی ہے",
+  "en": "Without friends the gathering is empty; friendship is the laughter of life.",
+  "date": "2026-10-31",
+  "slug": "without-friends-the-gathering-is-empty-friendship-is-the"
+ },
+ {
+  "id": "p113",
+  "cat": "maa-baap",
+  "ur": "ماں کی قدر کرو وہ پھر نہیں ملے گی\nباپ کی عزت کرو دعا ہی ملے گی",
+  "en": "Value your mother, you won't find her again; respect your father and you'll receive prayers.",
+  "date": "2026-10-30",
+  "slug": "value-your-mother-you-won-t-find-her-again-respect-your"
+ },
+ {
+  "id": "p114",
+  "cat": "zindagi",
+  "ur": "دھوپ ہو یا چھاؤں ہو چلتے رہنا ہے\nزندگی کو ہر حال میں جینا ہے",
+  "en": "Sun or shade, we must keep walking; life must be lived in every state.",
+  "date": "2026-10-30",
+  "slug": "sun-or-shade-we-must-keep-walking-life-must-be-lived-in"
+ },
+ {
+  "id": "p115",
+  "cat": "islamic",
+  "ur": "ذکرِ الٰہی ہے دلوں کا قرار\nاس کے بغیر ہر خوشی بے قرار",
+  "en": "Remembrance of Allah is the heart's rest; without it every joy is restless.",
+  "date": "2026-10-30",
+  "slug": "remembrance-of-allah-is-the-heart-s-rest-without-it-every"
+ },
+ {
+  "id": "p116",
+  "cat": "motivational",
+  "ur": "ارادے نیک ہوں تو راہیں کھل جاتی ہیں\nمنزلیں خود چل کر قدموں میں آتی ہیں",
+  "en": "If intentions are good, paths open; destinations come to the feet themselves.",
+  "date": "2026-10-30",
+  "slug": "if-intentions-are-good-paths-open-destinations-come-to-the"
+ },
+ {
+  "id": "p117",
+  "cat": "waqt",
+  "ur": "وقت کی قدر کرو یہ سب سے قیمتی ہے\nایک بار کھو دو تو پھر نہیں ملتا ہے",
+  "en": "Value time — it's the most precious; lose it once and it's never found.",
+  "date": "2026-10-29",
+  "slug": "value-time-it-s-the-most-precious-lose-it-once-and-it-s"
+ },
+ {
+  "id": "p118",
+  "cat": "yaad",
+  "ur": "کوئی جا کر بھی ہمارے دل سے جاتا ہی نہیں\nایک چہرہ ہے کہ آنکھوں سے مٹتا ہی نہیں",
+  "en": "Someone left yet never leaves our heart; one face never fades from the eyes.",
+  "date": "2026-10-29",
+  "slug": "someone-left-yet-never-leaves-our-heart-one-face-never"
+ },
+ {
+  "id": "p119",
+  "cat": "barish",
+  "ur": "آسماں رویا تو زمیں مسکرا اٹھی\nبارشوں کی دعا ہر دل نے پا لی",
+  "en": "The sky wept and the earth smiled; every heart received the prayer of the rains.",
+  "date": "2026-10-29",
+  "slug": "the-sky-wept-and-the-earth-smiled-every-heart-received-the"
+ },
+ {
+  "id": "p120",
+  "cat": "tanhai",
+  "ur": "خاموش رات ہے اور میں ہوں\nایک بات ہے اور میں ہوں",
+  "en": "A silent night and me; one thought and me.",
+  "date": "2026-10-29",
+  "slug": "a-silent-night-and-me-one-thought-and-me"
+ },
+ {
+  "id": "p121",
+  "cat": "mohabbat",
+  "ur": "دل میں بسا کے رکھا ہے اس کی چاہت کو\nہم نے سنبھالا ہے اس کی امانت کو",
+  "en": "I keep his love settled in my heart; I have guarded his trust.",
+  "date": "2026-10-28",
+  "slug": "i-keep-his-love-settled-in-my-heart-i-have-guarded-his"
+ },
+ {
+  "id": "p122",
+  "cat": "sad",
+  "ur": "آنسوؤں کو چھپا کر ہنسنا سیکھ لیا\nدرد کو دل میں دبا کر رہنا سیکھ لیا",
+  "en": "I learned to laugh hiding tears; I learned to live suppressing pain.",
+  "date": "2026-10-28",
+  "slug": "i-learned-to-laugh-hiding-tears-i-learned-to-live"
+ },
+ {
+  "id": "p123",
+  "cat": "dosti",
+  "ur": "ساتھ نبھانا ہی دوستی کا حاصل ہے\nدوست ہی دل کی اصل منزل ہے",
+  "en": "Keeping company is the essence of friendship; a friend is the heart's true destination.",
+  "date": "2026-10-28",
+  "slug": "keeping-company-is-the-essence-of-friendship-a-friend-is"
+ },
+ {
+  "id": "p124",
+  "cat": "maa-baap",
+  "ur": "ماں باپ کے سائے میں جو پلا ہے\nاس کا ہر دکھ ہنس کر ٹلا ہے",
+  "en": "One raised in parents' shade has had every sorrow pass with a smile.",
+  "date": "2026-10-28",
+  "slug": "one-raised-in-parents-shade-has-had-every-sorrow-pass-with"
+ },
+ {
+  "id": "p125",
+  "cat": "zindagi",
+  "ur": "سادگی میں جو مزہ ہے کہیں اور نہیں\nسکونِ دل جو ہے وہ کہیں اور نہیں",
+  "en": "The joy in simplicity is found nowhere else; the heart's peace is found nowhere else.",
+  "date": "2026-10-27",
+  "slug": "the-joy-in-simplicity-is-found-nowhere-else-the-heart-s"
+ },
+ {
+  "id": "p126",
+  "cat": "islamic",
+  "ur": "رب کی رحمت سے کوئی خالی نہ جائے\nجو بھی مانگے در سے سب کچھ ہی پائے",
+  "en": "May no one go empty from the Lord's mercy; whoever asks at the door receives.",
+  "date": "2026-10-27",
+  "slug": "may-no-one-go-empty-from-the-lord-s-mercy-whoever-asks-at"
+ },
+ {
+  "id": "p127",
+  "cat": "motivational",
+  "ur": "اندھیری رات سے ڈرنا کیا\nسورج نے تو ضرور آنا ہے",
+  "en": "Why fear the dark night? The sun will surely come.",
+  "date": "2026-10-27",
+  "slug": "why-fear-the-dark-night-the-sun-will-surely-come"
+ },
+ {
+  "id": "p128",
+  "cat": "waqt",
+  "ur": "وقت سب کچھ سکھا دیتا ہے\nٹھوکریں کھلا کے جگا دیتا ہے",
+  "en": "Time teaches everything; it awakens us through stumbles.",
+  "date": "2026-10-27",
+  "slug": "time-teaches-everything-it-awakens-us-through-stumbles"
+ },
+ {
+  "id": "p129",
+  "cat": "yaad",
+  "ur": "چاندنی رات میں اس کی یاد کا عالم نہ پوچھ\nدل پہ کیا گزری ہے اس دم کا عالم نہ پوچھ",
+  "en": "Don't ask about the state of his memory on a moonlit night; don't ask what the heart went through.",
+  "date": "2026-10-26",
+  "slug": "don-t-ask-about-the-state-of-his-memory-on-a-moonlit-night"
+ },
+ {
+  "id": "p130",
+  "cat": "barish",
+  "ur": "بادلوں نے جو برسنا چھوڑا\nدل نے پھر بھی برسنا نہ چھوڑا",
+  "en": "The clouds stopped raining, yet the heart never stopped.",
+  "date": "2026-10-26",
+  "slug": "the-clouds-stopped-raining-yet-the-heart-never-stopped"
+ },
+ {
+  "id": "p131",
+  "cat": "tanhai",
+  "ur": "دل کی ویرانی کا عالم نہ پوچھو\nتنہائی کا ماتم نہ پوچھو",
+  "en": "Don't ask about the desolation of the heart; don't ask of loneliness's mourning.",
+  "date": "2026-10-26",
+  "slug": "don-t-ask-about-the-desolation-of-the-heart-don-t-ask-of"
+ },
+ {
+  "id": "p132",
+  "cat": "mohabbat",
+  "ur": "محبت میں ہر درد گوارا ہے\nتو ہی مرا آخری سہارا ہے",
+  "en": "In love every pain is bearable; you are my last support.",
+  "date": "2026-10-26",
+  "slug": "in-love-every-pain-is-bearable-you-are-my-last-support"
+ },
+ {
+  "id": "p133",
+  "cat": "sad",
+  "ur": "رات بھر درد کی بارش میں بھیگتا رہا\nصبح تک زخمِ دل ہرا ہی رہا",
+  "en": "All night I soaked in the rain of pain; till morning the heart's wound stayed fresh.",
+  "date": "2026-10-25",
+  "slug": "all-night-i-soaked-in-the-rain-of-pain-till-morning-the"
+ },
+ {
+  "id": "p134",
+  "cat": "dosti",
+  "ur": "وقت بدلا مگر دوست نہ بدلا\nدل بدلا نہ ہی خلوص بدلا",
+  "en": "Time changed but the friend didn't; neither the heart nor the sincerity changed.",
+  "date": "2026-10-25",
+  "slug": "time-changed-but-the-friend-didn-t-neither-the-heart-nor"
+ },
+ {
+  "id": "p135",
+  "cat": "maa-baap",
+  "ur": "بوڑھی ماں کی آنکھیں راہ تکتی ہیں\nبیٹے کی ایک جھلک کو ترستی ہیں",
+  "en": "The old mother's eyes watch the road; they long for a glimpse of her son.",
+  "date": "2026-10-25",
+  "slug": "the-old-mother-s-eyes-watch-the-road-they-long-for-a"
+ },
+ {
+  "id": "p136",
+  "cat": "zindagi",
+  "ur": "خواب دیکھو کہ خواب سچ ہوتے ہیں\nہمت والے ہی کامیاب ہوتے ہیں",
+  "en": "Dream, for dreams come true; only the brave succeed.",
+  "date": "2026-10-25",
+  "slug": "dream-for-dreams-come-true-only-the-brave-succeed"
+ },
+ {
+  "id": "p137",
+  "cat": "islamic",
+  "ur": "شکر ہے مولا ہر نعمت کا تیری\nہر سانس میں ہے قدرت تیری",
+  "en": "Thanks, O Lord, for every blessing of Yours; every breath holds Your power.",
+  "date": "2026-10-24",
+  "slug": "thanks-o-lord-for-every-blessing-of-yours-every-breath"
+ },
+ {
+  "id": "p138",
+  "cat": "motivational",
+  "ur": "چل پڑو تو منزل خود ہی مل جائے گی\nمشکل بھی ایک دن آسان ہو جائے گی",
+  "en": "Start walking and the destination will be found; even difficulty will one day turn easy.",
+  "date": "2026-10-24",
+  "slug": "start-walking-and-the-destination-will-be-found-even"
+ },
+ {
+  "id": "p139",
+  "cat": "waqt",
+  "ur": "ہر گھڑی وقت کی قیمت پہچانو\nورنہ پچھتاؤ گے یہ بات جانو",
+  "en": "Recognise the value of every moment; or you will regret it — know this.",
+  "date": "2026-10-24",
+  "slug": "recognise-the-value-of-every-moment-or-you-will-regret-it"
  }
 ]

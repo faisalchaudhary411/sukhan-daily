@@ -1,0 +1,14 @@
+{
+  "name": "Sukhan Daily",
+  "nameUr": "سخن ڈیلی",
+  "url": "https://yourdomain.com",
+  "tagline": "Original Urdu quotes, poetry and moral stories",
+  "whatsappChannel": "",
+  "contactEmail": "",
+  "gaId": "",
+  "gscVerification": "",
+  "adsenseClient": "",
+  "perPage": 24,
+  "adminSalt": "sd-salt::",
+  "adminHash": "41ed3dffee7b68ec68cfe1dec9222414f40cde7c8ec002b796ac8c87b0c39785"
+}

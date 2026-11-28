@@ -2,11 +2,25 @@
  {
   "slug": "bachon-ki-kahani",
   "ur": "بچوں کی کہانیاں",
-  "en": "Bachon ki Kahani"
+  "en": "Bachon ki Kahani",
+  "desc": "Short Urdu stories for kids with a clear moral."
  },
  {
   "slug": "sabaq-amoz-waqiat",
   "ur": "سبق آموز واقعات",
-  "en": "Sabaq Amoz Waqiat"
+  "en": "Sabaq Amoz Waqiat",
+  "desc": "True-to-life lesson stories (ikhlaqi waqiat) for every age."
+ },
+ {
+  "slug": "islami-kahaniyan",
+  "ur": "اسلامی کہانیاں",
+  "en": "Islami Kahaniyan",
+  "desc": "Islamic moral stories about faith, honesty, charity and family."
+ },
+ {
+  "slug": "hikmat-ki-baten",
+  "ur": "حکمت بھری کہانیاں",
+  "en": "Hikmat ki Baten",
+  "desc": "Wisdom tales and parables for teenagers and adults."
  }
 ]

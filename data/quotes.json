@@ -4,1259 +4,2463 @@
   "cat": "yaad",
   "ur": "یاد وہ مہمان ہے جو بن بلائے آتا ہے اور جاتے جاتے آنکھیں نم کر جاتا ہے۔",
   "en": "Memory is a guest who arrives uninvited and leaves your eyes wet.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "memory-is-a-guest-who-arrives-uninvited-and-leaves-your"
  },
  {
   "id": "q002",
   "cat": "barish",
   "ur": "بارش صرف آسمان سے نہیں برستی، کبھی کبھی دل کے اندر بھی ہوتی ہے۔",
   "en": "Rain doesn't only fall from the sky; sometimes it falls inside the heart.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "rain-doesn-t-only-fall-from-the-sky-sometimes-it-falls"
  },
  {
   "id": "q003",
   "cat": "tanhai",
   "ur": "تنہائی انسان کو توڑتی نہیں، اسے اپنے آپ سے ملا دیتی ہے۔",
   "en": "Solitude doesn't break a person; it introduces them to themselves.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "solitude-doesn-t-break-a-person-it-introduces-them-to"
  },
  {
   "id": "q004",
   "cat": "mohabbat",
   "ur": "محبت وہ نہیں جو پانے کی ضد کرے، محبت وہ ہے جو کھو کر بھی دعا دے۔",
   "en": "Love is not what insists on possessing; it is what prays for you even after losing you.",
-  "date": "2026-11-27"
+  "date": "2026-11-27",
+  "slug": "love-is-not-what-insists-on-possessing-it-is-what-prays"
  },
  {
   "id": "q005",
   "cat": "sad",
   "ur": "سب سے گہرے زخم وہ ہوتے ہیں جو اپنوں کے دیے ہوئے ہوں۔",
   "en": "The deepest wounds are the ones given by our own.",
-  "date": "2026-11-26"
+  "date": "2026-11-27",
+  "slug": "the-deepest-wounds-are-the-ones-given-by-our-own"
  },
  {
   "id": "q006",
   "cat": "dosti",
   "ur": "سچا دوست وہ ہے جو آپ کی خاموشی بھی سمجھ لے۔",
   "en": "A true friend is one who understands even your silence.",
-  "date": "2026-11-26"
+  "date": "2026-11-27",
+  "slug": "a-true-friend-is-one-who-understands-even-your-silence"
  },
  {
   "id": "q007",
   "cat": "maa-baap",
   "ur": "ماں کی دعا وہ ڈھال ہے جو ہر مصیبت سے بچا لیتی ہے۔",
   "en": "A mother's prayer is a shield that protects against every calamity.",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "slug": "a-mother-s-prayer-is-a-shield-that-protects-against-every"
  },
  {
   "id": "q008",
   "cat": "behan-bhai",
   "ur": "بہن وہ ہستی ہے جو بغیر کہے آپ کا دکھ پڑھ لیتی ہے۔",
   "en": "A sister is someone who reads your sorrow without a word.",
-  "date": "2026-11-26"
+  "date": "2026-11-26",
+  "slug": "a-sister-is-someone-who-reads-your-sorrow-without-a-word"
  },
  {
   "id": "q009",
   "cat": "zindagi",
   "ur": "زندگی ایک کتاب ہے جس کا ہر دن ایک نیا صفحہ ہے۔",
   "en": "Life is a book, and every day is a new page.",
-  "date": "2026-11-25"
+  "date": "2026-11-26",
+  "slug": "life-is-a-book-and-every-day-is-a-new-page"
  },
  {
   "id": "q010",
   "cat": "islamic",
   "ur": "جو اللہ پر بھروسہ کرتا ہے، اللہ اس کے لیے راستے خود بنا دیتا ہے۔",
   "en": "Whoever trusts in Allah, Allah makes the paths for them Himself.",
-  "date": "2026-11-25"
+  "date": "2026-11-26",
+  "slug": "whoever-trusts-in-allah-allah-makes-the-paths-for-them"
  },
  {
   "id": "q011",
   "cat": "motivational",
   "ur": "کامیابی ان کے قدم چومتی ہے جو ہار کے بعد بھی چلتے رہیں۔",
   "en": "Success kisses the feet of those who keep walking even after defeat.",
-  "date": "2026-11-25"
+  "date": "2026-11-26",
+  "slug": "success-kisses-the-feet-of-those-who-keep-walking-even"
  },
  {
   "id": "q012",
   "cat": "waqt",
   "ur": "وقت سب سے بڑا استاد ہے مگر فیس بہت زیادہ لیتا ہے۔",
   "en": "Time is the greatest teacher, but it charges a very high fee.",
-  "date": "2026-11-25"
+  "date": "2026-11-26",
+  "slug": "time-is-the-greatest-teacher-but-it-charges-a-very-high"
  },
  {
   "id": "q013",
-  "cat": "yaad",
-  "ur": "کچھ لوگ بچھڑ کر بھی دل سے نہیں جاتے، بس یادوں کا پتہ بدل لیتے ہیں۔",
-  "en": "Some people never leave the heart after parting; they only change their address to memory.",
-  "date": "2026-11-24"
+  "cat": "sabr",
+  "ur": "صبر کڑوا ضرور ہے مگر اس کا پھل بہت میٹھا ہے۔",
+  "en": "Patience is bitter, but its fruit is very sweet.",
+  "date": "2026-11-25",
+  "slug": "patience-is-bitter-but-its-fruit-is-very-sweet"
  },
  {
   "id": "q014",
-  "cat": "barish",
-  "ur": "مٹی کی خوشبو بتا دیتی ہے کہ بادل کہیں قریب برسے ہیں۔",
-  "en": "The scent of earth tells you the clouds have rained somewhere near.",
-  "date": "2026-11-24"
+  "cat": "shukar",
+  "ur": "شکر گزاری سے دل کا خالی پیمانہ بھی بھر جاتا ہے۔",
+  "en": "Gratitude fills even an empty cup of the heart.",
+  "date": "2026-11-25",
+  "slug": "gratitude-fills-even-an-empty-cup-of-the-heart"
  },
  {
   "id": "q015",
-  "cat": "tanhai",
-  "ur": "بھری محفل میں تنہا ہونا اکیلے رہنے سے کہیں زیادہ تکلیف دہ ہے۔",
-  "en": "Being alone in a crowded room hurts far more than being alone.",
-  "date": "2026-11-24"
+  "cat": "ilm",
+  "ur": "علم وہ دولت ہے جو بانٹنے سے بڑھتی ہے۔",
+  "en": "Knowledge is wealth that grows when shared.",
+  "date": "2026-11-25",
+  "slug": "knowledge-is-wealth-that-grows-when-shared"
  },
  {
   "id": "q016",
-  "cat": "mohabbat",
-  "ur": "سچی محبت شور نہیں کرتی، خاموشی سے نبھائی جاتی ہے۔",
-  "en": "True love makes no noise; it is carried quietly.",
-  "date": "2026-11-24"
+  "cat": "yaad",
+  "ur": "کچھ لوگ بچھڑ کر بھی دل سے نہیں جاتے، بس یادوں کا پتہ بدل لیتے ہیں۔",
+  "en": "Some people never leave the heart after parting; they only change their address to memory.",
+  "date": "2026-11-25",
+  "slug": "some-people-never-leave-the-heart-after-parting-they-only"
  },
  {
   "id": "q017",
-  "cat": "sad",
-  "ur": "ہنستے ہوئے چہروں کے پیچھے اکثر بہت سے آنسو چھپے ہوتے ہیں۔",
-  "en": "Behind laughing faces, many tears are often hidden.",
-  "date": "2026-11-23"
+  "cat": "barish",
+  "ur": "مٹی کی خوشبو بتا دیتی ہے کہ بادل کہیں قریب برسے ہیں۔",
+  "en": "The scent of earth tells you the clouds have rained somewhere near.",
+  "date": "2026-11-25",
+  "slug": "the-scent-of-earth-tells-you-the-clouds-have-rained"
  },
  {
   "id": "q018",
-  "cat": "dosti",
-  "ur": "دوستی وقت کی نہیں، اعتماد کی محتاج ہوتی ہے۔",
-  "en": "Friendship depends on trust, not on time.",
-  "date": "2026-11-23"
+  "cat": "tanhai",
+  "ur": "بھری محفل میں تنہا ہونا اکیلے رہنے سے کہیں زیادہ تکلیف دہ ہے۔",
+  "en": "Being alone in a crowded room hurts far more than being alone.",
+  "date": "2026-11-25",
+  "slug": "being-alone-in-a-crowded-room-hurts-far-more-than-being"
  },
  {
   "id": "q019",
-  "cat": "maa-baap",
-  "ur": "ماں کے قدموں میں سکون کا وہ جہان ہے جو کہیں اور نہیں ملتا۔",
-  "en": "At a mother's feet lies a world of peace found nowhere else.",
-  "date": "2026-11-23"
+  "cat": "mohabbat",
+  "ur": "سچی محبت شور نہیں کرتی، خاموشی سے نبھائی جاتی ہے۔",
+  "en": "True love makes no noise; it is carried quietly.",
+  "date": "2026-11-24",
+  "slug": "true-love-makes-no-noise-it-is-carried-quietly"
  },
  {
   "id": "q020",
-  "cat": "behan-bhai",
-  "ur": "بھائی وہ سہارا ہے جس کے ہوتے ہوئے بہن خود کو کبھی کمزور نہیں سمجھتی۔",
-  "en": "A brother is the support with whom a sister never feels weak.",
-  "date": "2026-11-23"
+  "cat": "sad",
+  "ur": "ہنستے ہوئے چہروں کے پیچھے اکثر بہت سے آنسو چھپے ہوتے ہیں۔",
+  "en": "Behind laughing faces, many tears are often hidden.",
+  "date": "2026-11-24",
+  "slug": "behind-laughing-faces-many-tears-are-often-hidden"
  },
  {
   "id": "q021",
-  "cat": "zindagi",
-  "ur": "زندگی میں سکون چاہیے تو توقعات کم رکھو۔",
-  "en": "If you want peace in life, keep your expectations low.",
-  "date": "2026-11-22"
+  "cat": "dosti",
+  "ur": "دوستی وقت کی نہیں، اعتماد کی محتاج ہوتی ہے۔",
+  "en": "Friendship depends on trust, not on time.",
+  "date": "2026-11-24",
+  "slug": "friendship-depends-on-trust-not-on-time"
  },
  {
   "id": "q022",
-  "cat": "islamic",
-  "ur": "نماز دل کا سکون اور روح کی غذا ہے۔",
-  "en": "Prayer is the heart's peace and the soul's nourishment.",
-  "date": "2026-11-22"
+  "cat": "maa-baap",
+  "ur": "ماں کے قدموں میں سکون کا وہ جہان ہے جو کہیں اور نہیں ملتا۔",
+  "en": "At a mother's feet lies a world of peace found nowhere else.",
+  "date": "2026-11-24",
+  "slug": "at-a-mother-s-feet-lies-a-world-of-peace-found-nowhere"
  },
  {
   "id": "q023",
-  "cat": "motivational",
-  "ur": "منزل انہی کو ملتی ہے جو راستے کی مشکلوں سے گھبراتے نہیں۔",
-  "en": "The destination is reached by those who aren't scared of the road's hardships.",
-  "date": "2026-11-22"
+  "cat": "behan-bhai",
+  "ur": "بھائی وہ سہارا ہے جس کے ہوتے ہوئے بہن خود کو کبھی کمزور نہیں سمجھتی۔",
+  "en": "A brother is the support with whom a sister never feels weak.",
+  "date": "2026-11-24",
+  "slug": "a-brother-is-the-support-with-whom-a-sister-never-feels"
  },
  {
   "id": "q024",
-  "cat": "waqt",
-  "ur": "گزرا ہوا وقت اور کہا ہوا لفظ کبھی واپس نہیں آتے۔",
-  "en": "Time gone and words spoken never return.",
-  "date": "2026-11-22"
+  "cat": "zindagi",
+  "ur": "زندگی میں سکون چاہیے تو توقعات کم رکھو۔",
+  "en": "If you want peace in life, keep your expectations low.",
+  "date": "2026-11-24",
+  "slug": "if-you-want-peace-in-life-keep-your-expectations-low"
  },
  {
   "id": "q025",
-  "cat": "yaad",
-  "ur": "رات جتنی گہری ہوتی ہے، یادیں اتنی ہی روشن ہو جاتی ہیں۔",
-  "en": "The deeper the night, the brighter the memories grow.",
-  "date": "2026-11-21"
+  "cat": "islamic",
+  "ur": "نماز دل کا سکون اور روح کی غذا ہے۔",
+  "en": "Prayer is the heart's peace and the soul's nourishment.",
+  "date": "2026-11-23",
+  "slug": "prayer-is-the-heart-s-peace-and-the-soul-s-nourishment"
  },
  {
   "id": "q026",
-  "cat": "barish",
-  "ur": "بارش میں بھیگنے کا مزہ وہی جانتا ہے جس کے دل میں کوئی یاد بس رہی ہو۔",
-  "en": "Only one who carries a memory in the heart knows the joy of getting drenched in rain.",
-  "date": "2026-11-21"
+  "cat": "motivational",
+  "ur": "منزل انہی کو ملتی ہے جو راستے کی مشکلوں سے گھبراتے نہیں۔",
+  "en": "The destination is reached by those who aren't scared of the road's hardships.",
+  "date": "2026-11-23",
+  "slug": "the-destination-is-reached-by-those-who-aren-t-scared-of"
  },
  {
   "id": "q027",
-  "cat": "tanhai",
-  "ur": "جب کوئی سمجھنے والا نہ ہو تو خاموشی ہی سب سے اچھی ساتھی بن جاتی ہے۔",
-  "en": "When no one understands you, silence becomes the best companion.",
-  "date": "2026-11-21"
+  "cat": "waqt",
+  "ur": "گزرا ہوا وقت اور کہا ہوا لفظ کبھی واپس نہیں آتے۔",
+  "en": "Time gone and words spoken never return.",
+  "date": "2026-11-23",
+  "slug": "time-gone-and-words-spoken-never-return"
  },
  {
   "id": "q028",
-  "cat": "mohabbat",
-  "ur": "محبت اعتماد مانگتی ہے، ثبوت نہیں۔",
-  "en": "Love asks for trust, not proof.",
-  "date": "2026-11-21"
+  "cat": "sabr",
+  "ur": "جو صبر کرتا ہے وہ بغیر شور کیے جیت جاتا ہے۔",
+  "en": "One who is patient wins without making noise.",
+  "date": "2026-11-23",
+  "slug": "one-who-is-patient-wins-without-making-noise"
  },
  {
   "id": "q029",
-  "cat": "sad",
-  "ur": "کچھ باتیں دل میں رہ جائیں تو ناسور بن جاتی ہیں۔",
-  "en": "Some words, left unspoken in the heart, turn into festering wounds.",
-  "date": "2026-11-20"
+  "cat": "shukar",
+  "ur": "جو ہے اس پر شکر کرو، جو نہیں اس کے لیے محنت کرو۔",
+  "en": "Be thankful for what you have; work for what you don't.",
+  "date": "2026-11-23",
+  "slug": "be-thankful-for-what-you-have-work-for-what-you-don-t"
  },
  {
   "id": "q030",
-  "cat": "dosti",
-  "ur": "اچھا دوست اندھیرے میں چراغ اور مشکل میں سہارا ہوتا ہے۔",
-  "en": "A good friend is a lamp in the dark and a support in hardship.",
-  "date": "2026-11-20"
+  "cat": "ilm",
+  "ur": "کتاب سب سے وفادار دوست ہے جو کبھی ساتھ نہیں چھوڑتی۔",
+  "en": "A book is the most loyal friend who never leaves you.",
+  "date": "2026-11-23",
+  "slug": "a-book-is-the-most-loyal-friend-who-never-leaves-you"
  },
  {
   "id": "q031",
-  "cat": "maa-baap",
-  "ur": "باپ وہ سایہ ہے جو خود دھوپ سہتا ہے اور اولاد کو چھاؤں دیتا ہے۔",
-  "en": "A father is the shade who bears the sun himself and gives his children shelter.",
-  "date": "2026-11-20"
+  "cat": "yaad",
+  "ur": "رات جتنی گہری ہوتی ہے، یادیں اتنی ہی روشن ہو جاتی ہیں۔",
+  "en": "The deeper the night, the brighter the memories grow.",
+  "date": "2026-11-22",
+  "slug": "the-deeper-the-night-the-brighter-the-memories-grow"
  },
  {
   "id": "q032",
-  "cat": "behan-bhai",
-  "ur": "بہن بھائی کی لڑائی میں بھی محبت چھپی ہوتی ہے۔",
-  "en": "Even in siblings' quarrels, love hides.",
-  "date": "2026-11-20"
+  "cat": "barish",
+  "ur": "بارش میں بھیگنے کا مزہ وہی جانتا ہے جس کے دل میں کوئی یاد بس رہی ہو۔",
+  "en": "Only one who carries a memory in the heart knows the joy of getting drenched in rain.",
+  "date": "2026-11-22",
+  "slug": "only-one-who-carries-a-memory-in-the-heart-knows-the-joy"
  },
  {
   "id": "q033",
-  "cat": "zindagi",
-  "ur": "جو گزر گیا اسے جانے دو، جو آنے والا ہے اس کے لیے تیار رہو۔",
-  "en": "Let go of what has passed; be ready for what is coming.",
-  "date": "2026-11-19"
+  "cat": "tanhai",
+  "ur": "جب کوئی سمجھنے والا نہ ہو تو خاموشی ہی سب سے اچھی ساتھی بن جاتی ہے۔",
+  "en": "When no one understands you, silence becomes the best companion.",
+  "date": "2026-11-22",
+  "slug": "when-no-one-understands-you-silence-becomes-the-best"
  },
  {
   "id": "q034",
-  "cat": "islamic",
-  "ur": "شکر گزار دل کو اللہ مزید نوازتا ہے۔",
-  "en": "Allah blesses a grateful heart with even more.",
-  "date": "2026-11-19"
+  "cat": "mohabbat",
+  "ur": "محبت اعتماد مانگتی ہے، ثبوت نہیں۔",
+  "en": "Love asks for trust, not proof.",
+  "date": "2026-11-22",
+  "slug": "love-asks-for-trust-not-proof"
  },
  {
   "id": "q035",
-  "cat": "motivational",
-  "ur": "محنت کا پھل دیر سے سہی مگر میٹھا ضرور ہوتا ہے۔",
-  "en": "The fruit of hard work may come late, but it is always sweet.",
-  "date": "2026-11-19"
+  "cat": "sad",
+  "ur": "کچھ باتیں دل میں رہ جائیں تو ناسور بن جاتی ہیں۔",
+  "en": "Some words, left unspoken in the heart, turn into festering wounds.",
+  "date": "2026-11-22",
+  "slug": "some-words-left-unspoken-in-the-heart-turn-into-festering"
  },
  {
   "id": "q036",
-  "cat": "waqt",
-  "ur": "وقت کی قدر کرنے والے ہی وقت کو بدلتے ہیں۔",
-  "en": "Only those who value time can change it.",
-  "date": "2026-11-19"
+  "cat": "dosti",
+  "ur": "اچھا دوست اندھیرے میں چراغ اور مشکل میں سہارا ہوتا ہے۔",
+  "en": "A good friend is a lamp in the dark and a support in hardship.",
+  "date": "2026-11-22",
+  "slug": "a-good-friend-is-a-lamp-in-the-dark-and-a-support-in"
  },
  {
   "id": "q037",
-  "cat": "yaad",
-  "ur": "وقت زخم بھر دیتا ہے مگر یاد کے نشان باقی رہ جاتے ہیں۔",
-  "en": "Time heals wounds, but the marks of memory remain.",
-  "date": "2026-11-18"
+  "cat": "maa-baap",
+  "ur": "باپ وہ سایہ ہے جو خود دھوپ سہتا ہے اور اولاد کو چھاؤں دیتا ہے۔",
+  "en": "A father is the shade who bears the sun himself and gives his children shelter.",
+  "date": "2026-11-21",
+  "slug": "a-father-is-the-shade-who-bears-the-sun-himself-and-gives"
  },
  {
   "id": "q038",
-  "cat": "barish",
-  "ur": "برستی بوندوں کے ساتھ پرانے زخم بھی ہرے ہو جاتے ہیں۔",
-  "en": "With the falling drops, old wounds turn green again.",
-  "date": "2026-11-18"
+  "cat": "behan-bhai",
+  "ur": "بہن بھائی کی لڑائی میں بھی محبت چھپی ہوتی ہے۔",
+  "en": "Even in siblings' quarrels, love hides.",
+  "date": "2026-11-21",
+  "slug": "even-in-siblings-quarrels-love-hides"
  },
  {
   "id": "q039",
-  "cat": "tanhai",
-  "ur": "تنہائی میں انسان کی سب سے بلند آواز اس کا اپنا دل ہوتا ہے۔",
-  "en": "In solitude, the loudest voice a person hears is their own heart.",
-  "date": "2026-11-18"
+  "cat": "zindagi",
+  "ur": "جو گزر گیا اسے جانے دو، جو آنے والا ہے اس کے لیے تیار رہو۔",
+  "en": "Let go of what has passed; be ready for what is coming.",
+  "date": "2026-11-21",
+  "slug": "let-go-of-what-has-passed-be-ready-for-what-is-coming"
  },
  {
   "id": "q040",
-  "cat": "mohabbat",
-  "ur": "محبت میں انا آ جائے تو محبت رخصت ہو جاتی ہے۔",
-  "en": "When ego enters love, love packs up and leaves.",
-  "date": "2026-11-18"
+  "cat": "islamic",
+  "ur": "شکر گزار دل کو اللہ مزید نوازتا ہے۔",
+  "en": "Allah blesses a grateful heart with even more.",
+  "date": "2026-11-21",
+  "slug": "allah-blesses-a-grateful-heart-with-even-more"
  },
  {
   "id": "q041",
-  "cat": "sad",
-  "ur": "ٹوٹے ہوئے دل کی آواز کسی کو سنائی نہیں دیتی۔",
-  "en": "No one hears the sound of a broken heart.",
-  "date": "2026-11-17"
+  "cat": "motivational",
+  "ur": "محنت کا پھل دیر سے سہی مگر میٹھا ضرور ہوتا ہے۔",
+  "en": "The fruit of hard work may come late, but it is always sweet.",
+  "date": "2026-11-21",
+  "slug": "the-fruit-of-hard-work-may-come-late-but-it-is-always"
  },
  {
   "id": "q042",
-  "cat": "dosti",
-  "ur": "دوست وہ نہیں جو خوشی میں ساتھ ہنسے، دوست وہ ہے جو غم میں ساتھ بیٹھے۔",
-  "en": "A friend isn't who laughs with you in joy, but who sits with you in grief.",
-  "date": "2026-11-17"
+  "cat": "waqt",
+  "ur": "وقت کی قدر کرنے والے ہی وقت کو بدلتے ہیں۔",
+  "en": "Only those who value time can change it.",
+  "date": "2026-11-21",
+  "slug": "only-those-who-value-time-can-change-it"
  },
  {
   "id": "q043",
-  "cat": "maa-baap",
-  "ur": "ماں کا ایک بوسہ سو دواؤں سے بڑھ کر ہے۔",
-  "en": "A mother's single kiss is worth a hundred medicines.",
-  "date": "2026-11-17"
+  "cat": "sabr",
+  "ur": "صبر کا مطلب خاموش بیٹھنا نہیں، اللہ پر بھروسہ رکھ کر چلتے رہنا ہے۔",
+  "en": "Patience means not sitting idle but moving on with trust in Allah.",
+  "date": "2026-11-20",
+  "slug": "patience-means-not-sitting-idle-but-moving-on-with-trust"
  },
  {
   "id": "q044",
-  "cat": "behan-bhai",
-  "ur": "بھائی بازو ہوتے ہیں اور بہنیں دعا۔",
-  "en": "Brothers are arms; sisters are prayers.",
-  "date": "2026-11-17"
+  "cat": "shukar",
+  "ur": "صبح آنکھ کھلنا اللہ کی طرف سے ایک بڑی نعمت ہے۔",
+  "en": "Waking up each morning is a great blessing from Allah.",
+  "date": "2026-11-20",
+  "slug": "waking-up-each-morning-is-a-great-blessing-from-allah"
  },
  {
   "id": "q045",
-  "cat": "zindagi",
-  "ur": "زندگی مشکل نہیں ہوتی، ہم اسے اپنی خواہشوں سے مشکل بنا لیتے ہیں۔",
-  "en": "Life isn't hard; we make it hard with our desires.",
-  "date": "2026-11-16"
+  "cat": "ilm",
+  "ur": "جو سیکھنے سے شرماتا ہے وہ ہمیشہ جاہل رہتا ہے۔",
+  "en": "One who is shy of learning stays ignorant forever.",
+  "date": "2026-11-20",
+  "slug": "one-who-is-shy-of-learning-stays-ignorant-forever"
  },
  {
   "id": "q046",
-  "cat": "islamic",
-  "ur": "دعا مومن کا سب سے بڑا سہارا ہے، اسے کبھی نہ چھوڑو۔",
-  "en": "Dua is a believer's greatest support; never abandon it.",
-  "date": "2026-11-16"
+  "cat": "yaad",
+  "ur": "وقت زخم بھر دیتا ہے مگر یاد کے نشان باقی رہ جاتے ہیں۔",
+  "en": "Time heals wounds, but the marks of memory remain.",
+  "date": "2026-11-20",
+  "slug": "time-heals-wounds-but-the-marks-of-memory-remain"
  },
  {
   "id": "q047",
-  "cat": "motivational",
-  "ur": "ناکامی آخری منزل نہیں، کامیابی کی طرف پہلا قدم ہے۔",
-  "en": "Failure is not the final stop; it is the first step toward success.",
-  "date": "2026-11-16"
+  "cat": "barish",
+  "ur": "برستی بوندوں کے ساتھ پرانے زخم بھی ہرے ہو جاتے ہیں۔",
+  "en": "With the falling drops, old wounds turn green again.",
+  "date": "2026-11-20",
+  "slug": "with-the-falling-drops-old-wounds-turn-green-again"
  },
  {
   "id": "q048",
-  "cat": "waqt",
-  "ur": "وقت ہر زخم کا مرہم ہے مگر ہر زخم کا نشان بھی ساتھ رکھتا ہے۔",
-  "en": "Time is the balm for every wound, yet it keeps the scar too.",
-  "date": "2026-11-16"
+  "cat": "tanhai",
+  "ur": "تنہائی میں انسان کی سب سے بلند آواز اس کا اپنا دل ہوتا ہے۔",
+  "en": "In solitude, the loudest voice a person hears is their own heart.",
+  "date": "2026-11-20",
+  "slug": "in-solitude-the-loudest-voice-a-person-hears-is-their-own"
  },
  {
   "id": "q049",
-  "cat": "yaad",
-  "ur": "جسے بھلانے کی کوشش کی جائے، وہ اور زیادہ یاد آتا ہے۔",
-  "en": "The one you try hardest to forget is the one you remember most.",
-  "date": "2026-11-15"
+  "cat": "mohabbat",
+  "ur": "محبت میں انا آ جائے تو محبت رخصت ہو جاتی ہے۔",
+  "en": "When ego enters love, love packs up and leaves.",
+  "date": "2026-11-19",
+  "slug": "when-ego-enters-love-love-packs-up-and-leaves"
  },
  {
   "id": "q050",
-  "cat": "barish",
-  "ur": "بارش اور چائے، یہ دو چیزیں تنہائی کو خوبصورت بنا دیتی ہیں۔",
-  "en": "Rain and tea — these two make loneliness beautiful.",
-  "date": "2026-11-15"
+  "cat": "sad",
+  "ur": "ٹوٹے ہوئے دل کی آواز کسی کو سنائی نہیں دیتی۔",
+  "en": "No one hears the sound of a broken heart.",
+  "date": "2026-11-19",
+  "slug": "no-one-hears-the-sound-of-a-broken-heart"
  },
  {
   "id": "q051",
-  "cat": "tanhai",
-  "ur": "رات کا سناٹا بہت کچھ کہتا ہے، بس سننے والا کوئی نہیں ہوتا۔",
-  "en": "The silence of night says so much; there is just no one to listen.",
-  "date": "2026-11-15"
+  "cat": "dosti",
+  "ur": "دوست وہ نہیں جو خوشی میں ساتھ ہنسے، دوست وہ ہے جو غم میں ساتھ بیٹھے۔",
+  "en": "A friend isn't who laughs with you in joy, but who sits with you in grief.",
+  "date": "2026-11-19",
+  "slug": "a-friend-isn-t-who-laughs-with-you-in-joy-but-who-sits"
  },
  {
   "id": "q052",
-  "cat": "mohabbat",
-  "ur": "کسی کی خوشی کے لیے خود کو بھلا دینا ہی محبت کی اصل ہے۔",
-  "en": "Forgetting yourself for someone's happiness is the essence of love.",
-  "date": "2026-11-15"
+  "cat": "maa-baap",
+  "ur": "ماں کا ایک بوسہ سو دواؤں سے بڑھ کر ہے۔",
+  "en": "A mother's single kiss is worth a hundred medicines.",
+  "date": "2026-11-19",
+  "slug": "a-mother-s-single-kiss-is-worth-a-hundred-medicines"
  },
  {
   "id": "q053",
-  "cat": "sad",
-  "ur": "انسان اس دن ٹوٹتا ہے جب اس کا سب سے بھروسے والا شخص بدل جائے۔",
-  "en": "A person breaks the day the one they trusted most changes.",
-  "date": "2026-11-14"
+  "cat": "behan-bhai",
+  "ur": "بھائی بازو ہوتے ہیں اور بہنیں دعا۔",
+  "en": "Brothers are arms; sisters are prayers.",
+  "date": "2026-11-19",
+  "slug": "brothers-are-arms-sisters-are-prayers"
  },
  {
   "id": "q054",
-  "cat": "dosti",
-  "ur": "جو آپ کی غلطی منہ پر بتائے، وہی اصل خیر خواہ ہے۔",
-  "en": "The one who tells you your mistake to your face is your real well-wisher.",
-  "date": "2026-11-14"
+  "cat": "zindagi",
+  "ur": "زندگی مشکل نہیں ہوتی، ہم اسے اپنی خواہشوں سے مشکل بنا لیتے ہیں۔",
+  "en": "Life isn't hard; we make it hard with our desires.",
+  "date": "2026-11-19",
+  "slug": "life-isn-t-hard-we-make-it-hard-with-our-desires"
  },
  {
   "id": "q055",
-  "cat": "maa-baap",
-  "ur": "والدین کی خدمت کرنے والے کبھی خالی ہاتھ نہیں رہتے۔",
-  "en": "Those who serve their parents never remain empty-handed.",
-  "date": "2026-11-14"
+  "cat": "islamic",
+  "ur": "دعا مومن کا سب سے بڑا سہارا ہے، اسے کبھی نہ چھوڑو۔",
+  "en": "Dua is a believer's greatest support; never abandon it.",
+  "date": "2026-11-18",
+  "slug": "dua-is-a-believer-s-greatest-support-never-abandon-it"
  },
  {
   "id": "q056",
-  "cat": "behan-bhai",
-  "ur": "بچپن کی شرارتیں بہن بھائی کے رشتے کا سب سے حسین سرمایہ ہیں۔",
-  "en": "Childhood mischief is the loveliest treasure of the sibling bond.",
-  "date": "2026-11-14"
+  "cat": "motivational",
+  "ur": "ناکامی آخری منزل نہیں، کامیابی کی طرف پہلا قدم ہے۔",
+  "en": "Failure is not the final stop; it is the first step toward success.",
+  "date": "2026-11-18",
+  "slug": "failure-is-not-the-final-stop-it-is-the-first-step-toward"
  },
  {
   "id": "q057",
-  "cat": "zindagi",
-  "ur": "ہر انسان کی کہانی الگ ہے، اپنی کہانی کا موازنہ کسی سے نہ کرو۔",
-  "en": "Everyone's story is different; don't compare yours with anyone's.",
-  "date": "2026-11-13"
+  "cat": "waqt",
+  "ur": "وقت ہر زخم کا مرہم ہے مگر ہر زخم کا نشان بھی ساتھ رکھتا ہے۔",
+  "en": "Time is the balm for every wound, yet it keeps the scar too.",
+  "date": "2026-11-18",
+  "slug": "time-is-the-balm-for-every-wound-yet-it-keeps-the-scar-too"
  },
  {
   "id": "q058",
-  "cat": "islamic",
-  "ur": "جو چیز اللہ کی رضا کے لیے چھوڑی جائے، اس سے بہتر عطا ہوتی ہے۔",
-  "en": "What is given up for Allah's pleasure is replaced with something better.",
-  "date": "2026-11-13"
+  "cat": "sabr",
+  "ur": "مشکل کے وقت صبر وہ چراغ ہے جو راستہ دکھاتا ہے۔",
+  "en": "In hardship, patience is the lamp that shows the way.",
+  "date": "2026-11-18",
+  "slug": "in-hardship-patience-is-the-lamp-that-shows-the-way"
  },
  {
   "id": "q059",
-  "cat": "motivational",
-  "ur": "حوصلہ ہو تو چھوٹا سا چراغ بھی اندھیروں سے لڑ جاتا ہے۔",
-  "en": "With courage, even a tiny lamp fights the darkness.",
-  "date": "2026-11-13"
+  "cat": "shukar",
+  "ur": "جس کے پاس شکر ہے اس کے پاس سب کچھ ہے۔",
+  "en": "One who has gratitude has everything.",
+  "date": "2026-11-18",
+  "slug": "one-who-has-gratitude-has-everything"
  },
  {
   "id": "q060",
-  "cat": "waqt",
-  "ur": "اچھا وقت لوگوں کو پہچاننے نہیں دیتا اور برا وقت لوگوں کی پہچان کرا دیتا ہے۔",
-  "en": "Good times hide people's faces; bad times reveal them.",
-  "date": "2026-11-13"
+  "cat": "ilm",
+  "ur": "علم کے بغیر عمل اور عمل کے بغیر علم دونوں ادھورے ہیں۔",
+  "en": "Knowledge without action and action without knowledge are both incomplete.",
+  "date": "2026-11-18",
+  "slug": "knowledge-without-action-and-action-without-knowledge-are"
  },
  {
   "id": "q061",
   "cat": "yaad",
-  "ur": "پرانی تصویریں خاموش ہوتی ہیں مگر بہت کچھ کہہ جاتی ہیں۔",
-  "en": "Old photographs are silent, yet they say so much.",
-  "date": "2026-11-12"
+  "ur": "جسے بھلانے کی کوشش کی جائے، وہ اور زیادہ یاد آتا ہے۔",
+  "en": "The one you try hardest to forget is the one you remember most.",
+  "date": "2026-11-17",
+  "slug": "the-one-you-try-hardest-to-forget-is-the-one-you-remember"
  },
  {
   "id": "q062",
   "cat": "barish",
-  "ur": "بادل گرجتے ہیں تو لگتا ہے کوئی بھولی بات یاد دلا رہا ہے۔",
-  "en": "When the clouds thunder, it feels like someone is reminding you of a forgotten word.",
-  "date": "2026-11-12"
+  "ur": "بارش اور چائے، یہ دو چیزیں تنہائی کو خوبصورت بنا دیتی ہیں۔",
+  "en": "Rain and tea — these two make loneliness beautiful.",
+  "date": "2026-11-17",
+  "slug": "rain-and-tea-these-two-make-loneliness-beautiful"
  },
  {
   "id": "q063",
   "cat": "tanhai",
-  "ur": "اکیلا پن برا نہیں، برا وہ ساتھ ہے جو انسان کو تنہا کر دے۔",
-  "en": "Being alone is not bad; bad is the company that leaves you lonelier.",
-  "date": "2026-11-12"
+  "ur": "رات کا سناٹا بہت کچھ کہتا ہے، بس سننے والا کوئی نہیں ہوتا۔",
+  "en": "The silence of night says so much; there is just no one to listen.",
+  "date": "2026-11-17",
+  "slug": "the-silence-of-night-says-so-much-there-is-just-no-one-to"
  },
  {
   "id": "q064",
   "cat": "mohabbat",
-  "ur": "محبت کا پہلا سبق صبر اور آخری سبق قربانی ہے۔",
-  "en": "The first lesson of love is patience and the last is sacrifice.",
-  "date": "2026-11-12"
+  "ur": "کسی کی خوشی کے لیے خود کو بھلا دینا ہی محبت کی اصل ہے۔",
+  "en": "Forgetting yourself for someone's happiness is the essence of love.",
+  "date": "2026-11-17",
+  "slug": "forgetting-yourself-for-someone-s-happiness-is-the-essence"
  },
  {
   "id": "q065",
   "cat": "sad",
-  "ur": "آنکھوں میں نمی ہو تو لفظ ساتھ چھوڑ دیتے ہیں۔",
-  "en": "When the eyes are wet, words desert you.",
-  "date": "2026-11-11"
+  "ur": "انسان اس دن ٹوٹتا ہے جب اس کا سب سے بھروسے والا شخص بدل جائے۔",
+  "en": "A person breaks the day the one they trusted most changes.",
+  "date": "2026-11-17",
+  "slug": "a-person-breaks-the-day-the-one-they-trusted-most-changes"
  },
  {
   "id": "q066",
   "cat": "dosti",
-  "ur": "دوستی کا رشتہ خون کا نہیں ہوتا مگر اکثر خون کے رشتوں سے بڑھ کر نبھایا جاتا ہے۔",
-  "en": "Friendship isn't a bond of blood, yet it is often kept better than blood ties.",
-  "date": "2026-11-11"
+  "ur": "جو آپ کی غلطی منہ پر بتائے، وہی اصل خیر خواہ ہے۔",
+  "en": "The one who tells you your mistake to your face is your real well-wisher.",
+  "date": "2026-11-17",
+  "slug": "the-one-who-tells-you-your-mistake-to-your-face-is-your"
  },
  {
   "id": "q067",
   "cat": "maa-baap",
-  "ur": "ماں بوڑھی ہو جائے تو بھی بچے کے لیے وہی پرانی ماں رہتی ہے۔",
-  "en": "Even when she grows old, a mother remains the same mother to her child.",
-  "date": "2026-11-11"
+  "ur": "والدین کی خدمت کرنے والے کبھی خالی ہاتھ نہیں رہتے۔",
+  "en": "Those who serve their parents never remain empty-handed.",
+  "date": "2026-11-16",
+  "slug": "those-who-serve-their-parents-never-remain-empty-handed"
  },
  {
   "id": "q068",
   "cat": "behan-bhai",
-  "ur": "بہنیں گھر کی رونق ہوتی ہیں، ان کے جانے سے آنگن سونا ہو جاتا ہے۔",
-  "en": "Sisters are the glow of a home; when they leave, the courtyard falls quiet.",
-  "date": "2026-11-11"
+  "ur": "بچپن کی شرارتیں بہن بھائی کے رشتے کا سب سے حسین سرمایہ ہیں۔",
+  "en": "Childhood mischief is the loveliest treasure of the sibling bond.",
+  "date": "2026-11-16",
+  "slug": "childhood-mischief-is-the-loveliest-treasure-of-the"
  },
  {
   "id": "q069",
   "cat": "zindagi",
-  "ur": "زندگی کا اصل حسن چھوٹی چھوٹی خوشیوں میں ہے۔",
-  "en": "The real beauty of life lies in small joys.",
-  "date": "2026-11-10"
+  "ur": "ہر انسان کی کہانی الگ ہے، اپنی کہانی کا موازنہ کسی سے نہ کرو۔",
+  "en": "Everyone's story is different; don't compare yours with anyone's.",
+  "date": "2026-11-16",
+  "slug": "everyone-s-story-is-different-don-t-compare-yours-with"
  },
  {
   "id": "q070",
   "cat": "islamic",
-  "ur": "صبر کرنے والوں کی مدد اللہ کی طرف سے آتی ہے۔",
-  "en": "Help from Allah comes to those who are patient.",
-  "date": "2026-11-10"
+  "ur": "جو چیز اللہ کی رضا کے لیے چھوڑی جائے، اس سے بہتر عطا ہوتی ہے۔",
+  "en": "What is given up for Allah's pleasure is replaced with something better.",
+  "date": "2026-11-16",
+  "slug": "what-is-given-up-for-allah-s-pleasure-is-replaced-with"
  },
  {
   "id": "q071",
   "cat": "motivational",
-  "ur": "جو آج کا کام کل پر چھوڑتا ہے وہ کامیابی کو بھی کل پر چھوڑ دیتا ہے۔",
-  "en": "One who leaves today's work for tomorrow leaves success for tomorrow too.",
-  "date": "2026-11-10"
+  "ur": "حوصلہ ہو تو چھوٹا سا چراغ بھی اندھیروں سے لڑ جاتا ہے۔",
+  "en": "With courage, even a tiny lamp fights the darkness.",
+  "date": "2026-11-16",
+  "slug": "with-courage-even-a-tiny-lamp-fights-the-darkness"
  },
  {
   "id": "q072",
   "cat": "waqt",
-  "ur": "وقت بدلتے دیر نہیں لگتی، اس لیے کسی کو حقیر نہ سمجھو۔",
-  "en": "Time takes no time to change, so never look down on anyone.",
-  "date": "2026-11-10"
+  "ur": "اچھا وقت لوگوں کو پہچاننے نہیں دیتا اور برا وقت لوگوں کی پہچان کرا دیتا ہے۔",
+  "en": "Good times hide people's faces; bad times reveal them.",
+  "date": "2026-11-16",
+  "slug": "good-times-hide-people-s-faces-bad-times-reveal-them"
  },
  {
   "id": "q073",
-  "cat": "yaad",
-  "ur": "یاد کا کوئی موسم نہیں ہوتا، یہ ہر موسم میں دستک دیتی ہے۔",
-  "en": "Memory has no season; it knocks in every one.",
-  "date": "2026-11-09"
+  "cat": "sabr",
+  "ur": "صبر کرنے والا دل کبھی ٹوٹتا نہیں، جھکتا ہے۔",
+  "en": "A patient heart never breaks; it bends.",
+  "date": "2026-11-15",
+  "slug": "a-patient-heart-never-breaks-it-bends"
  },
  {
   "id": "q074",
-  "cat": "barish",
-  "ur": "بارش کی پہلی بوند دعا کی قبولیت جیسی لگتی ہے۔",
-  "en": "The first drop of rain feels like a prayer being answered.",
-  "date": "2026-11-09"
+  "cat": "shukar",
+  "ur": "ناشکرے کو سب کچھ مل جائے تب بھی کمی ہی نظر آتی ہے۔",
+  "en": "The ungrateful sees lack even after having everything.",
+  "date": "2026-11-15",
+  "slug": "the-ungrateful-sees-lack-even-after-having-everything"
  },
  {
   "id": "q075",
-  "cat": "tanhai",
-  "ur": "جو لوگ زیادہ ہنستے ہیں، اکثر وہی اندر سے سب سے زیادہ تنہا ہوتے ہیں۔",
-  "en": "Those who laugh the most are often the loneliest inside.",
-  "date": "2026-11-09"
+  "cat": "ilm",
+  "ur": "استاد کی عزت کرنے والے کبھی ناکام نہیں ہوتے۔",
+  "en": "Those who respect their teachers never fail.",
+  "date": "2026-11-15",
+  "slug": "those-who-respect-their-teachers-never-fail"
  },
  {
   "id": "q076",
-  "cat": "mohabbat",
-  "ur": "اظہار ضروری نہیں، احساس ضروری ہے۔",
-  "en": "Expression isn't essential; feeling is.",
-  "date": "2026-11-09"
+  "cat": "yaad",
+  "ur": "پرانی تصویریں خاموش ہوتی ہیں مگر بہت کچھ کہہ جاتی ہیں۔",
+  "en": "Old photographs are silent, yet they say so much.",
+  "date": "2026-11-15",
+  "slug": "old-photographs-are-silent-yet-they-say-so-much"
  },
  {
   "id": "q077",
-  "cat": "sad",
-  "ur": "غم کا کوئی وقت مقرر نہیں ہوتا، یہ کسی بھی لمحے آ ٹھہرتا ہے۔",
-  "en": "Sorrow keeps no schedule; it can settle in at any moment.",
-  "date": "2026-11-08"
+  "cat": "barish",
+  "ur": "بادل گرجتے ہیں تو لگتا ہے کوئی بھولی بات یاد دلا رہا ہے۔",
+  "en": "When the clouds thunder, it feels like someone is reminding you of a forgotten word.",
+  "date": "2026-11-15",
+  "slug": "when-the-clouds-thunder-it-feels-like-someone-is-reminding"
  },
  {
   "id": "q078",
-  "cat": "dosti",
-  "ur": "ایک سچا دوست ہزار رشتوں پر بھاری ہوتا ہے۔",
-  "en": "One true friend outweighs a thousand relations.",
-  "date": "2026-11-08"
+  "cat": "tanhai",
+  "ur": "اکیلا پن برا نہیں، برا وہ ساتھ ہے جو انسان کو تنہا کر دے۔",
+  "en": "Being alone is not bad; bad is the company that leaves you lonelier.",
+  "date": "2026-11-15",
+  "slug": "being-alone-is-not-bad-bad-is-the-company-that-leaves-you"
  },
  {
   "id": "q079",
-  "cat": "maa-baap",
-  "ur": "باپ کی خاموش محنت اولاد کے خوابوں کی بنیاد ہوتی ہے۔",
-  "en": "A father's silent labour is the foundation of his children's dreams.",
-  "date": "2026-11-08"
+  "cat": "mohabbat",
+  "ur": "محبت کا پہلا سبق صبر اور آخری سبق قربانی ہے۔",
+  "en": "The first lesson of love is patience and the last is sacrifice.",
+  "date": "2026-11-14",
+  "slug": "the-first-lesson-of-love-is-patience-and-the-last-is"
  },
  {
   "id": "q080",
-  "cat": "behan-bhai",
-  "ur": "بھائی کی ایک مسکراہٹ بہن کے لیے پوری عید ہے۔",
-  "en": "A brother's single smile is a whole Eid for his sister.",
-  "date": "2026-11-08"
+  "cat": "sad",
+  "ur": "آنکھوں میں نمی ہو تو لفظ ساتھ چھوڑ دیتے ہیں۔",
+  "en": "When the eyes are wet, words desert you.",
+  "date": "2026-11-14",
+  "slug": "when-the-eyes-are-wet-words-desert-you"
  },
  {
   "id": "q081",
-  "cat": "zindagi",
-  "ur": "جو ملا اس پر شکر کرو، جو نہ ملا اس میں بھی حکمت ہے۔",
-  "en": "Be thankful for what you got; there is wisdom in what you didn't.",
-  "date": "2026-11-07"
+  "cat": "dosti",
+  "ur": "دوستی کا رشتہ خون کا نہیں ہوتا مگر اکثر خون کے رشتوں سے بڑھ کر نبھایا جاتا ہے۔",
+  "en": "Friendship isn't a bond of blood, yet it is often kept better than blood ties.",
+  "date": "2026-11-14",
+  "slug": "friendship-isn-t-a-bond-of-blood-yet-it-is-often-kept"
  },
  {
   "id": "q082",
-  "cat": "islamic",
-  "ur": "رزقِ حلال میں وہ برکت ہے جو دولت کے انباروں میں نہیں۔",
-  "en": "Halal earning holds a blessing that heaps of wealth do not.",
-  "date": "2026-11-07"
+  "cat": "maa-baap",
+  "ur": "ماں بوڑھی ہو جائے تو بھی بچے کے لیے وہی پرانی ماں رہتی ہے۔",
+  "en": "Even when she grows old, a mother remains the same mother to her child.",
+  "date": "2026-11-14",
+  "slug": "even-when-she-grows-old-a-mother-remains-the-same-mother"
  },
  {
   "id": "q083",
-  "cat": "motivational",
-  "ur": "اپنی صلاحیتوں پر یقین رکھو، دنیا خود تم پر یقین کرے گی۔",
-  "en": "Believe in your abilities, and the world will believe in you.",
-  "date": "2026-11-07"
+  "cat": "behan-bhai",
+  "ur": "بہنیں گھر کی رونق ہوتی ہیں، ان کے جانے سے آنگن سونا ہو جاتا ہے۔",
+  "en": "Sisters are the glow of a home; when they leave, the courtyard falls quiet.",
+  "date": "2026-11-14",
+  "slug": "sisters-are-the-glow-of-a-home-when-they-leave-the"
  },
  {
   "id": "q084",
-  "cat": "waqt",
-  "ur": "جو لمحہ ہاتھ میں ہے وہی اصل دولت ہے۔",
-  "en": "The moment in your hand is the real wealth.",
-  "date": "2026-11-07"
+  "cat": "zindagi",
+  "ur": "زندگی کا اصل حسن چھوٹی چھوٹی خوشیوں میں ہے۔",
+  "en": "The real beauty of life lies in small joys.",
+  "date": "2026-11-14",
+  "slug": "the-real-beauty-of-life-lies-in-small-joys"
  },
  {
   "id": "q085",
-  "cat": "yaad",
-  "ur": "کسی کی یاد میں مسکرانا بھی ایک عجیب سا درد ہے۔",
-  "en": "Smiling at the thought of someone is a strange kind of pain.",
-  "date": "2026-11-06"
+  "cat": "islamic",
+  "ur": "صبر کرنے والوں کی مدد اللہ کی طرف سے آتی ہے۔",
+  "en": "Help from Allah comes to those who are patient.",
+  "date": "2026-11-13",
+  "slug": "help-from-allah-comes-to-those-who-are-patient"
  },
  {
   "id": "q086",
-  "cat": "barish",
-  "ur": "آنسو اور بارش میں فرق صرف اتنا ہے کہ بارش سب کو نظر آتی ہے۔",
-  "en": "The only difference between tears and rain is that everyone can see the rain.",
-  "date": "2026-11-06"
+  "cat": "motivational",
+  "ur": "جو آج کا کام کل پر چھوڑتا ہے وہ کامیابی کو بھی کل پر چھوڑ دیتا ہے۔",
+  "en": "One who leaves today's work for tomorrow leaves success for tomorrow too.",
+  "date": "2026-11-13",
+  "slug": "one-who-leaves-today-s-work-for-tomorrow-leaves-success"
  },
  {
   "id": "q087",
-  "cat": "tanhai",
-  "ur": "تنہائی کی عادت ہو جائے تو شور سے ڈر لگنے لگتا ہے۔",
-  "en": "Once you get used to solitude, noise starts to feel frightening.",
-  "date": "2026-11-06"
+  "cat": "waqt",
+  "ur": "وقت بدلتے دیر نہیں لگتی، اس لیے کسی کو حقیر نہ سمجھو۔",
+  "en": "Time takes no time to change, so never look down on anyone.",
+  "date": "2026-11-13",
+  "slug": "time-takes-no-time-to-change-so-never-look-down-on-anyone"
  },
  {
   "id": "q088",
-  "cat": "mohabbat",
-  "ur": "جو دل سے چاہتا ہے وہ بدلے میں کچھ نہیں مانگتا۔",
-  "en": "One who loves from the heart asks for nothing in return.",
-  "date": "2026-11-06"
+  "cat": "sabr",
+  "ur": "ہر مشکل کے بعد آسانی ضرور آتی ہے، بس انتظار کی عادت ڈال لو۔",
+  "en": "Ease follows every hardship; just learn to wait.",
+  "date": "2026-11-13",
+  "slug": "ease-follows-every-hardship-just-learn-to-wait"
  },
  {
   "id": "q089",
-  "cat": "sad",
-  "ur": "کبھی کبھی رونے کے لیے بھی ایک خاموش کونا چاہیے ہوتا ہے۔",
-  "en": "Sometimes even crying needs a quiet corner.",
-  "date": "2026-11-05"
+  "cat": "shukar",
+  "ur": "صحت، سکون اور اپنے لوگ، یہ تین نعمتیں ہر دولت سے بڑی ہیں۔",
+  "en": "Health, peace and loved ones are greater than any wealth.",
+  "date": "2026-11-13",
+  "slug": "health-peace-and-loved-ones-are-greater-than-any-wealth"
  },
  {
   "id": "q090",
-  "cat": "dosti",
-  "ur": "دوستی میں حساب کتاب نہیں ہوتا، صرف خلوص ہوتا ہے۔",
-  "en": "Friendship has no ledger, only sincerity.",
-  "date": "2026-11-05"
+  "cat": "ilm",
+  "ur": "پڑھنے والا ایک زندگی میں ہزاروں زندگیاں جی لیتا ہے۔",
+  "en": "A reader lives thousands of lives in one.",
+  "date": "2026-11-13",
+  "slug": "a-reader-lives-thousands-of-lives-in-one"
  },
  {
   "id": "q091",
-  "cat": "maa-baap",
-  "ur": "ماں باپ کی قدر وہ جانتے ہیں جن کے سر سے یہ سایہ اٹھ گیا ہو۔",
-  "en": "Those who have lost this shade over their heads know the value of parents.",
-  "date": "2026-11-05"
+  "cat": "yaad",
+  "ur": "یاد کا کوئی موسم نہیں ہوتا، یہ ہر موسم میں دستک دیتی ہے۔",
+  "en": "Memory has no season; it knocks in every one.",
+  "date": "2026-11-12",
+  "slug": "memory-has-no-season-it-knocks-in-every-one"
  },
  {
   "id": "q092",
-  "cat": "behan-bhai",
-  "ur": "بہن کی دعا بھائی کے لیے ڈھال بن جاتی ہے۔",
-  "en": "A sister's prayer becomes a shield for her brother.",
-  "date": "2026-11-05"
+  "cat": "barish",
+  "ur": "بارش کی پہلی بوند دعا کی قبولیت جیسی لگتی ہے۔",
+  "en": "The first drop of rain feels like a prayer being answered.",
+  "date": "2026-11-12",
+  "slug": "the-first-drop-of-rain-feels-like-a-prayer-being-answered"
  },
  {
   "id": "q093",
-  "cat": "zindagi",
-  "ur": "زندگی ہمیں وہ سکھاتی ہے جو کتابیں نہیں سکھا سکتیں۔",
-  "en": "Life teaches us what books cannot.",
-  "date": "2026-11-04"
+  "cat": "tanhai",
+  "ur": "جو لوگ زیادہ ہنستے ہیں، اکثر وہی اندر سے سب سے زیادہ تنہا ہوتے ہیں۔",
+  "en": "Those who laugh the most are often the loneliest inside.",
+  "date": "2026-11-12",
+  "slug": "those-who-laugh-the-most-are-often-the-loneliest-inside"
  },
  {
   "id": "q094",
-  "cat": "islamic",
-  "ur": "جس کا دل اللہ کے ذکر سے آباد ہو، اسے ویرانی کا خوف نہیں رہتا۔",
-  "en": "A heart alive with Allah's remembrance never fears desolation.",
-  "date": "2026-11-04"
+  "cat": "mohabbat",
+  "ur": "اظہار ضروری نہیں، احساس ضروری ہے۔",
+  "en": "Expression isn't essential; feeling is.",
+  "date": "2026-11-12",
+  "slug": "expression-isn-t-essential-feeling-is"
  },
  {
   "id": "q095",
-  "cat": "motivational",
-  "ur": "گرنا کوئی شرم کی بات نہیں، گر کر نہ اٹھنا شرم کی بات ہے۔",
-  "en": "Falling is no shame; not rising after a fall is.",
-  "date": "2026-11-04"
+  "cat": "sad",
+  "ur": "غم کا کوئی وقت مقرر نہیں ہوتا، یہ کسی بھی لمحے آ ٹھہرتا ہے۔",
+  "en": "Sorrow keeps no schedule; it can settle in at any moment.",
+  "date": "2026-11-12",
+  "slug": "sorrow-keeps-no-schedule-it-can-settle-in-at-any-moment"
  },
  {
   "id": "q096",
-  "cat": "waqt",
-  "ur": "وقت کسی کا انتظار نہیں کرتا، چاہے بادشاہ ہو یا فقیر۔",
-  "en": "Time waits for no one, king or beggar.",
-  "date": "2026-11-04"
+  "cat": "dosti",
+  "ur": "ایک سچا دوست ہزار رشتوں پر بھاری ہوتا ہے۔",
+  "en": "One true friend outweighs a thousand relations.",
+  "date": "2026-11-12",
+  "slug": "one-true-friend-outweighs-a-thousand-relations"
  },
  {
   "id": "q097",
-  "cat": "yaad",
-  "ur": "بھولنا آسان ہوتا تو دنیا میں کوئی دل نہ ٹوٹتا۔",
-  "en": "If forgetting were easy, no heart in this world would ever break.",
-  "date": "2026-11-03"
+  "cat": "maa-baap",
+  "ur": "باپ کی خاموش محنت اولاد کے خوابوں کی بنیاد ہوتی ہے۔",
+  "en": "A father's silent labour is the foundation of his children's dreams.",
+  "date": "2026-11-11",
+  "slug": "a-father-s-silent-labour-is-the-foundation-of-his-children"
  },
  {
   "id": "q098",
-  "cat": "barish",
-  "ur": "جب آسمان رو پڑتا ہے تو زمین مسکرا اٹھتی ہے۔",
-  "en": "When the sky weeps, the earth breaks into a smile.",
-  "date": "2026-11-03"
+  "cat": "behan-bhai",
+  "ur": "بھائی کی ایک مسکراہٹ بہن کے لیے پوری عید ہے۔",
+  "en": "A brother's single smile is a whole Eid for his sister.",
+  "date": "2026-11-11",
+  "slug": "a-brother-s-single-smile-is-a-whole-eid-for-his-sister"
  },
  {
   "id": "q099",
-  "cat": "tanhai",
-  "ur": "کبھی کبھی خاموش رہ جانا ہی سب سے بڑا اظہار ہوتا ہے۔",
-  "en": "Sometimes staying silent is the loudest way to express yourself.",
-  "date": "2026-11-03"
+  "cat": "zindagi",
+  "ur": "جو ملا اس پر شکر کرو، جو نہ ملا اس میں بھی حکمت ہے۔",
+  "en": "Be thankful for what you got; there is wisdom in what you didn't.",
+  "date": "2026-11-11",
+  "slug": "be-thankful-for-what-you-got-there-is-wisdom-in-what-you"
  },
  {
   "id": "q100",
-  "cat": "mohabbat",
-  "ur": "محبت آنکھوں میں اترتی ہے اور روح میں بس جاتی ہے۔",
-  "en": "Love enters through the eyes and settles in the soul.",
-  "date": "2026-11-03"
+  "cat": "islamic",
+  "ur": "رزقِ حلال میں وہ برکت ہے جو دولت کے انباروں میں نہیں۔",
+  "en": "Halal earning holds a blessing that heaps of wealth do not.",
+  "date": "2026-11-11",
+  "slug": "halal-earning-holds-a-blessing-that-heaps-of-wealth-do-not"
  },
  {
   "id": "q101",
-  "cat": "sad",
-  "ur": "امیدیں ٹوٹتی ہیں تو آواز نہیں آتی مگر درد بہت ہوتا ہے۔",
-  "en": "Broken hopes make no sound, but they hurt terribly.",
-  "date": "2026-11-02"
+  "cat": "motivational",
+  "ur": "اپنی صلاحیتوں پر یقین رکھو، دنیا خود تم پر یقین کرے گی۔",
+  "en": "Believe in your abilities, and the world will believe in you.",
+  "date": "2026-11-11",
+  "slug": "believe-in-your-abilities-and-the-world-will-believe-in"
  },
  {
   "id": "q102",
-  "cat": "dosti",
-  "ur": "دوستوں کی پہچان مشکل وقت میں ہوتی ہے۔",
-  "en": "Friends are recognised in hard times.",
-  "date": "2026-11-02"
+  "cat": "waqt",
+  "ur": "جو لمحہ ہاتھ میں ہے وہی اصل دولت ہے۔",
+  "en": "The moment in your hand is the real wealth.",
+  "date": "2026-11-11",
+  "slug": "the-moment-in-your-hand-is-the-real-wealth"
  },
  {
   "id": "q103",
-  "cat": "maa-baap",
-  "ur": "ماں کے ہاتھ کی روٹی میں جو برکت ہے وہ کسی دسترخوان میں نہیں۔",
-  "en": "The blessing in a mother's bread is found at no other table.",
-  "date": "2026-11-02"
+  "cat": "sabr",
+  "ur": "غصے میں خاموش رہنا صبر کی سب سے اونچی صورت ہے۔",
+  "en": "Staying silent in anger is the highest form of patience.",
+  "date": "2026-11-10",
+  "slug": "staying-silent-in-anger-is-the-highest-form-of-patience"
  },
  {
   "id": "q104",
-  "cat": "behan-bhai",
-  "ur": "جس کے پاس بھائی بہن ہوں وہ کبھی اکیلا نہیں ہوتا۔",
-  "en": "One who has siblings is never truly alone.",
-  "date": "2026-11-02"
+  "cat": "shukar",
+  "ur": "ایک نوالہ بھی کھانے کو ملے تو اس کا شکر ادا کرو۔",
+  "en": "Be thankful even for a single morsel.",
+  "date": "2026-11-10",
+  "slug": "be-thankful-even-for-a-single-morsel"
  },
  {
   "id": "q105",
-  "cat": "zindagi",
-  "ur": "ہر غلطی ایک سبق ہے، بس سیکھنے والا چاہیے۔",
-  "en": "Every mistake is a lesson; it only needs a learner.",
-  "date": "2026-11-01"
+  "cat": "ilm",
+  "ur": "علم روشنی ہے اور جہالت اندھیرا۔",
+  "en": "Knowledge is light and ignorance is darkness.",
+  "date": "2026-11-10",
+  "slug": "knowledge-is-light-and-ignorance-is-darkness"
  },
  {
   "id": "q106",
-  "cat": "islamic",
-  "ur": "توبہ کا دروازہ ہر لمحے کھلا ہے، بس پلٹنے کی دیر ہے۔",
-  "en": "The door of repentance is always open; you only need to turn back.",
-  "date": "2026-11-01"
+  "cat": "yaad",
+  "ur": "کسی کی یاد میں مسکرانا بھی ایک عجیب سا درد ہے۔",
+  "en": "Smiling at the thought of someone is a strange kind of pain.",
+  "date": "2026-11-10",
+  "slug": "smiling-at-the-thought-of-someone-is-a-strange-kind-of"
  },
  {
   "id": "q107",
-  "cat": "motivational",
-  "ur": "بڑی منزل کے لیے بڑے خواب اور اس سے بھی بڑی محنت درکار ہوتی ہے۔",
-  "en": "A big destination needs big dreams and even bigger effort.",
-  "date": "2026-11-01"
+  "cat": "barish",
+  "ur": "آنسو اور بارش میں فرق صرف اتنا ہے کہ بارش سب کو نظر آتی ہے۔",
+  "en": "The only difference between tears and rain is that everyone can see the rain.",
+  "date": "2026-11-10",
+  "slug": "the-only-difference-between-tears-and-rain-is-that"
  },
  {
   "id": "q108",
-  "cat": "waqt",
-  "ur": "صبر کر، وقت کا پہیہ ہمیشہ ایک سا نہیں رہتا۔",
-  "en": "Be patient; the wheel of time doesn't stay the same forever.",
-  "date": "2026-11-01"
+  "cat": "tanhai",
+  "ur": "تنہائی کی عادت ہو جائے تو شور سے ڈر لگنے لگتا ہے۔",
+  "en": "Once you get used to solitude, noise starts to feel frightening.",
+  "date": "2026-11-10",
+  "slug": "once-you-get-used-to-solitude-noise-starts-to-feel"
  },
  {
   "id": "q109",
-  "cat": "yaad",
-  "ur": "چائے کی ہر چسکی میں کسی کی پرانی باتیں گھل جاتی ہیں۔",
-  "en": "In every sip of tea, someone's old conversations dissolve.",
-  "date": "2026-10-31"
+  "cat": "mohabbat",
+  "ur": "جو دل سے چاہتا ہے وہ بدلے میں کچھ نہیں مانگتا۔",
+  "en": "One who loves from the heart asks for nothing in return.",
+  "date": "2026-11-09",
+  "slug": "one-who-loves-from-the-heart-asks-for-nothing-in-return"
  },
  {
   "id": "q110",
-  "cat": "barish",
-  "ur": "کھڑکی کے شیشے پر ٹپکتی بوندیں کسی کا نام لکھ جاتی ہیں۔",
-  "en": "Drops trickling down the window glass write out someone's name.",
-  "date": "2026-10-31"
+  "cat": "sad",
+  "ur": "کبھی کبھی رونے کے لیے بھی ایک خاموش کونا چاہیے ہوتا ہے۔",
+  "en": "Sometimes even crying needs a quiet corner.",
+  "date": "2026-11-09",
+  "slug": "sometimes-even-crying-needs-a-quiet-corner"
  },
  {
   "id": "q111",
-  "cat": "tanhai",
-  "ur": "دل کا بوجھ الفاظ سے نہیں، کسی اپنے کی موجودگی سے ہلکا ہوتا ہے۔",
-  "en": "The heart's burden is lightened not by words but by the presence of someone dear.",
-  "date": "2026-10-31"
+  "cat": "dosti",
+  "ur": "دوستی میں حساب کتاب نہیں ہوتا، صرف خلوص ہوتا ہے۔",
+  "en": "Friendship has no ledger, only sincerity.",
+  "date": "2026-11-09",
+  "slug": "friendship-has-no-ledger-only-sincerity"
  },
  {
   "id": "q112",
-  "cat": "mohabbat",
-  "ur": "چاہت کا اصل امتحان ساتھ نبھانے میں ہے، ساتھ ملنے میں نہیں۔",
-  "en": "The real test of love lies in staying together, not in merely meeting.",
-  "date": "2026-10-31"
+  "cat": "maa-baap",
+  "ur": "ماں باپ کی قدر وہ جانتے ہیں جن کے سر سے یہ سایہ اٹھ گیا ہو۔",
+  "en": "Those who have lost this shade over their heads know the value of parents.",
+  "date": "2026-11-09",
+  "slug": "those-who-have-lost-this-shade-over-their-heads-know-the"
  },
  {
   "id": "q113",
-  "cat": "sad",
-  "ur": "جو اندر سے ٹوٹ جائے وہ باہر سے بہت مضبوط دکھائی دیتا ہے۔",
-  "en": "One who is broken inside often looks strongest outside.",
-  "date": "2026-10-30"
+  "cat": "behan-bhai",
+  "ur": "بہن کی دعا بھائی کے لیے ڈھال بن جاتی ہے۔",
+  "en": "A sister's prayer becomes a shield for her brother.",
+  "date": "2026-11-09",
+  "slug": "a-sister-s-prayer-becomes-a-shield-for-her-brother"
  },
  {
   "id": "q114",
-  "cat": "dosti",
-  "ur": "اچھے دوست زندگی کا سب سے خوبصورت تحفہ ہیں۔",
-  "en": "Good friends are life's most beautiful gift.",
-  "date": "2026-10-30"
+  "cat": "zindagi",
+  "ur": "زندگی ہمیں وہ سکھاتی ہے جو کتابیں نہیں سکھا سکتیں۔",
+  "en": "Life teaches us what books cannot.",
+  "date": "2026-11-09",
+  "slug": "life-teaches-us-what-books-cannot"
  },
  {
   "id": "q115",
-  "cat": "maa-baap",
-  "ur": "والدین کے چہرے کی مسکراہٹ اولاد کی سب سے بڑی کامیابی ہے۔",
-  "en": "A smile on your parents' faces is a child's greatest success.",
-  "date": "2026-10-30"
+  "cat": "islamic",
+  "ur": "جس کا دل اللہ کے ذکر سے آباد ہو، اسے ویرانی کا خوف نہیں رہتا۔",
+  "en": "A heart alive with Allah's remembrance never fears desolation.",
+  "date": "2026-11-08",
+  "slug": "a-heart-alive-with-allah-s-remembrance-never-fears"
  },
  {
   "id": "q116",
-  "cat": "behan-bhai",
-  "ur": "بڑے ہو کر بہن بھائی سب سے اچھے دوست بن جاتے ہیں۔",
-  "en": "Siblings grow up to become the best of friends.",
-  "date": "2026-10-30"
+  "cat": "motivational",
+  "ur": "گرنا کوئی شرم کی بات نہیں، گر کر نہ اٹھنا شرم کی بات ہے۔",
+  "en": "Falling is no shame; not rising after a fall is.",
+  "date": "2026-11-08",
+  "slug": "falling-is-no-shame-not-rising-after-a-fall-is"
  },
  {
   "id": "q117",
-  "cat": "zindagi",
-  "ur": "زندگی میں لوگ نہیں، رویے یاد رہ جاتے ہیں۔",
-  "en": "In life, it is attitudes, not people, that are remembered.",
-  "date": "2026-10-29"
+  "cat": "waqt",
+  "ur": "وقت کسی کا انتظار نہیں کرتا، چاہے بادشاہ ہو یا فقیر۔",
+  "en": "Time waits for no one, king or beggar.",
+  "date": "2026-11-08",
+  "slug": "time-waits-for-no-one-king-or-beggar"
  },
  {
   "id": "q118",
-  "cat": "islamic",
-  "ur": "نیکی چھوٹی ہو یا بڑی، خلوص سے کی جائے تو بڑی بن جاتی ہے۔",
-  "en": "A good deed, big or small, becomes big when done sincerely.",
-  "date": "2026-10-29"
+  "cat": "sabr",
+  "ur": "جلد بازی نقصان دیتی ہے اور صبر کامیابی۔",
+  "en": "Haste brings loss and patience brings success.",
+  "date": "2026-11-08",
+  "slug": "haste-brings-loss-and-patience-brings-success"
  },
  {
   "id": "q119",
-  "cat": "motivational",
-  "ur": "حالات بدلنے ہیں تو پہلے خود کو بدلو۔",
-  "en": "If you want to change your circumstances, change yourself first.",
-  "date": "2026-10-29"
+  "cat": "shukar",
+  "ur": "شکر کرنے والی زبان دعا دینے والی زبان بن جاتی ہے۔",
+  "en": "A thankful tongue becomes a praying tongue.",
+  "date": "2026-11-08",
+  "slug": "a-thankful-tongue-becomes-a-praying-tongue"
  },
  {
   "id": "q120",
-  "cat": "waqt",
-  "ur": "وقت پر کیا ہوا چھوٹا کام بعد کے بڑے کام سے بہتر ہے۔",
-  "en": "A small task done on time beats a big one done late.",
-  "date": "2026-10-29"
+  "cat": "ilm",
+  "ur": "سیکھنے کی کوئی عمر نہیں ہوتی، ہر دن ایک نیا سبق ہے۔",
+  "en": "Learning has no age; every day is a new lesson.",
+  "date": "2026-11-08",
+  "slug": "learning-has-no-age-every-day-is-a-new-lesson"
  },
  {
   "id": "q121",
   "cat": "yaad",
-  "ur": "یادیں وہ سرمایہ ہیں جسے وقت کبھی لوٹ نہیں سکتا۔",
-  "en": "Memories are a wealth that time can never plunder.",
-  "date": "2026-10-28"
+  "ur": "بھولنا آسان ہوتا تو دنیا میں کوئی دل نہ ٹوٹتا۔",
+  "en": "If forgetting were easy, no heart in this world would ever break.",
+  "date": "2026-11-07",
+  "slug": "if-forgetting-were-easy-no-heart-in-this-world-would-ever"
  },
  {
   "id": "q122",
   "cat": "barish",
-  "ur": "ساون کی جھڑی میں دل اکثر ماضی کی گلیوں میں نکل جاتا ہے۔",
-  "en": "In the monsoon drizzle, the heart often wanders off into the lanes of the past.",
-  "date": "2026-10-28"
+  "ur": "جب آسمان رو پڑتا ہے تو زمین مسکرا اٹھتی ہے۔",
+  "en": "When the sky weeps, the earth breaks into a smile.",
+  "date": "2026-11-07",
+  "slug": "when-the-sky-weeps-the-earth-breaks-into-a-smile"
  },
  {
   "id": "q123",
   "cat": "tanhai",
-  "ur": "تنہا شخص کی سب سے بڑی دولت اس کے خواب ہوتے ہیں۔",
-  "en": "A lonely person's greatest wealth is their dreams.",
-  "date": "2026-10-28"
+  "ur": "کبھی کبھی خاموش رہ جانا ہی سب سے بڑا اظہار ہوتا ہے۔",
+  "en": "Sometimes staying silent is the loudest way to express yourself.",
+  "date": "2026-11-07",
+  "slug": "sometimes-staying-silent-is-the-loudest-way-to-express"
  },
  {
   "id": "q124",
   "cat": "mohabbat",
-  "ur": "جس رشتے میں عزت نہ ہو، وہاں محبت زیادہ دیر نہیں ٹھہرتی۔",
-  "en": "Where there is no respect, love doesn't stay long.",
-  "date": "2026-10-28"
+  "ur": "محبت آنکھوں میں اترتی ہے اور روح میں بس جاتی ہے۔",
+  "en": "Love enters through the eyes and settles in the soul.",
+  "date": "2026-11-07",
+  "slug": "love-enters-through-the-eyes-and-settles-in-the-soul"
  },
  {
   "id": "q125",
   "cat": "sad",
-  "ur": "بے وفائی کا زخم وقت کے ساتھ بھرتا ہے مگر اعتماد کبھی واپس نہیں آتا۔",
-  "en": "The wound of betrayal heals with time, but trust never fully returns.",
-  "date": "2026-10-27"
+  "ur": "امیدیں ٹوٹتی ہیں تو آواز نہیں آتی مگر درد بہت ہوتا ہے۔",
+  "en": "Broken hopes make no sound, but they hurt terribly.",
+  "date": "2026-11-07",
+  "slug": "broken-hopes-make-no-sound-but-they-hurt-terribly"
  },
  {
   "id": "q126",
   "cat": "dosti",
-  "ur": "دوستی نبھانا مشکل نہیں، بس دل بڑا ہونا چاہیے۔",
-  "en": "Keeping a friendship isn't hard; you just need a big heart.",
-  "date": "2026-10-27"
+  "ur": "دوستوں کی پہچان مشکل وقت میں ہوتی ہے۔",
+  "en": "Friends are recognised in hard times.",
+  "date": "2026-11-07",
+  "slug": "friends-are-recognised-in-hard-times"
  },
  {
   "id": "q127",
   "cat": "maa-baap",
-  "ur": "باپ کی ڈانٹ میں بھی اولاد کی بھلائی چھپی ہوتی ہے۔",
-  "en": "Even a father's scolding hides his child's good.",
-  "date": "2026-10-27"
+  "ur": "ماں کے ہاتھ کی روٹی میں جو برکت ہے وہ کسی دسترخوان میں نہیں۔",
+  "en": "The blessing in a mother's bread is found at no other table.",
+  "date": "2026-11-06",
+  "slug": "the-blessing-in-a-mother-s-bread-is-found-at-no-other"
  },
  {
   "id": "q128",
   "cat": "behan-bhai",
-  "ur": "بہن کی ڈانٹ بھی ماں کی نصیحت جیسی لگتی ہے۔",
-  "en": "Even a sister's scolding sounds like a mother's advice.",
-  "date": "2026-10-27"
+  "ur": "جس کے پاس بھائی بہن ہوں وہ کبھی اکیلا نہیں ہوتا۔",
+  "en": "One who has siblings is never truly alone.",
+  "date": "2026-11-06",
+  "slug": "one-who-has-siblings-is-never-truly-alone"
  },
  {
   "id": "q129",
   "cat": "zindagi",
-  "ur": "جو دل میں سچ اور زبان پر نرمی رکھتا ہے وہ ہر دل میں گھر بنا لیتا ہے۔",
-  "en": "One with truth in the heart and softness on the tongue builds a home in every heart.",
-  "date": "2026-10-26"
+  "ur": "ہر غلطی ایک سبق ہے، بس سیکھنے والا چاہیے۔",
+  "en": "Every mistake is a lesson; it only needs a learner.",
+  "date": "2026-11-06",
+  "slug": "every-mistake-is-a-lesson-it-only-needs-a-learner"
  },
  {
   "id": "q130",
   "cat": "islamic",
-  "ur": "سچ بولنا عبادت ہے اور جھوٹ بولنا اپنے آپ سے دشمنی۔",
-  "en": "Speaking truth is worship; lying is enmity with yourself.",
-  "date": "2026-10-26"
+  "ur": "توبہ کا دروازہ ہر لمحے کھلا ہے، بس پلٹنے کی دیر ہے۔",
+  "en": "The door of repentance is always open; you only need to turn back.",
+  "date": "2026-11-06",
+  "slug": "the-door-of-repentance-is-always-open-you-only-need-to"
  },
  {
   "id": "q131",
   "cat": "motivational",
-  "ur": "صبر اور محنت مل جائیں تو ناممکن بھی ممکن ہو جاتا ہے۔",
-  "en": "When patience and hard work join, even the impossible becomes possible.",
-  "date": "2026-10-26"
+  "ur": "بڑی منزل کے لیے بڑے خواب اور اس سے بھی بڑی محنت درکار ہوتی ہے۔",
+  "en": "A big destination needs big dreams and even bigger effort.",
+  "date": "2026-11-06",
+  "slug": "a-big-destination-needs-big-dreams-and-even-bigger-effort"
  },
  {
   "id": "q132",
   "cat": "waqt",
-  "ur": "کل کا انتظار کرنے والے اکثر آج کو کھو دیتے ہیں۔",
-  "en": "Those who wait for tomorrow often lose today.",
-  "date": "2026-10-26"
+  "ur": "صبر کر، وقت کا پہیہ ہمیشہ ایک سا نہیں رہتا۔",
+  "en": "Be patient; the wheel of time doesn't stay the same forever.",
+  "date": "2026-11-06",
+  "slug": "be-patient-the-wheel-of-time-doesn-t-stay-the-same-forever"
  },
  {
   "id": "q133",
-  "cat": "yaad",
-  "ur": "جو لمحے ساتھ گزرے، وہی عمر بھر کا اثاثہ بن گئے۔",
-  "en": "The moments we spent together became the treasure of a lifetime.",
-  "date": "2026-10-25"
+  "cat": "sabr",
+  "ur": "صبر کرو کیونکہ ہر چیز کا ایک وقت مقرر ہے۔",
+  "en": "Be patient, for everything has its appointed time.",
+  "date": "2026-11-05",
+  "slug": "be-patient-for-everything-has-its-appointed-time"
  },
  {
   "id": "q134",
-  "cat": "barish",
-  "ur": "بارش کے بعد کی دھوپ بتاتی ہے کہ ہر مشکل کے بعد روشنی ہے۔",
-  "en": "The sunshine after rain says there is light after every hardship.",
-  "date": "2026-10-25"
+  "cat": "shukar",
+  "ur": "دوسروں کی نعمتیں دیکھ کر جلنے کے بجائے اپنی نعمتیں گن لو۔",
+  "en": "Instead of envying others' blessings, count your own.",
+  "date": "2026-11-05",
+  "slug": "instead-of-envying-others-blessings-count-your-own"
  },
  {
   "id": "q135",
-  "cat": "tanhai",
-  "ur": "جو ٹوٹ کر تنہا ہوا ہو، وہ جڑنے کی قیمت جانتا ہے۔",
-  "en": "One who has been broken and left alone knows the value of being mended.",
-  "date": "2026-10-25"
+  "cat": "ilm",
+  "ur": "جو بات سمجھ نہ آئے اسے پوچھ لینا بہادری ہے۔",
+  "en": "Asking about what you don't understand is bravery.",
+  "date": "2026-11-05",
+  "slug": "asking-about-what-you-don-t-understand-is-bravery"
  },
  {
   "id": "q136",
-  "cat": "mohabbat",
-  "ur": "محبت کا مطلب ہے کسی کو اس کی خامیوں سمیت قبول کرنا۔",
-  "en": "To love is to accept someone along with their flaws.",
-  "date": "2026-10-25"
+  "cat": "yaad",
+  "ur": "چائے کی ہر چسکی میں کسی کی پرانی باتیں گھل جاتی ہیں۔",
+  "en": "In every sip of tea, someone's old conversations dissolve.",
+  "date": "2026-11-05",
+  "slug": "in-every-sip-of-tea-someone-s-old-conversations-dissolve"
  },
  {
   "id": "q137",
-  "cat": "sad",
-  "ur": "دکھ بانٹنے سے کم ہوتا ہے، مگر بانٹنے والا بھی تو ہو۔",
-  "en": "Sorrow lessens when shared — if only there were someone to share it with.",
-  "date": "2026-10-24"
+  "cat": "barish",
+  "ur": "کھڑکی کے شیشے پر ٹپکتی بوندیں کسی کا نام لکھ جاتی ہیں۔",
+  "en": "Drops trickling down the window glass write out someone's name.",
+  "date": "2026-11-05",
+  "slug": "drops-trickling-down-the-window-glass-write-out-someone-s"
  },
  {
   "id": "q138",
-  "cat": "dosti",
-  "ur": "جو دوست آپ کے راز سنبھال لے وہ خزانے سے کم نہیں۔",
-  "en": "A friend who guards your secrets is no less than treasure.",
-  "date": "2026-10-24"
+  "cat": "tanhai",
+  "ur": "دل کا بوجھ الفاظ سے نہیں، کسی اپنے کی موجودگی سے ہلکا ہوتا ہے۔",
+  "en": "The heart's burden is lightened not by words but by the presence of someone dear.",
+  "date": "2026-11-05",
+  "slug": "the-heart-s-burden-is-lightened-not-by-words-but-by-the"
  },
  {
   "id": "q139",
-  "cat": "maa-baap",
-  "ur": "ماں کی گود دنیا کی سب سے محفوظ جگہ ہے۔",
-  "en": "A mother's lap is the safest place in the world.",
-  "date": "2026-10-24"
+  "cat": "mohabbat",
+  "ur": "چاہت کا اصل امتحان ساتھ نبھانے میں ہے، ساتھ ملنے میں نہیں۔",
+  "en": "The real test of love lies in staying together, not in merely meeting.",
+  "date": "2026-11-04",
+  "slug": "the-real-test-of-love-lies-in-staying-together-not-in"
  },
  {
   "id": "q140",
-  "cat": "behan-bhai",
-  "ur": "بھائی کا سایہ سر پر ہو تو دنیا کا کوئی غم قریب نہیں آتا۔",
-  "en": "With a brother's shade overhead, no worldly sorrow comes near.",
-  "date": "2026-10-24"
+  "cat": "sad",
+  "ur": "جو اندر سے ٹوٹ جائے وہ باہر سے بہت مضبوط دکھائی دیتا ہے۔",
+  "en": "One who is broken inside often looks strongest outside.",
+  "date": "2026-11-04",
+  "slug": "one-who-is-broken-inside-often-looks-strongest-outside"
  },
  {
   "id": "q141",
-  "cat": "zindagi",
-  "ur": "زندگی کا سفر تنہا شروع ہوتا ہے لیکن اچھے لوگ اسے خوبصورت بنا دیتے ہیں۔",
-  "en": "Life's journey starts alone, but good people make it beautiful.",
-  "date": "2026-10-23"
+  "cat": "dosti",
+  "ur": "اچھے دوست زندگی کا سب سے خوبصورت تحفہ ہیں۔",
+  "en": "Good friends are life's most beautiful gift.",
+  "date": "2026-11-04",
+  "slug": "good-friends-are-life-s-most-beautiful-gift"
  },
  {
   "id": "q142",
-  "cat": "islamic",
-  "ur": "جو دوسروں کے عیب چھپاتا ہے، اللہ اس کے عیب چھپا دیتا ہے۔",
-  "en": "One who hides others' faults, Allah hides theirs.",
-  "date": "2026-10-23"
+  "cat": "maa-baap",
+  "ur": "والدین کے چہرے کی مسکراہٹ اولاد کی سب سے بڑی کامیابی ہے۔",
+  "en": "A smile on your parents' faces is a child's greatest success.",
+  "date": "2026-11-04",
+  "slug": "a-smile-on-your-parents-faces-is-a-child-s-greatest"
  },
  {
   "id": "q143",
-  "cat": "motivational",
-  "ur": "لوگوں کی باتوں سے نہیں، اپنے کام سے پہچان بناؤ۔",
-  "en": "Build your identity through your work, not people's talk.",
-  "date": "2026-10-23"
+  "cat": "behan-bhai",
+  "ur": "بڑے ہو کر بہن بھائی سب سے اچھے دوست بن جاتے ہیں۔",
+  "en": "Siblings grow up to become the best of friends.",
+  "date": "2026-11-04",
+  "slug": "siblings-grow-up-to-become-the-best-of-friends"
  },
  {
   "id": "q144",
-  "cat": "waqt",
-  "ur": "وقت وہ آئینہ ہے جو سب کے چہرے بے نقاب کر دیتا ہے۔",
-  "en": "Time is a mirror that unmasks every face.",
-  "date": "2026-10-23"
+  "cat": "zindagi",
+  "ur": "زندگی میں لوگ نہیں، رویے یاد رہ جاتے ہیں۔",
+  "en": "In life, it is attitudes, not people, that are remembered.",
+  "date": "2026-11-04",
+  "slug": "in-life-it-is-attitudes-not-people-that-are-remembered"
  },
  {
   "id": "q145",
-  "cat": "yaad",
-  "ur": "کبھی کبھی ایک پرانا گیت پوری زندگی کا ورق پلٹ دیتا ہے۔",
-  "en": "Sometimes one old song turns the page on an entire life.",
-  "date": "2026-10-22"
+  "cat": "islamic",
+  "ur": "نیکی چھوٹی ہو یا بڑی، خلوص سے کی جائے تو بڑی بن جاتی ہے۔",
+  "en": "A good deed, big or small, becomes big when done sincerely.",
+  "date": "2026-11-03",
+  "slug": "a-good-deed-big-or-small-becomes-big-when-done-sincerely"
  },
  {
   "id": "q146",
-  "cat": "barish",
-  "ur": "بھیگی ہوئی شام میں تنہائی بھی ہمسفر لگتی ہے۔",
-  "en": "On a rain-soaked evening, even loneliness feels like a companion.",
-  "date": "2026-10-22"
+  "cat": "motivational",
+  "ur": "حالات بدلنے ہیں تو پہلے خود کو بدلو۔",
+  "en": "If you want to change your circumstances, change yourself first.",
+  "date": "2026-11-03",
+  "slug": "if-you-want-to-change-your-circumstances-change-yourself"
  },
  {
   "id": "q147",
-  "cat": "tanhai",
-  "ur": "چاند بھی تنہا ہے مگر پھر بھی پوری رات روشنی بانٹتا ہے۔",
-  "en": "The moon is lonely too, yet it shares its light all night long.",
-  "date": "2026-10-22"
+  "cat": "waqt",
+  "ur": "وقت پر کیا ہوا چھوٹا کام بعد کے بڑے کام سے بہتر ہے۔",
+  "en": "A small task done on time beats a big one done late.",
+  "date": "2026-11-03",
+  "slug": "a-small-task-done-on-time-beats-a-big-one-done-late"
  },
  {
   "id": "q148",
-  "cat": "mohabbat",
-  "ur": "کبھی کبھی محبت کا مطلب کسی کو جانے دینا ہوتا ہے۔",
-  "en": "Sometimes love means letting someone go.",
-  "date": "2026-10-22"
+  "cat": "sabr",
+  "ur": "جو ملنے والا ہے وہ دیر سے سہی مگر ضرور ملے گا۔",
+  "en": "What is meant for you will reach you, however late.",
+  "date": "2026-11-03",
+  "slug": "what-is-meant-for-you-will-reach-you-however-late"
  },
  {
   "id": "q149",
-  "cat": "sad",
-  "ur": "ہر مسکراہٹ خوشی کی علامت نہیں ہوتی۔",
-  "en": "Not every smile is a sign of happiness.",
-  "date": "2026-10-21"
+  "cat": "shukar",
+  "ur": "چھت، روٹی اور خیر خواہ لوگ بھی بڑی نعمتیں ہیں۔",
+  "en": "A roof, bread and well-wishers are great blessings too.",
+  "date": "2026-11-03",
+  "slug": "a-roof-bread-and-well-wishers-are-great-blessings-too"
  },
  {
   "id": "q150",
-  "cat": "dosti",
-  "ur": "دور رہ کر بھی جو دل کے قریب رہے وہی اصل دوست ہے۔",
-  "en": "One who stays close to the heart even from afar is the real friend.",
-  "date": "2026-10-21"
+  "cat": "ilm",
+  "ur": "علم انسان کو عاجز بناتا ہے، متکبر نہیں۔",
+  "en": "Knowledge makes a person humble, not arrogant.",
+  "date": "2026-11-03",
+  "slug": "knowledge-makes-a-person-humble-not-arrogant"
  },
  {
   "id": "q151",
-  "cat": "maa-baap",
-  "ur": "والدین کی دعائیں وہ چراغ ہیں جو اولاد کا راستہ روشن رکھتے ہیں۔",
-  "en": "Parents' prayers are lamps that keep their children's path lit.",
-  "date": "2026-10-21"
+  "cat": "yaad",
+  "ur": "یادیں وہ سرمایہ ہیں جسے وقت کبھی لوٹ نہیں سکتا۔",
+  "en": "Memories are a wealth that time can never plunder.",
+  "date": "2026-11-02",
+  "slug": "memories-are-a-wealth-that-time-can-never-plunder"
  },
  {
   "id": "q152",
-  "cat": "behan-bhai",
-  "ur": "سب سے سچا رشتہ وہ ہے جو بغیر مطلب کے نبھایا جائے، جیسے بہن بھائی کا۔",
-  "en": "The truest bond is the one kept without any motive, like that of siblings.",
-  "date": "2026-10-21"
+  "cat": "barish",
+  "ur": "ساون کی جھڑی میں دل اکثر ماضی کی گلیوں میں نکل جاتا ہے۔",
+  "en": "In the monsoon drizzle, the heart often wanders off into the lanes of the past.",
+  "date": "2026-11-02",
+  "slug": "in-the-monsoon-drizzle-the-heart-often-wanders-off-into"
  },
  {
   "id": "q153",
-  "cat": "zindagi",
-  "ur": "مسکراہٹ بانٹتے رہو، یہ سب سے سستی مگر سب سے قیمتی چیز ہے۔",
-  "en": "Keep sharing smiles; they are the cheapest yet most precious thing.",
-  "date": "2026-10-20"
+  "cat": "tanhai",
+  "ur": "تنہا شخص کی سب سے بڑی دولت اس کے خواب ہوتے ہیں۔",
+  "en": "A lonely person's greatest wealth is their dreams.",
+  "date": "2026-11-02",
+  "slug": "a-lonely-person-s-greatest-wealth-is-their-dreams"
  },
  {
   "id": "q154",
-  "cat": "islamic",
-  "ur": "حسد دل کی وہ آگ ہے جو سب سے پہلے اپنے ہی گھر کو جلاتی ہے۔",
-  "en": "Envy is a fire of the heart that first burns one's own house.",
-  "date": "2026-10-20"
+  "cat": "mohabbat",
+  "ur": "جس رشتے میں عزت نہ ہو، وہاں محبت زیادہ دیر نہیں ٹھہرتی۔",
+  "en": "Where there is no respect, love doesn't stay long.",
+  "date": "2026-11-02",
+  "slug": "where-there-is-no-respect-love-doesn-t-stay-long"
  },
  {
   "id": "q155",
-  "cat": "motivational",
-  "ur": "جو ہر روز تھوڑا سا بہتر ہوتا ہے، وہ ایک دن سب سے آگے ہوتا ہے۔",
-  "en": "One who improves a little every day is ahead of everyone one day.",
-  "date": "2026-10-20"
+  "cat": "sad",
+  "ur": "بے وفائی کا زخم وقت کے ساتھ بھرتا ہے مگر اعتماد کبھی واپس نہیں آتا۔",
+  "en": "The wound of betrayal heals with time, but trust never fully returns.",
+  "date": "2026-11-02",
+  "slug": "the-wound-of-betrayal-heals-with-time-but-trust-never"
  },
  {
   "id": "q156",
-  "cat": "waqt",
-  "ur": "گھڑی کی ٹک ٹک ہمیں یاد دلاتی ہے کہ زندگی گھٹ رہی ہے۔",
-  "en": "The tick of the clock reminds us that life is shrinking.",
-  "date": "2026-10-20"
+  "cat": "dosti",
+  "ur": "دوستی نبھانا مشکل نہیں، بس دل بڑا ہونا چاہیے۔",
+  "en": "Keeping a friendship isn't hard; you just need a big heart.",
+  "date": "2026-11-02",
+  "slug": "keeping-a-friendship-isn-t-hard-you-just-need-a-big-heart"
  },
  {
   "id": "q157",
-  "cat": "yaad",
-  "ur": "یاد آنا محبت کی نشانی ہے، اور بھلا دیا جانا اس سے بڑی تکلیف۔",
-  "en": "To be remembered is a sign of love, and to be forgotten is a far greater pain.",
-  "date": "2026-10-19"
+  "cat": "maa-baap",
+  "ur": "باپ کی ڈانٹ میں بھی اولاد کی بھلائی چھپی ہوتی ہے۔",
+  "en": "Even a father's scolding hides his child's good.",
+  "date": "2026-11-01",
+  "slug": "even-a-father-s-scolding-hides-his-child-s-good"
  },
  {
   "id": "q158",
-  "cat": "barish",
-  "ur": "بارش ہر چیز دھو دیتی ہے، سوائے ان یادوں کے جو دل پر لکھی ہوں۔",
-  "en": "Rain washes everything away, except the memories written on the heart.",
-  "date": "2026-10-19"
+  "cat": "behan-bhai",
+  "ur": "بہن کی ڈانٹ بھی ماں کی نصیحت جیسی لگتی ہے۔",
+  "en": "Even a sister's scolding sounds like a mother's advice.",
+  "date": "2026-11-01",
+  "slug": "even-a-sister-s-scolding-sounds-like-a-mother-s-advice"
  },
  {
   "id": "q159",
-  "cat": "tanhai",
-  "ur": "خود کا ساتھ دینا سیکھ لو، پھر کسی کے جانے کا ڈر نہیں رہے گا۔",
-  "en": "Learn to stand by yourself, and you will no longer fear anyone leaving.",
-  "date": "2026-10-19"
+  "cat": "zindagi",
+  "ur": "جو دل میں سچ اور زبان پر نرمی رکھتا ہے وہ ہر دل میں گھر بنا لیتا ہے۔",
+  "en": "One with truth in the heart and softness on the tongue builds a home in every heart.",
+  "date": "2026-11-01",
+  "slug": "one-with-truth-in-the-heart-and-softness-on-the-tongue"
  },
  {
   "id": "q160",
-  "cat": "mohabbat",
-  "ur": "محبت کا بیج دل کی زمین میں بو دیا جائے تو برسوں مہکتا ہے۔",
-  "en": "Plant love in the soil of the heart and it fragrances for years.",
-  "date": "2026-10-19"
+  "cat": "islamic",
+  "ur": "سچ بولنا عبادت ہے اور جھوٹ بولنا اپنے آپ سے دشمنی۔",
+  "en": "Speaking truth is worship; lying is enmity with yourself.",
+  "date": "2026-11-01",
+  "slug": "speaking-truth-is-worship-lying-is-enmity-with-yourself"
  },
  {
   "id": "q161",
-  "cat": "sad",
-  "ur": "دل کا درد جب حد سے بڑھ جائے تو خاموشی بن جاتا ہے۔",
-  "en": "When the heart's pain exceeds its limit, it turns into silence.",
-  "date": "2026-10-18"
+  "cat": "motivational",
+  "ur": "صبر اور محنت مل جائیں تو ناممکن بھی ممکن ہو جاتا ہے۔",
+  "en": "When patience and hard work join, even the impossible becomes possible.",
+  "date": "2026-11-01",
+  "slug": "when-patience-and-hard-work-join-even-the-impossible"
  },
  {
   "id": "q162",
-  "cat": "dosti",
-  "ur": "غلط فہمی دوستی کی سب سے بڑی دشمن ہے، بات کر کے دور کر لیا کرو۔",
-  "en": "Misunderstanding is friendship's worst enemy; talk and clear it up.",
-  "date": "2026-10-18"
+  "cat": "waqt",
+  "ur": "کل کا انتظار کرنے والے اکثر آج کو کھو دیتے ہیں۔",
+  "en": "Those who wait for tomorrow often lose today.",
+  "date": "2026-11-01",
+  "slug": "those-who-wait-for-tomorrow-often-lose-today"
  },
  {
   "id": "q163",
-  "cat": "maa-baap",
-  "ur": "ماں باپ کو وقت دو، یہی ان کی سب سے بڑی خواہش ہے۔",
-  "en": "Give your parents your time; it is their greatest wish.",
-  "date": "2026-10-18"
+  "cat": "sabr",
+  "ur": "صابر دل کو دنیا کا کوئی طوفان ہلا نہیں سکتا۔",
+  "en": "No storm in the world can shake a patient heart.",
+  "date": "2026-10-31",
+  "slug": "no-storm-in-the-world-can-shake-a-patient-heart"
  },
  {
   "id": "q164",
-  "cat": "behan-bhai",
-  "ur": "بہن بھائی کا ساتھ اللہ کا انمول تحفہ ہے۔",
-  "en": "Having siblings is a priceless gift from Allah.",
-  "date": "2026-10-18"
+  "cat": "shukar",
+  "ur": "شکر وہ عبادت ہے جو ہر حال میں ادا ہو سکتی ہے۔",
+  "en": "Gratitude is worship that can be offered in every state.",
+  "date": "2026-10-31",
+  "slug": "gratitude-is-worship-that-can-be-offered-in-every-state"
  },
  {
   "id": "q165",
-  "cat": "zindagi",
-  "ur": "کل کی فکر میں آج کو ضائع نہ کرو۔",
-  "en": "Don't waste today worrying about tomorrow.",
-  "date": "2026-10-17"
+  "cat": "ilm",
+  "ur": "بچوں کو اچھی تعلیم دینا سب سے بڑی وراثت ہے۔",
+  "en": "Giving children a good education is the greatest inheritance.",
+  "date": "2026-10-31",
+  "slug": "giving-children-a-good-education-is-the-greatest"
  },
  {
   "id": "q166",
-  "cat": "islamic",
-  "ur": "رات کے آخری پہر کی دعا کا اپنا ہی سرور ہے۔",
-  "en": "The prayer of the night's last hour has a joy all its own.",
-  "date": "2026-10-17"
+  "cat": "yaad",
+  "ur": "جو لمحے ساتھ گزرے، وہی عمر بھر کا اثاثہ بن گئے۔",
+  "en": "The moments we spent together became the treasure of a lifetime.",
+  "date": "2026-10-31",
+  "slug": "the-moments-we-spent-together-became-the-treasure-of-a"
  },
  {
   "id": "q167",
-  "cat": "motivational",
-  "ur": "ہمت کرنے والوں کی کبھی ہار نہیں ہوتی، وہ یا جیتتے ہیں یا سیکھتے ہیں۔",
-  "en": "The courageous never lose; they either win or learn.",
-  "date": "2026-10-17"
+  "cat": "barish",
+  "ur": "بارش کے بعد کی دھوپ بتاتی ہے کہ ہر مشکل کے بعد روشنی ہے۔",
+  "en": "The sunshine after rain says there is light after every hardship.",
+  "date": "2026-10-31",
+  "slug": "the-sunshine-after-rain-says-there-is-light-after-every"
  },
  {
   "id": "q168",
-  "cat": "waqt",
-  "ur": "وقت کے ساتھ چلنا سیکھو، ورنہ وقت تمہیں پیچھے چھوڑ دے گا۔",
-  "en": "Learn to walk with time, or it will leave you behind.",
-  "date": "2026-10-17"
+  "cat": "tanhai",
+  "ur": "جو ٹوٹ کر تنہا ہوا ہو، وہ جڑنے کی قیمت جانتا ہے۔",
+  "en": "One who has been broken and left alone knows the value of being mended.",
+  "date": "2026-10-31",
+  "slug": "one-who-has-been-broken-and-left-alone-knows-the-value-of"
  },
  {
   "id": "q169",
-  "cat": "yaad",
-  "ur": "دل کے کسی کونے میں ایک نام آج بھی چراغ کی طرح جلتا ہے۔",
-  "en": "In some corner of the heart, a name still burns like a lamp.",
-  "date": "2026-10-16"
+  "cat": "mohabbat",
+  "ur": "محبت کا مطلب ہے کسی کو اس کی خامیوں سمیت قبول کرنا۔",
+  "en": "To love is to accept someone along with their flaws.",
+  "date": "2026-10-30",
+  "slug": "to-love-is-to-accept-someone-along-with-their-flaws"
  },
  {
   "id": "q170",
-  "cat": "barish",
-  "ur": "چھتری ہو یا نہ ہو، کچھ لوگ بارش میں یاد آ ہی جاتے ہیں۔",
-  "en": "Umbrella or not, some people are bound to be remembered in the rain.",
-  "date": "2026-10-16"
+  "cat": "sad",
+  "ur": "دکھ بانٹنے سے کم ہوتا ہے، مگر بانٹنے والا بھی تو ہو۔",
+  "en": "Sorrow lessens when shared — if only there were someone to share it with.",
+  "date": "2026-10-30",
+  "slug": "sorrow-lessens-when-shared-if-only-there-were-someone-to"
  },
  {
   "id": "q171",
-  "cat": "tanhai",
-  "ur": "تنہائی ایک آئینہ ہے جس میں انسان اپنا اصل چہرہ دیکھتا ہے۔",
-  "en": "Solitude is a mirror in which a person sees their true face.",
-  "date": "2026-10-16"
+  "cat": "dosti",
+  "ur": "جو دوست آپ کے راز سنبھال لے وہ خزانے سے کم نہیں۔",
+  "en": "A friend who guards your secrets is no less than treasure.",
+  "date": "2026-10-30",
+  "slug": "a-friend-who-guards-your-secrets-is-no-less-than-treasure"
  },
  {
   "id": "q172",
-  "cat": "mohabbat",
-  "ur": "جہاں محبت ہو وہاں فاصلے بھی دل کو دور نہیں کر سکتے۔",
-  "en": "Where there is love, even distance cannot pull hearts apart.",
-  "date": "2026-10-16"
+  "cat": "maa-baap",
+  "ur": "ماں کی گود دنیا کی سب سے محفوظ جگہ ہے۔",
+  "en": "A mother's lap is the safest place in the world.",
+  "date": "2026-10-30",
+  "slug": "a-mother-s-lap-is-the-safest-place-in-the-world"
  },
  {
   "id": "q173",
-  "cat": "sad",
-  "ur": "رات بھر جاگنے والی آنکھیں اکثر کسی بات کا بوجھ اٹھائے ہوتی ہیں۔",
-  "en": "Eyes that stay awake all night are often carrying the weight of something unsaid.",
-  "date": "2026-10-15"
+  "cat": "behan-bhai",
+  "ur": "بھائی کا سایہ سر پر ہو تو دنیا کا کوئی غم قریب نہیں آتا۔",
+  "en": "With a brother's shade overhead, no worldly sorrow comes near.",
+  "date": "2026-10-30",
+  "slug": "with-a-brother-s-shade-overhead-no-worldly-sorrow-comes"
  },
  {
   "id": "q174",
-  "cat": "dosti",
-  "ur": "ہنسی بانٹنے والے بہت مل جاتے ہیں، آنسو بانٹنے والا کوئی خوش نصیب ہی پاتا ہے۔",
-  "en": "Many will share your laughter; only the lucky find someone to share their tears.",
-  "date": "2026-10-15"
+  "cat": "zindagi",
+  "ur": "زندگی کا سفر تنہا شروع ہوتا ہے لیکن اچھے لوگ اسے خوبصورت بنا دیتے ہیں۔",
+  "en": "Life's journey starts alone, but good people make it beautiful.",
+  "date": "2026-10-30",
+  "slug": "life-s-journey-starts-alone-but-good-people-make-it"
  },
  {
   "id": "q175",
-  "cat": "maa-baap",
-  "ur": "جس گھر میں ماں باپ کی عزت ہو وہاں رحمتیں ڈیرے ڈالتی ہیں۔",
-  "en": "In a home where parents are honoured, blessings make their camp.",
-  "date": "2026-10-15"
+  "cat": "islamic",
+  "ur": "جو دوسروں کے عیب چھپاتا ہے، اللہ اس کے عیب چھپا دیتا ہے۔",
+  "en": "One who hides others' faults, Allah hides theirs.",
+  "date": "2026-10-29",
+  "slug": "one-who-hides-others-faults-allah-hides-theirs"
  },
  {
   "id": "q176",
-  "cat": "behan-bhai",
-  "ur": "فاصلے کتنے ہی ہوں، بہن کی دعا بھائی تک پہنچ ہی جاتی ہے۔",
-  "en": "However far the distance, a sister's prayer reaches her brother.",
-  "date": "2026-10-15"
+  "cat": "motivational",
+  "ur": "لوگوں کی باتوں سے نہیں، اپنے کام سے پہچان بناؤ۔",
+  "en": "Build your identity through your work, not people's talk.",
+  "date": "2026-10-29",
+  "slug": "build-your-identity-through-your-work-not-people-s-talk"
  },
  {
   "id": "q177",
-  "cat": "zindagi",
-  "ur": "زندگی اسی کا ساتھ دیتی ہے جو حالات سے لڑنا جانتا ہو۔",
-  "en": "Life stands with the one who knows how to fight circumstances.",
-  "date": "2026-10-14"
+  "cat": "waqt",
+  "ur": "وقت وہ آئینہ ہے جو سب کے چہرے بے نقاب کر دیتا ہے۔",
+  "en": "Time is a mirror that unmasks every face.",
+  "date": "2026-10-29",
+  "slug": "time-is-a-mirror-that-unmasks-every-face"
  },
  {
   "id": "q178",
-  "cat": "islamic",
-  "ur": "ہر مشکل کے بعد آسانی ہے، بس اللہ پر یقین رکھو۔",
-  "en": "There is ease after every hardship; just keep faith in Allah.",
-  "date": "2026-10-14"
+  "cat": "sabr",
+  "ur": "صبر وہ سواری ہے جو منزل تک ضرور پہنچاتی ہے۔",
+  "en": "Patience is a ride that surely reaches the destination.",
+  "date": "2026-10-29",
+  "slug": "patience-is-a-ride-that-surely-reaches-the-destination"
  },
  {
   "id": "q179",
-  "cat": "motivational",
-  "ur": "اندھیری رات کتنی ہی لمبی ہو، سورج کو طلوع ہونا ہی ہوتا ہے۔",
-  "en": "However long the dark night, the sun must rise.",
-  "date": "2026-10-14"
+  "cat": "shukar",
+  "ur": "اللہ کی دی ہوئی ہر چھوٹی نعمت کے پیچھے ایک بڑی حکمت چھپی ہے۔",
+  "en": "Behind every small gift from Allah hides a great wisdom.",
+  "date": "2026-10-29",
+  "slug": "behind-every-small-gift-from-allah-hides-a-great-wisdom"
  },
  {
   "id": "q180",
+  "cat": "ilm",
+  "ur": "مطالعہ دماغ کی خوراک ہے۔",
+  "en": "Reading is food for the mind.",
+  "date": "2026-10-29",
+  "slug": "reading-is-food-for-the-mind"
+ },
+ {
+  "id": "q181",
+  "cat": "yaad",
+  "ur": "کبھی کبھی ایک پرانا گیت پوری زندگی کا ورق پلٹ دیتا ہے۔",
+  "en": "Sometimes one old song turns the page on an entire life.",
+  "date": "2026-10-28",
+  "slug": "sometimes-one-old-song-turns-the-page-on-an-entire-life"
+ },
+ {
+  "id": "q182",
+  "cat": "barish",
+  "ur": "بھیگی ہوئی شام میں تنہائی بھی ہمسفر لگتی ہے۔",
+  "en": "On a rain-soaked evening, even loneliness feels like a companion.",
+  "date": "2026-10-28",
+  "slug": "on-a-rain-soaked-evening-even-loneliness-feels-like-a"
+ },
+ {
+  "id": "q183",
+  "cat": "tanhai",
+  "ur": "چاند بھی تنہا ہے مگر پھر بھی پوری رات روشنی بانٹتا ہے۔",
+  "en": "The moon is lonely too, yet it shares its light all night long.",
+  "date": "2026-10-28",
+  "slug": "the-moon-is-lonely-too-yet-it-shares-its-light-all-night"
+ },
+ {
+  "id": "q184",
+  "cat": "mohabbat",
+  "ur": "کبھی کبھی محبت کا مطلب کسی کو جانے دینا ہوتا ہے۔",
+  "en": "Sometimes love means letting someone go.",
+  "date": "2026-10-28",
+  "slug": "sometimes-love-means-letting-someone-go"
+ },
+ {
+  "id": "q185",
+  "cat": "sad",
+  "ur": "ہر مسکراہٹ خوشی کی علامت نہیں ہوتی۔",
+  "en": "Not every smile is a sign of happiness.",
+  "date": "2026-10-28",
+  "slug": "not-every-smile-is-a-sign-of-happiness"
+ },
+ {
+  "id": "q186",
+  "cat": "dosti",
+  "ur": "دور رہ کر بھی جو دل کے قریب رہے وہی اصل دوست ہے۔",
+  "en": "One who stays close to the heart even from afar is the real friend.",
+  "date": "2026-10-28",
+  "slug": "one-who-stays-close-to-the-heart-even-from-afar-is-the"
+ },
+ {
+  "id": "q187",
+  "cat": "maa-baap",
+  "ur": "والدین کی دعائیں وہ چراغ ہیں جو اولاد کا راستہ روشن رکھتے ہیں۔",
+  "en": "Parents' prayers are lamps that keep their children's path lit.",
+  "date": "2026-10-27",
+  "slug": "parents-prayers-are-lamps-that-keep-their-children-s-path"
+ },
+ {
+  "id": "q188",
+  "cat": "behan-bhai",
+  "ur": "سب سے سچا رشتہ وہ ہے جو بغیر مطلب کے نبھایا جائے، جیسے بہن بھائی کا۔",
+  "en": "The truest bond is the one kept without any motive, like that of siblings.",
+  "date": "2026-10-27",
+  "slug": "the-truest-bond-is-the-one-kept-without-any-motive-like"
+ },
+ {
+  "id": "q189",
+  "cat": "zindagi",
+  "ur": "مسکراہٹ بانٹتے رہو، یہ سب سے سستی مگر سب سے قیمتی چیز ہے۔",
+  "en": "Keep sharing smiles; they are the cheapest yet most precious thing.",
+  "date": "2026-10-27",
+  "slug": "keep-sharing-smiles-they-are-the-cheapest-yet-most"
+ },
+ {
+  "id": "q190",
+  "cat": "islamic",
+  "ur": "حسد دل کی وہ آگ ہے جو سب سے پہلے اپنے ہی گھر کو جلاتی ہے۔",
+  "en": "Envy is a fire of the heart that first burns one's own house.",
+  "date": "2026-10-27",
+  "slug": "envy-is-a-fire-of-the-heart-that-first-burns-one-s-own"
+ },
+ {
+  "id": "q191",
+  "cat": "motivational",
+  "ur": "جو ہر روز تھوڑا سا بہتر ہوتا ہے، وہ ایک دن سب سے آگے ہوتا ہے۔",
+  "en": "One who improves a little every day is ahead of everyone one day.",
+  "date": "2026-10-27",
+  "slug": "one-who-improves-a-little-every-day-is-ahead-of-everyone"
+ },
+ {
+  "id": "q192",
+  "cat": "waqt",
+  "ur": "گھڑی کی ٹک ٹک ہمیں یاد دلاتی ہے کہ زندگی گھٹ رہی ہے۔",
+  "en": "The tick of the clock reminds us that life is shrinking.",
+  "date": "2026-10-27",
+  "slug": "the-tick-of-the-clock-reminds-us-that-life-is-shrinking"
+ },
+ {
+  "id": "q193",
+  "cat": "yaad",
+  "ur": "یاد آنا محبت کی نشانی ہے، اور بھلا دیا جانا اس سے بڑی تکلیف۔",
+  "en": "To be remembered is a sign of love, and to be forgotten is a far greater pain.",
+  "date": "2026-10-26",
+  "slug": "to-be-remembered-is-a-sign-of-love-and-to-be-forgotten-is"
+ },
+ {
+  "id": "q194",
+  "cat": "barish",
+  "ur": "بارش ہر چیز دھو دیتی ہے، سوائے ان یادوں کے جو دل پر لکھی ہوں۔",
+  "en": "Rain washes everything away, except the memories written on the heart.",
+  "date": "2026-10-26",
+  "slug": "rain-washes-everything-away-except-the-memories-written-on"
+ },
+ {
+  "id": "q195",
+  "cat": "tanhai",
+  "ur": "خود کا ساتھ دینا سیکھ لو، پھر کسی کے جانے کا ڈر نہیں رہے گا۔",
+  "en": "Learn to stand by yourself, and you will no longer fear anyone leaving.",
+  "date": "2026-10-26",
+  "slug": "learn-to-stand-by-yourself-and-you-will-no-longer-fear"
+ },
+ {
+  "id": "q196",
+  "cat": "mohabbat",
+  "ur": "محبت کا بیج دل کی زمین میں بو دیا جائے تو برسوں مہکتا ہے۔",
+  "en": "Plant love in the soil of the heart and it fragrances for years.",
+  "date": "2026-10-26",
+  "slug": "plant-love-in-the-soil-of-the-heart-and-it-fragrances-for"
+ },
+ {
+  "id": "q197",
+  "cat": "sad",
+  "ur": "دل کا درد جب حد سے بڑھ جائے تو خاموشی بن جاتا ہے۔",
+  "en": "When the heart's pain exceeds its limit, it turns into silence.",
+  "date": "2026-10-26",
+  "slug": "when-the-heart-s-pain-exceeds-its-limit-it-turns-into"
+ },
+ {
+  "id": "q198",
+  "cat": "dosti",
+  "ur": "غلط فہمی دوستی کی سب سے بڑی دشمن ہے، بات کر کے دور کر لیا کرو۔",
+  "en": "Misunderstanding is friendship's worst enemy; talk and clear it up.",
+  "date": "2026-10-26",
+  "slug": "misunderstanding-is-friendship-s-worst-enemy-talk-and"
+ },
+ {
+  "id": "q199",
+  "cat": "maa-baap",
+  "ur": "ماں باپ کو وقت دو، یہی ان کی سب سے بڑی خواہش ہے۔",
+  "en": "Give your parents your time; it is their greatest wish.",
+  "date": "2026-10-25",
+  "slug": "give-your-parents-your-time-it-is-their-greatest-wish"
+ },
+ {
+  "id": "q200",
+  "cat": "behan-bhai",
+  "ur": "بہن بھائی کا ساتھ اللہ کا انمول تحفہ ہے۔",
+  "en": "Having siblings is a priceless gift from Allah.",
+  "date": "2026-10-25",
+  "slug": "having-siblings-is-a-priceless-gift-from-allah"
+ },
+ {
+  "id": "q201",
+  "cat": "zindagi",
+  "ur": "کل کی فکر میں آج کو ضائع نہ کرو۔",
+  "en": "Don't waste today worrying about tomorrow.",
+  "date": "2026-10-25",
+  "slug": "don-t-waste-today-worrying-about-tomorrow"
+ },
+ {
+  "id": "q202",
+  "cat": "islamic",
+  "ur": "رات کے آخری پہر کی دعا کا اپنا ہی سرور ہے۔",
+  "en": "The prayer of the night's last hour has a joy all its own.",
+  "date": "2026-10-25",
+  "slug": "the-prayer-of-the-night-s-last-hour-has-a-joy-all-its-own"
+ },
+ {
+  "id": "q203",
+  "cat": "motivational",
+  "ur": "ہمت کرنے والوں کی کبھی ہار نہیں ہوتی، وہ یا جیتتے ہیں یا سیکھتے ہیں۔",
+  "en": "The courageous never lose; they either win or learn.",
+  "date": "2026-10-25",
+  "slug": "the-courageous-never-lose-they-either-win-or-learn"
+ },
+ {
+  "id": "q204",
+  "cat": "waqt",
+  "ur": "وقت کے ساتھ چلنا سیکھو، ورنہ وقت تمہیں پیچھے چھوڑ دے گا۔",
+  "en": "Learn to walk with time, or it will leave you behind.",
+  "date": "2026-10-25",
+  "slug": "learn-to-walk-with-time-or-it-will-leave-you-behind"
+ },
+ {
+  "id": "q205",
+  "cat": "yaad",
+  "ur": "دل کے کسی کونے میں ایک نام آج بھی چراغ کی طرح جلتا ہے۔",
+  "en": "In some corner of the heart, a name still burns like a lamp.",
+  "date": "2026-10-24",
+  "slug": "in-some-corner-of-the-heart-a-name-still-burns-like-a-lamp"
+ },
+ {
+  "id": "q206",
+  "cat": "barish",
+  "ur": "چھتری ہو یا نہ ہو، کچھ لوگ بارش میں یاد آ ہی جاتے ہیں۔",
+  "en": "Umbrella or not, some people are bound to be remembered in the rain.",
+  "date": "2026-10-24",
+  "slug": "umbrella-or-not-some-people-are-bound-to-be-remembered-in"
+ },
+ {
+  "id": "q207",
+  "cat": "tanhai",
+  "ur": "تنہائی ایک آئینہ ہے جس میں انسان اپنا اصل چہرہ دیکھتا ہے۔",
+  "en": "Solitude is a mirror in which a person sees their true face.",
+  "date": "2026-10-24",
+  "slug": "solitude-is-a-mirror-in-which-a-person-sees-their-true"
+ },
+ {
+  "id": "q208",
+  "cat": "mohabbat",
+  "ur": "جہاں محبت ہو وہاں فاصلے بھی دل کو دور نہیں کر سکتے۔",
+  "en": "Where there is love, even distance cannot pull hearts apart.",
+  "date": "2026-10-24",
+  "slug": "where-there-is-love-even-distance-cannot-pull-hearts-apart"
+ },
+ {
+  "id": "q209",
+  "cat": "sad",
+  "ur": "رات بھر جاگنے والی آنکھیں اکثر کسی بات کا بوجھ اٹھائے ہوتی ہیں۔",
+  "en": "Eyes that stay awake all night are often carrying the weight of something unsaid.",
+  "date": "2026-10-24",
+  "slug": "eyes-that-stay-awake-all-night-are-often-carrying-the"
+ },
+ {
+  "id": "q210",
+  "cat": "dosti",
+  "ur": "ہنسی بانٹنے والے بہت مل جاتے ہیں، آنسو بانٹنے والا کوئی خوش نصیب ہی پاتا ہے۔",
+  "en": "Many will share your laughter; only the lucky find someone to share their tears.",
+  "date": "2026-10-24",
+  "slug": "many-will-share-your-laughter-only-the-lucky-find-someone"
+ },
+ {
+  "id": "q211",
+  "cat": "maa-baap",
+  "ur": "جس گھر میں ماں باپ کی عزت ہو وہاں رحمتیں ڈیرے ڈالتی ہیں۔",
+  "en": "In a home where parents are honoured, blessings make their camp.",
+  "date": "2026-10-23",
+  "slug": "in-a-home-where-parents-are-honoured-blessings-make-their"
+ },
+ {
+  "id": "q212",
+  "cat": "behan-bhai",
+  "ur": "فاصلے کتنے ہی ہوں، بہن کی دعا بھائی تک پہنچ ہی جاتی ہے۔",
+  "en": "However far the distance, a sister's prayer reaches her brother.",
+  "date": "2026-10-23",
+  "slug": "however-far-the-distance-a-sister-s-prayer-reaches-her"
+ },
+ {
+  "id": "q213",
+  "cat": "zindagi",
+  "ur": "زندگی اسی کا ساتھ دیتی ہے جو حالات سے لڑنا جانتا ہو۔",
+  "en": "Life stands with the one who knows how to fight circumstances.",
+  "date": "2026-10-23",
+  "slug": "life-stands-with-the-one-who-knows-how-to-fight"
+ },
+ {
+  "id": "q214",
+  "cat": "islamic",
+  "ur": "ہر مشکل کے بعد آسانی ہے، بس اللہ پر یقین رکھو۔",
+  "en": "There is ease after every hardship; just keep faith in Allah.",
+  "date": "2026-10-23",
+  "slug": "there-is-ease-after-every-hardship-just-keep-faith-in"
+ },
+ {
+  "id": "q215",
+  "cat": "motivational",
+  "ur": "اندھیری رات کتنی ہی لمبی ہو، سورج کو طلوع ہونا ہی ہوتا ہے۔",
+  "en": "However long the dark night, the sun must rise.",
+  "date": "2026-10-23",
+  "slug": "however-long-the-dark-night-the-sun-must-rise"
+ },
+ {
+  "id": "q216",
   "cat": "waqt",
   "ur": "وقت گزر جاتا ہے، رہ جاتے ہیں تو بس اچھے اعمال اور اچھی یادیں۔",
   "en": "Time passes; only good deeds and good memories remain.",
-  "date": "2026-10-14"
+  "date": "2026-10-23",
+  "slug": "time-passes-only-good-deeds-and-good-memories-remain"
+ },
+ {
+  "id": "q217",
+  "cat": "yaad",
+  "ur": "جو ہمیشہ دل میں رہتے ہیں انہیں یاد کرنے کے لیے کسی بہانے کی ضرورت نہیں ہوتی۔",
+  "en": "Those who live forever in the heart need no excuse to be remembered.",
+  "date": "2026-10-22",
+  "slug": "those-who-live-forever-in-the-heart-need-no-excuse-to-be"
+ },
+ {
+  "id": "q218",
+  "cat": "barish",
+  "ur": "بارش کے قطرے زمین ہی نہیں، دل کی گرد بھی دھو دیتے ہیں۔",
+  "en": "Raindrops wash the dust not only from the earth but from the heart.",
+  "date": "2026-10-22",
+  "slug": "raindrops-wash-the-dust-not-only-from-the-earth-but-from"
+ },
+ {
+  "id": "q219",
+  "cat": "tanhai",
+  "ur": "خاموشی اور تنہائی مل جائیں تو انسان اپنے آپ سے باتیں کرنے لگتا ہے۔",
+  "en": "When silence meets solitude, a person starts talking to themselves.",
+  "date": "2026-10-22",
+  "slug": "when-silence-meets-solitude-a-person-starts-talking-to"
+ },
+ {
+  "id": "q220",
+  "cat": "mohabbat",
+  "ur": "جس سے محبت کرو اس کی عزت بھی کرو، کیونکہ عزت کے بغیر محبت ادھوری ہے۔",
+  "en": "Respect the one you love, for love without respect is incomplete.",
+  "date": "2026-10-22",
+  "slug": "respect-the-one-you-love-for-love-without-respect-is"
+ },
+ {
+  "id": "q221",
+  "cat": "sad",
+  "ur": "جو ٹوٹ کر چاہتے ہیں وہی سب سے زیادہ ٹوٹتے ہیں۔",
+  "en": "Those who love wholeheartedly are the ones who break the most.",
+  "date": "2026-10-22",
+  "slug": "those-who-love-wholeheartedly-are-the-ones-who-break-the"
+ },
+ {
+  "id": "q222",
+  "cat": "dosti",
+  "ur": "دوست وہ ہوتا ہے جو آپ کو آپ کی کمزوریوں سمیت اپنا لے۔",
+  "en": "A friend accepts you along with your weaknesses.",
+  "date": "2026-10-22",
+  "slug": "a-friend-accepts-you-along-with-your-weaknesses"
+ },
+ {
+  "id": "q223",
+  "cat": "maa-baap",
+  "ur": "ماں کی خدمت وہ نیکی ہے جس کا اجر دنیا میں بھی ملتا ہے۔",
+  "en": "Serving a mother is a good deed whose reward is seen even in this world.",
+  "date": "2026-10-21",
+  "slug": "serving-a-mother-is-a-good-deed-whose-reward-is-seen-even"
+ },
+ {
+  "id": "q224",
+  "cat": "behan-bhai",
+  "ur": "بہن کی ہنسی گھر کی سب سے میٹھی آواز ہے۔",
+  "en": "A sister's laughter is the sweetest sound in a home.",
+  "date": "2026-10-21",
+  "slug": "a-sister-s-laughter-is-the-sweetest-sound-in-a-home"
+ },
+ {
+  "id": "q225",
+  "cat": "zindagi",
+  "ur": "زندگی میں کبھی کسی کو چھوٹا نہ سمجھو، وقت کا پہیہ بدلتا رہتا ہے۔",
+  "en": "Never think anyone small in life; the wheel of time keeps turning.",
+  "date": "2026-10-21",
+  "slug": "never-think-anyone-small-in-life-the-wheel-of-time-keeps"
+ },
+ {
+  "id": "q226",
+  "cat": "islamic",
+  "ur": "اللہ کا نام لے کر شروع کیا ہوا ہر کام برکت والا ہوتا ہے۔",
+  "en": "Every task begun in Allah's name is blessed.",
+  "date": "2026-10-21",
+  "slug": "every-task-begun-in-allah-s-name-is-blessed"
+ },
+ {
+  "id": "q227",
+  "cat": "motivational",
+  "ur": "جو اپنے خوابوں کے لیے راتیں جاگتا ہے وہی صبح کی روشنی دیکھتا ہے۔",
+  "en": "One who stays awake for his dreams sees the morning light.",
+  "date": "2026-10-21",
+  "slug": "one-who-stays-awake-for-his-dreams-sees-the-morning-light"
+ },
+ {
+  "id": "q228",
+  "cat": "waqt",
+  "ur": "وقت پر لگایا ہوا ایک دن آنے والے سالوں کو سنوار دیتا ہے۔",
+  "en": "One day invested wisely shapes the years ahead.",
+  "date": "2026-10-21",
+  "slug": "one-day-invested-wisely-shapes-the-years-ahead"
+ },
+ {
+  "id": "q229",
+  "cat": "yaad",
+  "ur": "بچھڑنے والے کی چیزیں بھی اس کی یاد کا حصہ بن جاتی ہیں۔",
+  "en": "The belongings of someone who has left become part of their memory too.",
+  "date": "2026-10-20",
+  "slug": "the-belongings-of-someone-who-has-left-become-part-of"
+ },
+ {
+  "id": "q230",
+  "cat": "barish",
+  "ur": "بارش میں چلنا ہو تو چھتری نہیں، یادیں ساتھ رکھو۔",
+  "en": "To walk in the rain, take memories rather than an umbrella.",
+  "date": "2026-10-20",
+  "slug": "to-walk-in-the-rain-take-memories-rather-than-an-umbrella"
+ },
+ {
+  "id": "q231",
+  "cat": "tanhai",
+  "ur": "جو خود سے دوستی کر لے اسے تنہائی کبھی کھا نہیں سکتی۔",
+  "en": "One who befriends himself can never be devoured by loneliness.",
+  "date": "2026-10-20",
+  "slug": "one-who-befriends-himself-can-never-be-devoured-by"
+ },
+ {
+  "id": "q232",
+  "cat": "mohabbat",
+  "ur": "سچی محبت دل کو سکون دیتی ہے، بے چین نہیں کرتی۔",
+  "en": "True love gives the heart peace; it does not unsettle it.",
+  "date": "2026-10-20",
+  "slug": "true-love-gives-the-heart-peace-it-does-not-unsettle-it"
+ },
+ {
+  "id": "q233",
+  "cat": "sad",
+  "ur": "ہر رات کی ایک صبح ہے اور ہر دکھ کی ایک حد ہے۔",
+  "en": "Every night has a morning and every sorrow has a limit.",
+  "date": "2026-10-20",
+  "slug": "every-night-has-a-morning-and-every-sorrow-has-a-limit"
+ },
+ {
+  "id": "q234",
+  "cat": "dosti",
+  "ur": "دوستی میں انا نہیں، خلوص چلتا ہے۔",
+  "en": "In friendship, sincerity works, not ego.",
+  "date": "2026-10-20",
+  "slug": "in-friendship-sincerity-works-not-ego"
+ },
+ {
+  "id": "q235",
+  "cat": "maa-baap",
+  "ur": "باپ کے ہاتھ کی کمائی میں اولاد کی آنکھوں کی چمک ہوتی ہے۔",
+  "en": "In a father's earnings lies the shine of his children's eyes.",
+  "date": "2026-10-19",
+  "slug": "in-a-father-s-earnings-lies-the-shine-of-his-children-s"
+ },
+ {
+  "id": "q236",
+  "cat": "behan-bhai",
+  "ur": "بھائی کا ہاتھ سر پر ہو تو حوصلے بلند رہتے ہیں۔",
+  "en": "With a brother's hand on the head, spirits stay high.",
+  "date": "2026-10-19",
+  "slug": "with-a-brother-s-hand-on-the-head-spirits-stay-high"
+ },
+ {
+  "id": "q237",
+  "cat": "zindagi",
+  "ur": "سکون کی تلاش باہر نہیں، اپنے اندر کرو۔",
+  "en": "Search for peace within, not outside.",
+  "date": "2026-10-19",
+  "slug": "search-for-peace-within-not-outside"
+ },
+ {
+  "id": "q238",
+  "cat": "islamic",
+  "ur": "اللہ جسے چاہتا ہے آزمائش میں ڈال کر نکھارتا ہے۔",
+  "en": "Allah tests whom He wishes in order to refine them.",
+  "date": "2026-10-19",
+  "slug": "allah-tests-whom-he-wishes-in-order-to-refine-them"
+ },
+ {
+  "id": "q239",
+  "cat": "motivational",
+  "ur": "ہار ماننے والے کبھی تاریخ نہیں لکھتے۔",
+  "en": "Those who surrender never write history.",
+  "date": "2026-10-19",
+  "slug": "those-who-surrender-never-write-history"
+ },
+ {
+  "id": "q240",
+  "cat": "waqt",
+  "ur": "وقت ضائع کرنا اپنی زندگی ضائع کرنا ہے۔",
+  "en": "Wasting time is wasting your life.",
+  "date": "2026-10-19",
+  "slug": "wasting-time-is-wasting-your-life"
+ },
+ {
+  "id": "q241",
+  "cat": "yaad",
+  "ur": "پرانی گلیوں سے گزرنا یادوں کے دروازے پر دستک دینے جیسا ہے۔",
+  "en": "Walking through old streets is like knocking on the doors of memory.",
+  "date": "2026-10-18",
+  "slug": "walking-through-old-streets-is-like-knocking-on-the-doors"
+ },
+ {
+  "id": "q242",
+  "cat": "barish",
+  "ur": "موسم کی پہلی بارش ہر دل میں ایک پرانی خواہش جگا دیتی ہے۔",
+  "en": "The season's first rain wakes an old wish in every heart.",
+  "date": "2026-10-18",
+  "slug": "the-season-s-first-rain-wakes-an-old-wish-in-every-heart"
+ },
+ {
+  "id": "q243",
+  "cat": "tanhai",
+  "ur": "تنہائی میں سوچ گہری ہو جاتی ہے اور خواب بڑے۔",
+  "en": "In solitude, thoughts deepen and dreams grow bigger.",
+  "date": "2026-10-18",
+  "slug": "in-solitude-thoughts-deepen-and-dreams-grow-bigger"
+ },
+ {
+  "id": "q244",
+  "cat": "mohabbat",
+  "ur": "محبت ایک ایسا چراغ ہے جو دونوں طرف روشنی دیتا ہے۔",
+  "en": "Love is a lamp that lights both sides.",
+  "date": "2026-10-18",
+  "slug": "love-is-a-lamp-that-lights-both-sides"
+ },
+ {
+  "id": "q245",
+  "cat": "sad",
+  "ur": "کبھی کبھی خاموش آنسو سب سے بلند چیخ ہوتے ہیں۔",
+  "en": "Sometimes silent tears are the loudest scream.",
+  "date": "2026-10-18",
+  "slug": "sometimes-silent-tears-are-the-loudest-scream"
+ },
+ {
+  "id": "q246",
+  "cat": "dosti",
+  "ur": "جو دوست آپ کے لیے دعا کرے وہ سب سے امیر دوست ہے۔",
+  "en": "A friend who prays for you is the richest of friends.",
+  "date": "2026-10-18",
+  "slug": "a-friend-who-prays-for-you-is-the-richest-of-friends"
+ },
+ {
+  "id": "q247",
+  "cat": "maa-baap",
+  "ur": "ماں باپ کے سامنے کبھی اونچی آواز میں بات نہ کرو۔",
+  "en": "Never raise your voice before your parents.",
+  "date": "2026-10-17",
+  "slug": "never-raise-your-voice-before-your-parents"
+ },
+ {
+  "id": "q248",
+  "cat": "behan-bhai",
+  "ur": "بہنوں کی دعائیں بھائیوں کی کامیابی کی ضمانت ہوتی ہیں۔",
+  "en": "Sisters' prayers guarantee their brothers' success.",
+  "date": "2026-10-17",
+  "slug": "sisters-prayers-guarantee-their-brothers-success"
+ },
+ {
+  "id": "q249",
+  "cat": "zindagi",
+  "ur": "زندگی کی سب سے بڑی دولت صحت اور اچھے رشتے ہیں۔",
+  "en": "Life's greatest wealth is health and good relationships.",
+  "date": "2026-10-17",
+  "slug": "life-s-greatest-wealth-is-health-and-good-relationships"
+ },
+ {
+  "id": "q250",
+  "cat": "islamic",
+  "ur": "جو دوسروں سے نرمی سے پیش آئے اللہ اس پر نرمی فرماتا ہے۔",
+  "en": "Allah is gentle with those who are gentle with others.",
+  "date": "2026-10-17",
+  "slug": "allah-is-gentle-with-those-who-are-gentle-with-others"
+ },
+ {
+  "id": "q251",
+  "cat": "motivational",
+  "ur": "چھوٹے قدم بھی اگر مسلسل ہوں تو بڑی منزل تک لے جاتے ہیں۔",
+  "en": "Even small steps, if steady, lead to a big destination.",
+  "date": "2026-10-17",
+  "slug": "even-small-steps-if-steady-lead-to-a-big-destination"
+ },
+ {
+  "id": "q252",
+  "cat": "waqt",
+  "ur": "جو وقت پر سوتا اور وقت پر جاگتا ہے وہ زندگی میں پیچھے نہیں رہتا۔",
+  "en": "One who sleeps and wakes on time doesn't fall behind in life.",
+  "date": "2026-10-17",
+  "slug": "one-who-sleeps-and-wakes-on-time-doesn-t-fall-behind-in"
+ },
+ {
+  "id": "q253",
+  "cat": "yaad",
+  "ur": "کسی اپنے کو یاد کر کے دعا دینا یاد کا سب سے خوبصورت روپ ہے۔",
+  "en": "Praying for someone you remember is the loveliest form of remembering.",
+  "date": "2026-10-16",
+  "slug": "praying-for-someone-you-remember-is-the-loveliest-form-of"
+ },
+ {
+  "id": "q254",
+  "cat": "barish",
+  "ur": "بادل برس جائیں تو آسمان ہلکا ہو جاتا ہے، آنسو بہہ جائیں تو دل۔",
+  "en": "When clouds rain the sky grows light; when tears flow, so does the heart.",
+  "date": "2026-10-16",
+  "slug": "when-clouds-rain-the-sky-grows-light-when-tears-flow-so"
+ },
+ {
+  "id": "q255",
+  "cat": "tanhai",
+  "ur": "کبھی کبھی تنہا چلنا بھیڑ میں گم ہو جانے سے بہتر ہوتا ہے۔",
+  "en": "Sometimes walking alone beats getting lost in the crowd.",
+  "date": "2026-10-16",
+  "slug": "sometimes-walking-alone-beats-getting-lost-in-the-crowd"
+ },
+ {
+  "id": "q256",
+  "cat": "mohabbat",
+  "ur": "محبت میں شکوے ہوں تو رشتہ زندہ ہے، خاموشی ہو تو خطرہ ہے۔",
+  "en": "In love, complaints show life; silence signals danger.",
+  "date": "2026-10-16",
+  "slug": "in-love-complaints-show-life-silence-signals-danger"
+ },
+ {
+  "id": "q257",
+  "cat": "sad",
+  "ur": "جب اپنے بدل جائیں تو غیر بھی اپنے لگنے لگتے ہیں۔",
+  "en": "When your own change, strangers begin to feel like your own.",
+  "date": "2026-10-16",
+  "slug": "when-your-own-change-strangers-begin-to-feel-like-your-own"
+ },
+ {
+  "id": "q258",
+  "cat": "dosti",
+  "ur": "دوستی وہ پھول ہے جو اعتماد کے پانی سے کھلتا ہے۔",
+  "en": "Friendship is a flower that blooms with the water of trust.",
+  "date": "2026-10-16",
+  "slug": "friendship-is-a-flower-that-blooms-with-the-water-of-trust"
+ },
+ {
+  "id": "q259",
+  "cat": "maa-baap",
+  "ur": "ماں کی ایک مسکراہٹ سارے دن کی تھکن اتار دیتی ہے۔",
+  "en": "A mother's smile removes the whole day's weariness.",
+  "date": "2026-10-15",
+  "slug": "a-mother-s-smile-removes-the-whole-day-s-weariness"
+ },
+ {
+  "id": "q260",
+  "cat": "behan-bhai",
+  "ur": "بھائی بہن کا رشتہ وقت کے ساتھ اور مضبوط ہوتا جاتا ہے۔",
+  "en": "The sibling bond only grows stronger with time.",
+  "date": "2026-10-15",
+  "slug": "the-sibling-bond-only-grows-stronger-with-time"
+ },
+ {
+  "id": "q261",
+  "cat": "zindagi",
+  "ur": "جو آج مسکرا سکتا ہے وہ کل بھی جی سکتا ہے۔",
+  "en": "One who can smile today can also live tomorrow.",
+  "date": "2026-10-15",
+  "slug": "one-who-can-smile-today-can-also-live-tomorrow"
+ },
+ {
+  "id": "q262",
+  "cat": "islamic",
+  "ur": "صدقہ مال کو گھٹاتا نہیں، بڑھاتا ہے۔",
+  "en": "Charity does not decrease wealth; it increases it.",
+  "date": "2026-10-15",
+  "slug": "charity-does-not-decrease-wealth-it-increases-it"
+ },
+ {
+  "id": "q263",
+  "cat": "motivational",
+  "ur": "اپنی کامیابی کا انتظار نہ کرو، اسے بناؤ۔",
+  "en": "Don't wait for your success; build it.",
+  "date": "2026-10-15",
+  "slug": "don-t-wait-for-your-success-build-it"
+ },
+ {
+  "id": "q264",
+  "cat": "waqt",
+  "ur": "ہر گزرتا لمحہ ہمیں ایک نیا تجربہ دے کر جاتا ہے۔",
+  "en": "Every passing moment leaves us with a new experience.",
+  "date": "2026-10-15",
+  "slug": "every-passing-moment-leaves-us-with-a-new-experience"
+ },
+ {
+  "id": "q265",
+  "cat": "yaad",
+  "ur": "یادیں اگر میٹھی ہوں تو تنہائی بھی خوشگوار ہو جاتی ہے۔",
+  "en": "If memories are sweet, even loneliness becomes pleasant.",
+  "date": "2026-10-14",
+  "slug": "if-memories-are-sweet-even-loneliness-becomes-pleasant"
+ },
+ {
+  "id": "q266",
+  "cat": "barish",
+  "ur": "بارش کی آواز میں ایک ایسا سکون ہے جو کسی موسیقی میں نہیں۔",
+  "en": "There is a calm in the sound of rain that no music has.",
+  "date": "2026-10-14",
+  "slug": "there-is-a-calm-in-the-sound-of-rain-that-no-music-has"
+ },
+ {
+  "id": "q267",
+  "cat": "tanhai",
+  "ur": "تنہا لوگ کمزور نہیں ہوتے، بس وہ شور سے تھک چکے ہوتے ہیں۔",
+  "en": "Lonely people aren't weak; they're just tired of noise.",
+  "date": "2026-10-14",
+  "slug": "lonely-people-aren-t-weak-they-re-just-tired-of-noise"
+ },
+ {
+  "id": "q268",
+  "cat": "mohabbat",
+  "ur": "جو تمہاری قدر کرے اسی کے لیے اپنا وقت اور اپنی دعا بچا کر رکھو۔",
+  "en": "Save your time and prayers for the one who values you.",
+  "date": "2026-10-14",
+  "slug": "save-your-time-and-prayers-for-the-one-who-values-you"
+ },
+ {
+  "id": "q269",
+  "cat": "sad",
+  "ur": "دل ایک بار ٹوٹ جائے تو جڑ تو جاتا ہے مگر پہلے جیسا نہیں رہتا۔",
+  "en": "A heart once broken may mend but is never the same.",
+  "date": "2026-10-14",
+  "slug": "a-heart-once-broken-may-mend-but-is-never-the-same"
+ },
+ {
+  "id": "q270",
+  "cat": "dosti",
+  "ur": "پرانے دوست پرانے خزانے کی طرح قیمتی ہوتے ہیں۔",
+  "en": "Old friends are as precious as old treasures.",
+  "date": "2026-10-14",
+  "slug": "old-friends-are-as-precious-as-old-treasures"
+ },
+ {
+  "id": "q271",
+  "cat": "maa-baap",
+  "ur": "جس نے ماں باپ کو خوش رکھا اس نے سب کچھ پا لیا۔",
+  "en": "One who keeps parents happy has gained everything.",
+  "date": "2026-10-13",
+  "slug": "one-who-keeps-parents-happy-has-gained-everything"
+ },
+ {
+  "id": "q272",
+  "cat": "behan-bhai",
+  "ur": "بڑا بھائی دوسرا باپ اور بڑی بہن دوسری ماں ہوتی ہے۔",
+  "en": "An elder brother is a second father and an elder sister a second mother.",
+  "date": "2026-10-13",
+  "slug": "an-elder-brother-is-a-second-father-and-an-elder-sister-a"
+ },
+ {
+  "id": "q273",
+  "cat": "zindagi",
+  "ur": "زندگی میں ہر چیز کی ایک وجہ ہوتی ہے، بس وجہ بعد میں سمجھ آتی ہے۔",
+  "en": "Everything in life has a reason; the reason is understood later.",
+  "date": "2026-10-13",
+  "slug": "everything-in-life-has-a-reason-the-reason-is-understood"
+ },
+ {
+  "id": "q274",
+  "cat": "islamic",
+  "ur": "جس نے اپنے غصے پر قابو پا لیا اس نے خود کو جیت لیا۔",
+  "en": "One who controls anger has conquered himself.",
+  "date": "2026-10-13",
+  "slug": "one-who-controls-anger-has-conquered-himself"
+ },
+ {
+  "id": "q275",
+  "cat": "motivational",
+  "ur": "مشکلات کو بوجھ نہیں، تربیت سمجھو۔",
+  "en": "See hardships as training, not burdens.",
+  "date": "2026-10-13",
+  "slug": "see-hardships-as-training-not-burdens"
+ },
+ {
+  "id": "q276",
+  "cat": "waqt",
+  "ur": "وقت پر کیا گیا فیصلہ آدھی مشکل حل کر دیتا ہے۔",
+  "en": "A decision made on time solves half the difficulty.",
+  "date": "2026-10-13",
+  "slug": "a-decision-made-on-time-solves-half-the-difficulty"
+ },
+ {
+  "id": "q277",
+  "cat": "yaad",
+  "ur": "جدائی کے بعد انسان کے پاس صرف یادیں اور دعائیں رہ جاتی ہیں۔",
+  "en": "After parting, a person is left with only memories and prayers.",
+  "date": "2026-10-12",
+  "slug": "after-parting-a-person-is-left-with-only-memories-and"
+ },
+ {
+  "id": "q278",
+  "cat": "barish",
+  "ur": "ہر بوند ایک دعا ہے جو آسمان سے زمین کو ملتی ہے۔",
+  "en": "Every drop is a prayer that passes from sky to earth.",
+  "date": "2026-10-12",
+  "slug": "every-drop-is-a-prayer-that-passes-from-sky-to-earth"
+ },
+ {
+  "id": "q279",
+  "cat": "tanhai",
+  "ur": "رات کی تنہائی اپنے اندر ہزاروں کہانیاں سمیٹے ہوتی ہے۔",
+  "en": "The loneliness of night holds thousands of stories within.",
+  "date": "2026-10-12",
+  "slug": "the-loneliness-of-night-holds-thousands-of-stories-within"
+ },
+ {
+  "id": "q280",
+  "cat": "mohabbat",
+  "ur": "محبت کا حسن یہ ہے کہ وہ دو انسانوں کو ایک جیسا سوچنا سکھا دیتی ہے۔",
+  "en": "The beauty of love is that it teaches two people to think alike.",
+  "date": "2026-10-12",
+  "slug": "the-beauty-of-love-is-that-it-teaches-two-people-to-think"
+ },
+ {
+  "id": "q281",
+  "cat": "sad",
+  "ur": "اداسی کو چھپا کر مسکرانا سب سے مشکل ہنر ہے۔",
+  "en": "Smiling while hiding sadness is the hardest skill.",
+  "date": "2026-10-12",
+  "slug": "smiling-while-hiding-sadness-is-the-hardest-skill"
+ },
+ {
+  "id": "q282",
+  "cat": "dosti",
+  "ur": "دوست کی کامیابی پر خوش ہونا سچی دوستی کی نشانی ہے۔",
+  "en": "Being happy at a friend's success is the mark of true friendship.",
+  "date": "2026-10-12",
+  "slug": "being-happy-at-a-friend-s-success-is-the-mark-of-true"
+ },
+ {
+  "id": "q283",
+  "cat": "maa-baap",
+  "ur": "ماں کے آنچل میں چھپ کر ہر طوفان سے بچا جا سکتا ہے۔",
+  "en": "Hiding in a mother's scarf, any storm can be survived.",
+  "date": "2026-10-11",
+  "slug": "hiding-in-a-mother-s-scarf-any-storm-can-be-survived"
+ },
+ {
+  "id": "q284",
+  "cat": "behan-bhai",
+  "ur": "بہن بھائی آپس میں لڑیں تو بھی دل سے ایک رہتے ہیں۔",
+  "en": "Even when siblings fight, they remain one at heart.",
+  "date": "2026-10-11",
+  "slug": "even-when-siblings-fight-they-remain-one-at-heart"
+ },
+ {
+  "id": "q285",
+  "cat": "zindagi",
+  "ur": "چھوٹی چھوٹی نیکیاں بڑی زندگی بنا دیتی ہیں۔",
+  "en": "Small good deeds build a great life.",
+  "date": "2026-10-11",
+  "slug": "small-good-deeds-build-a-great-life"
+ },
+ {
+  "id": "q286",
+  "cat": "islamic",
+  "ur": "دل کا اطمینان اللہ کے ذکر میں ہے۔",
+  "en": "The heart's contentment lies in Allah's remembrance.",
+  "date": "2026-10-11",
+  "slug": "the-heart-s-contentment-lies-in-allah-s-remembrance"
+ },
+ {
+  "id": "q287",
+  "cat": "motivational",
+  "ur": "آج کی تھکن کل کی کامیابی کی قیمت ہے۔",
+  "en": "Today's exhaustion is the price of tomorrow's success.",
+  "date": "2026-10-11",
+  "slug": "today-s-exhaustion-is-the-price-of-tomorrow-s-success"
+ },
+ {
+  "id": "q288",
+  "cat": "waqt",
+  "ur": "وقت اور سمندر کی لہریں کسی کا انتظار نہیں کرتیں۔",
+  "en": "Time and ocean waves wait for no one.",
+  "date": "2026-10-11",
+  "slug": "time-and-ocean-waves-wait-for-no-one"
+ },
+ {
+  "id": "q289",
+  "cat": "dosti",
+  "ur": "دوستی کا ایک وعدہ بھی نبھانا ہو تو پوری عمر لگ جاتی ہے۔",
+  "en": "Keeping even one promise of friendship can take a whole life.",
+  "date": "2026-10-10",
+  "slug": "keeping-even-one-promise-of-friendship-can-take-a-whole"
+ },
+ {
+  "id": "q290",
+  "cat": "zindagi",
+  "ur": "دوسروں کو معاف کرنا اپنے دل کا بوجھ اتارنا ہے۔",
+  "en": "Forgiving others unloads your own heart.",
+  "date": "2026-10-10",
+  "slug": "forgiving-others-unloads-your-own-heart"
+ },
+ {
+  "id": "q291",
+  "cat": "islamic",
+  "ur": "ہر فجر اللہ کی طرف سے ایک نئی مہلت کا اعلان ہے۔",
+  "en": "Each Fajr announces a new chance from Allah.",
+  "date": "2026-10-10",
+  "slug": "each-fajr-announces-a-new-chance-from-allah"
+ },
+ {
+  "id": "q292",
+  "cat": "motivational",
+  "ur": "جو سیکھنا نہیں چھوڑتا وہ کبھی بوڑھا نہیں ہوتا۔",
+  "en": "One who never stops learning never grows old.",
+  "date": "2026-10-10",
+  "slug": "one-who-never-stops-learning-never-grows-old"
+ },
+ {
+  "id": "q293",
+  "cat": "dosti",
+  "ur": "اچھے دوست مل جائیں تو مشکل راستے بھی آسان ہو جاتے ہیں۔",
+  "en": "With good friends even difficult roads become easy.",
+  "date": "2026-10-10",
+  "slug": "with-good-friends-even-difficult-roads-become-easy"
+ },
+ {
+  "id": "q294",
+  "cat": "zindagi",
+  "ur": "زندگی آسان بنانی ہے تو دوسروں کی زندگی آسان کر دو۔",
+  "en": "To make your life easy, make others' lives easy.",
+  "date": "2026-10-10",
+  "slug": "to-make-your-life-easy-make-others-lives-easy"
+ },
+ {
+  "id": "q295",
+  "cat": "islamic",
+  "ur": "جھوٹ سے بچو کیونکہ سچ نجات کا راستہ ہے۔",
+  "en": "Avoid lies, for truth is the path to salvation.",
+  "date": "2026-10-09",
+  "slug": "avoid-lies-for-truth-is-the-path-to-salvation"
+ },
+ {
+  "id": "q296",
+  "cat": "motivational",
+  "ur": "خود پر کام کرو، دنیا خود بخود بہتر لگنے لگے گی۔",
+  "en": "Work on yourself and the world starts looking better.",
+  "date": "2026-10-09",
+  "slug": "work-on-yourself-and-the-world-starts-looking-better"
+ },
+ {
+  "id": "q297",
+  "cat": "dosti",
+  "ur": "دوست سے ناراض ہو کر بھی اس کی برائی نہ کرو۔",
+  "en": "Even when upset with a friend, never speak ill of them.",
+  "date": "2026-10-09",
+  "slug": "even-when-upset-with-a-friend-never-speak-ill-of-them"
+ },
+ {
+  "id": "q298",
+  "cat": "zindagi",
+  "ur": "زندگی کا مزہ اسی میں ہے کہ ہر دن کچھ نیا سیکھا جائے۔",
+  "en": "Life's joy lies in learning something new each day.",
+  "date": "2026-10-09",
+  "slug": "life-s-joy-lies-in-learning-something-new-each-day"
+ },
+ {
+  "id": "q299",
+  "cat": "islamic",
+  "ur": "ہمسائے کے حق کا خیال رکھنا ایمان کی نشانی ہے۔",
+  "en": "Caring for a neighbour's rights is a mark of faith.",
+  "date": "2026-10-09",
+  "slug": "caring-for-a-neighbour-s-rights-is-a-mark-of-faith"
+ },
+ {
+  "id": "q300",
+  "cat": "motivational",
+  "ur": "جب سب راستے بند ہوں تو نیا راستہ خود بناؤ۔",
+  "en": "When all roads are shut, build a new one.",
+  "date": "2026-10-09",
+  "slug": "when-all-roads-are-shut-build-a-new-one"
+ },
+ {
+  "id": "q301",
+  "cat": "dosti",
+  "ur": "دوست کے سامنے سچ بولو مگر نرمی کے ساتھ۔",
+  "en": "Speak the truth to a friend, but gently.",
+  "date": "2026-10-08",
+  "slug": "speak-the-truth-to-a-friend-but-gently"
+ },
+ {
+  "id": "q302",
+  "cat": "zindagi",
+  "ur": "سادگی میں جو حسن ہے وہ دکھاوے میں نہیں۔",
+  "en": "There is a beauty in simplicity that show lacks.",
+  "date": "2026-10-08",
+  "slug": "there-is-a-beauty-in-simplicity-that-show-lacks"
+ },
+ {
+  "id": "q303",
+  "cat": "islamic",
+  "ur": "اللہ کی رحمت سے کبھی مایوس نہ ہو۔",
+  "en": "Never lose hope in Allah's mercy.",
+  "date": "2026-10-08",
+  "slug": "never-lose-hope-in-allah-s-mercy"
+ },
+ {
+  "id": "q304",
+  "cat": "motivational",
+  "ur": "محنت سے ڈرنے والا کبھی اونچائی پر نہیں پہنچتا۔",
+  "en": "One afraid of hard work never reaches the heights.",
+  "date": "2026-10-08",
+  "slug": "one-afraid-of-hard-work-never-reaches-the-heights"
+ },
+ {
+  "id": "q305",
+  "cat": "dosti",
+  "ur": "تنہائی میں جو یاد آئے، دوستی کا حق اسی کا ہے۔",
+  "en": "The one remembered in solitude deserves the claim of friendship.",
+  "date": "2026-10-08",
+  "slug": "the-one-remembered-in-solitude-deserves-the-claim-of"
+ },
+ {
+  "id": "q306",
+  "cat": "zindagi",
+  "ur": "جو اپنی غلطی مان لے وہ سب سے بڑا انسان ہے۔",
+  "en": "One who admits his mistake is the greatest of people.",
+  "date": "2026-10-08",
+  "slug": "one-who-admits-his-mistake-is-the-greatest-of-people"
+ },
+ {
+  "id": "q307",
+  "cat": "islamic",
+  "ur": "جو اللہ کے لیے کسی سے محبت کرے، اس کی محبت سب سے سچی ہے۔",
+  "en": "Loving someone for Allah's sake is the truest love.",
+  "date": "2026-10-07",
+  "slug": "loving-someone-for-allah-s-sake-is-the-truest-love"
+ },
+ {
+  "id": "q308",
+  "cat": "motivational",
+  "ur": "کامیاب لوگ بہانے نہیں، راستے تلاش کرتے ہیں۔",
+  "en": "Successful people look for ways, not excuses.",
+  "date": "2026-10-07",
+  "slug": "successful-people-look-for-ways-not-excuses"
  }
 ]

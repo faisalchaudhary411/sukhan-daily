@@ -108,7 +108,7 @@
     var catSel = '<label>Category</label><select id="f_cat">' + cats.map(function (c) { return '<option value="' + c.slug + '"' + (it && it.cat === c.slug ? ' selected' : '') + '>' + esc(c.en) + '</option>'; }).join('') + '</select>';
     var h = '<h1>' + (it ? 'Edit' : 'Add') + ' ' + (type === 'stories' ? 'story' : type === 'poetry' ? 'poetry' : 'quote') + '</h1>' + catSel;
     if (type === 'stories') {
-      h += '<label>Title (Urdu)</label><input class="ur" id="f_title" value="' + esc(it ? it.title : '') + '"><label>Title (English)</label><input id="f_te" value="' + esc(it ? it.title_en : '') + '"><label>Story text (Urdu) — separate paragraphs with a blank line</label><textarea class="ur" id="f_body" rows="9">' + esc(it ? it.body.join('\n\n') : '') + '</textarea><label>Short summary (English)</label><textarea id="f_en" rows="2">' + esc(it ? it.en : '') + '</textarea><label>Moral (Urdu)</label><input class="ur" id="f_moral" value="' + esc(it ? it.moral : '') + '">';
+      h += '<label>Title (Urdu)</label><input class="ur" id="f_title" value="' + esc(it ? it.title : '') + '"><label>Title (English)</label><input id="f_te" value="' + esc(it ? it.title_en : '') + '"><label>Story text (Urdu) — separate paragraphs with a blank line</label><textarea class="ur" id="f_body" rows="9">' + esc(it ? it.body.join('\n\n') : '') + '</textarea><label>Short summary (English)</label><textarea id="f_en" rows="2">' + esc(it ? it.en : '') + '</textarea><label>Moral (Urdu)</label><input class="ur" id="f_moral" value="' + esc(it ? it.moral : '') + '"><label>Moral (English)</label><input id="f_me" value="' + esc(it ? it.moral_en || '' : '') + '">';
     } else {
       h += '<label>Urdu text' + (type === 'poetry' ? ' (use a new line between the two misras)' : '') + '</label><textarea class="ur" id="f_ur" rows="' + (type === 'poetry' ? 3 : 4) + '">' + esc(it ? it.ur : '') + '</textarea><label>English meaning</label><textarea id="f_en" rows="3">' + esc(it ? it.en : '') + '</textarea>';
     }
@@ -120,8 +120,8 @@
       if (type === 'stories') {
         if (!v('f_title') || !v('f_body')) { err.textContent = 'Title and story text are required.'; return; }
         var body = v('f_body').split(/\n\s*\n/).map(function (s) { return s.trim(); }).filter(Boolean);
-        if (it) { it.cat = v('f_cat'); it.title = v('f_title'); it.title_en = v('f_te'); it.body = body; it.en = v('f_en'); it.moral = v('f_moral'); }
-        else { var sl = slugify(v('f_te') || v('f_title')); while (FILES.stories.some(function (s) { return s.id === sl; })) sl += '-2'; FILES.stories.push({ id: sl, cat: v('f_cat'), title: v('f_title'), title_en: v('f_te'), body: body, en: v('f_en'), moral: v('f_moral'), date: today() }); }
+        if (it) { it.cat = v('f_cat'); it.title = v('f_title'); it.title_en = v('f_te'); it.body = body; it.en = v('f_en'); it.moral = v('f_moral'); it.moral_en = v('f_me'); }
+        else { var sl = slugify(v('f_te') || v('f_title')); while (FILES.stories.some(function (s) { return s.id === sl; })) sl += '-2'; FILES.stories.push({ id: sl, cat: v('f_cat'), title: v('f_title'), title_en: v('f_te'), body: body, en: v('f_en'), moral: v('f_moral'), moral_en: v('f_me'), date: today() }); }
       } else {
         if (!v('f_ur')) { err.textContent = 'Urdu text is required.'; return; }
         if (it) { it.cat = v('f_cat'); it.ur = v('f_ur'); it.en = v('f_en'); }
@@ -155,7 +155,7 @@
   function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
   function publishView() {
     var g = gh(), dirty = Object.keys(DIRTY).filter(function (k) { return DIRTY[k]; });
-    $('#main').innerHTML = '<div class="note">Changes are saved as a draft in this browser. Choose <b>Publish to GitHub</b> to commit them to your repository (your host/GitHub Pages redeploys automatically), or <b>Download JSON</b> and upload the files to <code>data/</code> yourself.</div>' +
+    $('#main').innerHTML = '<div class="note">Changes are saved as a draft in this browser. Choose <b>Publish to GitHub</b> to commit them to your repository (a GitHub Action then rebuilds every page automatically, and your host redeploys), or <b>Download JSON</b> and upload the files to <code>data/</code> yourself.</div>' +
       '<div class="card"><h2>Publish to GitHub</h2><p class="h">Needs a fine-grained personal access token with <b>Contents: Read and write</b> for this repo only. The token is stored only in this browser.</p><div class="grid2"><div><label>Owner</label><input id="g_o" value="' + esc(g.owner || '') + '" placeholder="your-github-username"></div><div><label>Repository</label><input id="g_r" value="' + esc(g.repo || '') + '"></div><div><label>Branch</label><input id="g_b" value="' + esc(g.branch || 'main') + '"></div><div><label>Data folder in repo</label><input id="g_p" value="' + esc(g.path || 'data/') + '"></div></div><label>Token</label><input id="g_t" type="password" value="' + esc(g.token || '') + '" autocomplete="off"><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button class="btn" id="pub"' + (dirty.length ? '' : ' disabled') + '>Publish ' + (dirty.length ? '(' + dirty.join(', ') + ')' : '(nothing to publish)') + '</button></div><div class="log" id="log" hidden></div></div>' +
       '<div class="card"><h2>Download / import JSON</h2><p class="h">Export any data file, or replace one with a file you edited elsewhere.</p><div style="display:flex;gap:8px;flex-wrap:wrap">' + Object.keys(FILES).map(function (n) { return '<button class="btn ghost sm" data-dl="' + n + '">⬇ ' + n + '.json</button>'; }).join('') + '</div><label>Import (replaces the chosen file)</label><div class="grid2"><select id="imp_n">' + Object.keys(FILES).map(function (n) { return '<option>' + n + '</option>'; }).join('') + '</select><input type="file" id="imp_f" accept="application/json,.json"></div><p class="err" id="imp_e"></p></div>';
     var log = function (m) { var l = $('#log'); l.hidden = false; l.textContent += m + '\n'; l.scrollTop = l.scrollHeight; };
@@ -176,7 +176,7 @@
           }).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error('PUT ' + r.status + ' ' + t.slice(0, 160)); }); DIRTY[n] = false; try { localStorage.removeItem(draftKey(n)); } catch (e) { } log('✓ ' + n + '.json published'); });
         });
       });
-      chain.then(function () { log('Done. The live site updates after your host redeploys (GitHub Pages: ~1 min).'); badge(); }).catch(function (e) { log('✗ ' + e.message); }).then(function () { $('#pub').disabled = false; badge(); });
+      chain.then(function () { log('Done. Next: the GitHub Action rebuilds the static pages (about 1 minute), then the site updates.'); badge(); }).catch(function (e) { log('✗ ' + e.message); }).then(function () { $('#pub').disabled = false; badge(); });
     };
     $('#main').onclick = function (e) {
       var d = e.target.closest('[data-dl]'); if (!d) return; var n = d.getAttribute('data-dl');
@@ -190,7 +190,7 @@
   }
 
   function settingsView() {
-    $('#main').innerHTML = '<div class="card"><h2>Change password</h2><p class="h">Type a new password, copy the hash, and paste it as <code>adminHash</code> in <code>js/config.js</code> (edit on GitHub, then commit).</p><label>New password</label><input id="np" type="text" autocomplete="off"><button class="btn" style="margin-top:10px" id="mk">Generate hash</button><label>Hash</label><textarea id="nh" rows="2" readonly></textarea></div>' +
+    $('#main').innerHTML = '<div class="card"><h2>Change password</h2><p class="h">Type a new password, copy the hash, and paste it as <code>adminHash</code> in <code>site.json</code> (edit on GitHub, then commit — the site rebuilds automatically).</p><label>New password</label><input id="np" type="text" autocomplete="off"><button class="btn" style="margin-top:10px" id="mk">Generate hash</button><label>Hash</label><textarea id="nh" rows="2" readonly></textarea></div>' +
       '<div class="card"><h2>Categories</h2><p class="h">Used by quotes &amp; poetry. Adding one here creates it in categories.json (publish to apply).</p>' + FILES.categories.map(function (c) { return '<span class="tag" style="display:inline-block;margin:2px">' + esc(c.emoji + ' ' + c.en + ' · ' + c.slug) + '</span>'; }).join('') + '<div class="grid2" style="margin-top:10px"><div><label>Slug (a-z, 0-9, -)</label><input id="k_s"></div><div><label>English name</label><input id="k_e"></div><div><label>Urdu name</label><input class="ur" id="k_u"></div><div><label>Emoji</label><input id="k_m" value="✨"></div></div><p class="err" id="k_err"></p><button class="btn" id="k_add">Add category</button></div>' +
       '<div class="card"><h2>Drafts</h2><p class="h">Discard unpublished changes and reload the published data.</p><button class="btn danger" id="rs">Discard all drafts</button></div>';
     $('#mk').onclick = function () { $('#nh').value = sha256((CFG.adminSalt || '') + $('#np').value); };

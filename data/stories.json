@@ -11,7 +11,9 @@
   ],
   "en": "A poor woodcutter loses his axe in a river and refuses a golden and a silver one, claiming only his own iron axe. His honesty earns him all three.",
   "moral": "ایمانداری سب سے بہترین دولت ہے۔",
-  "date": "2026-11-27"
+  "moral_en": "Honesty is the best wealth.",
+  "date": "2026-11-27",
+  "slug": "imandar-lakarhara"
  },
  {
   "id": "cheenti-aur-kabootar",
@@ -25,7 +27,9 @@
   ],
   "en": "A dove saves a drowning ant with a leaf; later the ant bites a hunter to save the dove in return.",
   "moral": "نیکی کبھی ضائع نہیں جاتی، اور چھوٹا انسان بھی بڑے کام آ سکتا ہے۔",
-  "date": "2026-11-26"
+  "moral_en": "No good deed is ever wasted, and even the small can help the great.",
+  "date": "2026-11-27",
+  "slug": "cheenti-aur-kabootar"
  },
  {
   "id": "mehnati-kisan-aur-khazana",
@@ -39,7 +43,9 @@
   ],
   "en": "Three lazy sons dig up their father's field looking for treasure. They find none, but the dug soil gives a bumper harvest — the real treasure was hard work.",
   "moral": "محنت ہی سب سے بڑا خزانہ ہے۔",
-  "date": "2026-11-25"
+  "moral_en": "Hard work is the greatest treasure.",
+  "date": "2026-11-26",
+  "slug": "mehnati-kisan-aur-khazana"
  },
  {
   "id": "sach-bolne-ka-inam",
@@ -53,7 +59,9 @@
   ],
   "en": "A poor boy finds a purse full of money, refuses to keep it and returns it to its owner, who later sponsors his education.",
   "moral": "امانت داری اور سچائی کا انعام اللہ ضرور دیتا ہے۔",
-  "date": "2026-11-24"
+  "moral_en": "Allah rewards honesty and trustworthiness.",
+  "date": "2026-11-26",
+  "slug": "sach-bolne-ka-inam"
  },
  {
   "id": "maa-ki-dua",
@@ -67,7 +75,9 @@
   ],
   "en": "A mother sends her son to the city with only bread and prayers. Through all his hardships her dua keeps him going, and he returns a successful man.",
   "moral": "ماں کی دعا سب سے بڑی دولت ہے۔",
-  "date": "2026-11-23"
+  "moral_en": "A mother's prayer is the greatest wealth.",
+  "date": "2026-11-25",
+  "slug": "maa-ki-dua"
  },
  {
   "id": "sabr-ka-phal",
@@ -81,7 +91,9 @@
   ],
   "en": "A man despairs after years without results until an elder reminds him that a farmer waits after sowing. He keeps trying and succeeds.",
   "moral": "صبر کرنے والوں کی محنت ایک دن ضرور رنگ لاتی ہے۔",
-  "date": "2026-11-22"
+  "moral_en": "The effort of the patient eventually bears fruit.",
+  "date": "2026-11-25",
+  "slug": "sabr-ka-phal"
  },
  {
   "id": "lalchi-kutta",
@@ -95,7 +107,9 @@
   ],
   "en": "A dog crossing a bridge sees its reflection, mistakes it for another dog with a bigger piece of meat, barks, and loses what it had.",
   "moral": "لالچ بری بلا ہے، جو ہے اس پر قناعت کرو۔",
-  "date": "2026-11-21"
+  "moral_en": "Greed is a curse; be content with what you have.",
+  "date": "2026-11-24",
+  "slug": "lalchi-kutta"
  },
  {
   "id": "ittehad-mein-barkat",
@@ -109,7 +123,9 @@
   ],
   "en": "A father shows his quarrelling sons that a bundle of sticks can't be broken but single sticks snap easily — unity is strength.",
   "moral": "اتحاد میں طاقت ہے۔",
-  "date": "2026-11-20"
+  "moral_en": "There is strength in unity.",
+  "date": "2026-11-24",
+  "slug": "ittehad-mein-barkat"
  },
  {
   "id": "mehman-nawazi",
@@ -123,7 +139,9 @@
   ],
   "en": "A poor family gives their only bread to a stranger. He turns out to be a merchant who later makes them partners in his business.",
   "moral": "مہمان نوازی میں برکت ہے۔",
-  "date": "2026-11-19"
+  "moral_en": "There is blessing in hospitality.",
+  "date": "2026-11-23",
+  "slug": "mehman-nawazi"
  },
  {
   "id": "chhoti-si-neki",
@@ -137,7 +155,9 @@
   ],
   "en": "A little girl leaves water for thirsty birds every day. People laugh at first, but her small kindness inspires the entire neighbourhood.",
   "moral": "کوئی نیکی چھوٹی نہیں ہوتی۔",
-  "date": "2026-11-18"
+  "moral_en": "No good deed is too small.",
+  "date": "2026-11-23",
+  "slug": "chhoti-si-neki"
  },
  {
   "id": "wade-ki-pasdari",
@@ -151,7 +171,9 @@
   ],
   "en": "A merchant braves a storm to repay his friend on the promised day, proving that a promise is a trust.",
   "moral": "وعدہ امانت ہے، اسے ہر حال میں نبھاؤ۔",
-  "date": "2026-11-17"
+  "moral_en": "A promise is a trust; keep it at all costs.",
+  "date": "2026-11-22",
+  "slug": "wade-ki-pasdari"
  },
  {
   "id": "kachhua-aur-khargosh",
@@ -165,6 +187,563 @@
   ],
   "en": "An arrogant hare sleeps mid-race and loses to a slow but steady tortoise.",
   "moral": "غرور کا سر نیچا، اور مسلسل محنت جیت کی ضامن ہے۔",
-  "date": "2026-11-16"
+  "moral_en": "Pride falls, and steady effort wins.",
+  "date": "2026-11-22",
+  "slug": "kachhua-aur-khargosh"
+ },
+ {
+  "id": "pyasa-kawwa",
+  "cat": "bachon-ki-kahani",
+  "title": "پیاسا کوا",
+  "title_en": "The Thirsty Crow",
+  "body": [
+   "گرمی کے دن تھے اور ایک کوا پیاس سے بے حال تھا۔ بڑی تلاش کے بعد اسے ایک گھڑا نظر آیا جس کی تہہ میں تھوڑا سا پانی تھا، مگر اس کی چونچ پانی تک نہیں پہنچتی تھی۔",
+   "کوے نے سوچا اور آس پاس سے ایک ایک کنکر اٹھا کر گھڑے میں ڈالنا شروع کر دیا۔ آہستہ آہستہ پانی اوپر آ گیا اور کوے نے پیٹ بھر کر پانی پیا۔"
+  ],
+  "en": "A thirsty crow drops pebbles into a pot until the water rises high enough to drink.",
+  "moral": "عقل مندی اور کوشش سے ہر مشکل حل ہو جاتی ہے۔",
+  "moral_en": "Wisdom and effort can solve any problem.",
+  "date": "2026-11-21",
+  "slug": "pyasa-kawwa"
+ },
+ {
+  "id": "sher-aur-chuha",
+  "cat": "bachon-ki-kahani",
+  "title": "شیر اور چوہا",
+  "title_en": "The Lion and the Mouse",
+  "body": [
+   "ایک شیر سو رہا تھا کہ ایک ننھا چوہا اس کے اوپر سے بھاگ گیا۔ شیر جاگ اٹھا اور غصے میں اسے پکڑ لیا۔ چوہے نے منت کی، \"مجھے چھوڑ دیجیے، کسی دن میں آپ کے کام آؤں گا۔\" شیر ہنسا مگر اسے چھوڑ دیا۔",
+   "کچھ دنوں بعد شیر شکاریوں کے جال میں پھنس گیا۔ چوہے نے اس کی دھاڑ سنی، دوڑ کر آیا اور اپنے تیز دانتوں سے رسیاں کتر دیں۔ شیر آزاد ہو گیا۔"
+  ],
+  "en": "A lion spares a mouse, and later the mouse gnaws through the hunters' net to free him.",
+  "moral": "کسی کو چھوٹا نہ سمجھو، اور احسان کا بدلہ ضرور ملتا ہے۔",
+  "moral_en": "Never underestimate the small; kindness is repaid.",
+  "date": "2026-11-21",
+  "slug": "sher-aur-chuha"
+ },
+ {
+  "id": "chalak-lomri-aur-angoor",
+  "cat": "bachon-ki-kahani",
+  "title": "لومڑی اور انگور",
+  "title_en": "The Fox and the Grapes",
+  "body": [
+   "ایک بھوکی لومڑی نے ایک باغ میں انگوروں کے گچھے لٹکتے دیکھے۔ اس نے اچھل اچھل کر انہیں توڑنے کی کوشش کی مگر انگور بہت اونچے تھے۔",
+   "کئی بار کوشش کے بعد تھک کر وہ بولی، \"ارے! یہ انگور تو کھٹے ہیں۔\" اور منہ بنا کر چلی گئی۔"
+  ],
+  "en": "A fox fails to reach grapes and calls them sour to hide her disappointment.",
+  "moral": "اپنی ناکامی کا الزام دوسروں یا چیزوں پر نہ ڈالو۔",
+  "moral_en": "Don't blame things or others for your own failure.",
+  "date": "2026-11-20",
+  "slug": "chalak-lomri-aur-angoor"
+ },
+ {
+  "id": "sunehri-anday-wali-murghi",
+  "cat": "bachon-ki-kahani",
+  "title": "سنہری انڈے والی مرغی",
+  "title_en": "The Hen with Golden Eggs",
+  "body": [
+   "ایک کسان کے پاس ایک عجیب مرغی تھی جو روز ایک سونے کا انڈا دیتی تھی۔ کسان روز انڈا بیچتا اور آہستہ آہستہ امیر ہوتا گیا۔",
+   "ایک دن لالچ میں آ کر اس نے سوچا کہ مرغی کے پیٹ میں بہت سونا ہو گا۔ اس نے مرغی کو ذبح کر دیا مگر اندر کچھ نہ نکلا۔ وہ روز کا انڈا بھی گنوا بیٹھا۔"
+  ],
+  "en": "A farmer kills his golden-egg-laying hen out of greed and loses everything.",
+  "moral": "لالچ میں جو ہے وہ بھی کھو جاتا ہے۔",
+  "moral_en": "Greed makes you lose even what you have.",
+  "date": "2026-11-20",
+  "slug": "sunehri-anday-wali-murghi"
+ },
+ {
+  "id": "jhoota-charwaha",
+  "cat": "bachon-ki-kahani",
+  "title": "جھوٹا چرواہا",
+  "title_en": "The Boy Who Cried Wolf",
+  "body": [
+   "ایک چرواہا لڑکا بکریاں چرا رہا تھا۔ دل لگی کے لیے وہ چلایا، \"بھیڑیا آ گیا، بچاؤ!\" گاؤں والے لاٹھیاں لے کر دوڑے مگر وہاں کوئی بھیڑیا نہ تھا۔ لڑکا ہنس پڑا۔ اس نے یہ شرارت دو بار کی۔",
+   "ایک دن سچ مچ بھیڑیا آ گیا۔ لڑکا چلایا مگر کسی گاؤں والے نے اس کی بات پر یقین نہ کیا۔ بھیڑیا اس کی کئی بکریاں لے گیا۔"
+  ],
+  "en": "A shepherd boy lies about a wolf so often that no one believes him when a real wolf comes.",
+  "moral": "جھوٹے کی بات پر کوئی اعتبار نہیں کرتا۔",
+  "moral_en": "No one trusts a liar, even when he speaks the truth.",
+  "date": "2026-11-19",
+  "slug": "jhoota-charwaha"
+ },
+ {
+  "id": "billi-ke-gale-mein-ghanti",
+  "cat": "bachon-ki-kahani",
+  "title": "بلی کے گلے میں گھنٹی",
+  "title_en": "Belling the Cat",
+  "body": [
+   "چوہے بلی سے بہت تنگ تھے۔ انہوں نے اجلاس بلایا۔ ایک چھوٹے چوہے نے تجویز دی، \"کیوں نہ بلی کے گلے میں گھنٹی باندھ دیں، تاکہ اس کے آنے کی آواز آ جائے۔\" سب نے واہ واہ کی۔",
+   "تب ایک بوڑھے چوہے نے پوچھا، \"مگر گھنٹی باندھے گا کون؟\" یہ سنتے ہی سب خاموش ہو گئے۔"
+  ],
+  "en": "Mice plan to hang a bell on the cat, but no one dares to do it.",
+  "moral": "بات بنانا آسان ہے، عمل کرنا مشکل۔",
+  "moral_en": "Planning is easy; acting is hard.",
+  "date": "2026-11-19",
+  "slug": "billi-ke-gale-mein-ghanti"
+ },
+ {
+  "id": "nanhi-chiriya-ki-himmat",
+  "cat": "bachon-ki-kahani",
+  "title": "ننھی چڑیا کی ہمت",
+  "title_en": "The Brave Little Sparrow",
+  "body": [
+   "جنگل میں آگ لگ گئی۔ سارے جانور بھاگ رہے تھے مگر ایک ننھی چڑیا ندی سے اپنی چونچ میں پانی کی بوند لاتی اور آگ پر ڈالتی۔ ہاتھی نے ہنس کر کہا، \"تمہاری ایک بوند سے کیا ہو گا؟\"",
+   "چڑیا بولی، \"مجھے معلوم ہے آگ نہیں بجھے گی، مگر میں کوشش کرنے والوں میں شامل رہنا چاہتی ہوں۔\" اس کی ہمت دیکھ کر سب جانور شرمندہ ہوئے اور مل کر آگ بجھانے لگے۔"
+  ],
+  "en": "A tiny sparrow carries drops of water to a forest fire; her courage shames the others into helping.",
+  "moral": "کوشش کرنا ہمارا کام ہے، نتیجہ اللہ کے ہاتھ میں ہے۔",
+  "moral_en": "Trying is our duty; the result is in Allah's hands.",
+  "date": "2026-11-18",
+  "slug": "nanhi-chiriya-ki-himmat"
+ },
+ {
+  "id": "meherban-hathi",
+  "cat": "bachon-ki-kahani",
+  "title": "مہربان ہاتھی",
+  "title_en": "The Kind Elephant",
+  "body": [
+   "ایک جنگل میں ایک بڑا ہاتھی رہتا تھا۔ ایک دن اس نے دیکھا کہ ننھی بطخ کا بچہ گڑھے میں گر گیا ہے اور نکل نہیں پا رہا۔ ہاتھی نے اپنی سونڈ بڑھا کر نرمی سے اسے باہر نکال دیا۔",
+   "بطخ کی ماں نے شکریہ ادا کیا۔ ہاتھی مسکرایا، \"طاقت کا اصل مقصد کمزوروں کی مدد ہے۔\" اس دن کے بعد جنگل کے سب جانور ہاتھی سے محبت کرنے لگے۔"
+  ],
+  "en": "An elephant rescues a duckling from a pit and teaches that strength is for helping the weak.",
+  "moral": "طاقت کا صحیح استعمال کمزوروں کی مدد ہے۔",
+  "moral_en": "True strength is used to help the weak.",
+  "date": "2026-11-18",
+  "slug": "meherban-hathi"
+ },
+ {
+  "id": "mehnati-chewti",
+  "cat": "bachon-ki-kahani",
+  "title": "محنتی چیونٹی اور سست ٹڈا",
+  "title_en": "The Ant and the Grasshopper",
+  "body": [
+   "گرمیوں میں چیونٹی دن رات دانہ جمع کرتی رہی جبکہ ٹڈا گاتا اور کھیلتا رہا۔ وہ چیونٹی پر ہنستا، \"اتنی محنت کیوں؟ موسم تو اچھا ہے!\"",
+   "جب سردیاں آئیں اور برف پڑی تو ٹڈے کے پاس کھانے کو کچھ نہ تھا۔ وہ چیونٹی کے پاس گیا۔ چیونٹی نے اسے کھانا تو دیا مگر یہ نصیحت بھی کی کہ آئندہ وقت پر تیاری کرو۔"
+  ],
+  "en": "A hard-working ant stores food in summer while a grasshopper plays, and the grasshopper learns his lesson in winter.",
+  "moral": "آج کی محنت کل کے آرام کی ضمانت ہے۔",
+  "moral_en": "Today's hard work guarantees tomorrow's comfort.",
+  "date": "2026-11-17",
+  "slug": "mehnati-chewti"
+ },
+ {
+  "id": "sacha-dost-bandar",
+  "cat": "bachon-ki-kahani",
+  "title": "شرارتی بندر اور ٹوپیاں",
+  "title_en": "The Cap Seller and the Monkeys",
+  "body": [
+   "ایک ٹوپیاں بیچنے والا دھوپ میں تھک کر درخت کے نیچے سو گیا۔ درخت پر بندر بیٹھے تھے۔ وہ اس کی ساری ٹوپیاں اٹھا کر اپنے سروں پر پہن بیٹھے۔",
+   "جاگنے پر وہ بہت پریشان ہوا۔ پھر اس نے اپنی ٹوپی زمین پر پھینکی تو نقل کرنے والے بندروں نے بھی اپنی ٹوپیاں نیچے پھینک دیں۔ اس نے سب ٹوپیاں جمع کیں اور خوشی سے گھر چلا گیا۔"
+  ],
+  "en": "A cap seller gets his caps back from copycat monkeys by throwing down his own cap.",
+  "moral": "مشکل میں گھبرانے کے بجائے عقل سے کام لو۔",
+  "moral_en": "In trouble, use your wits instead of panicking.",
+  "date": "2026-11-17",
+  "slug": "sacha-dost-bandar"
+ },
+ {
+  "id": "ustad-ka-sabaq",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "استاد کا سبق",
+  "title_en": "The Teacher's Lesson",
+  "body": [
+   "امتحان میں کامران نے ساتھی کی کاپی سے نقل کر لی اور اچھے نمبر لے لیے۔ استاد کو شک ہوا مگر انہوں نے سب کے سامنے کچھ نہ کہا۔ بعد میں اسے الگ بلایا اور نرمی سے پوچھا۔",
+   "کامران رو پڑا اور سچ بتا دیا۔ استاد نے کہا، \"نمبر تو واپس ہو جائیں گے، مگر سچ بولنے کی ہمت تمہاری سب سے بڑی کامیابی ہے۔\" اس دن کے بعد کامران نے کبھی نقل نہیں کی۔"
+  ],
+  "en": "A student cheats, confesses to his teacher, and learns that courage to admit mistakes matters more than marks.",
+  "moral": "غلطی ماننا کمزوری نہیں، بڑائی ہے۔",
+  "moral_en": "Admitting a mistake is greatness, not weakness.",
+  "date": "2026-11-16",
+  "slug": "ustad-ka-sabaq"
+ },
+ {
+  "id": "toota-hua-khilona",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "ٹوٹا ہوا کھلونا",
+  "title_en": "The Broken Toy",
+  "body": [
+   "بھائی سے کھیلتے ہوئے چھوٹی بہن کا پیارا کھلونا ٹوٹ گیا۔ وہ رونے لگی۔ بھائی کو بہت افسوس ہوا۔ اس نے اپنے جیب خرچ کے بچائے ہوئے پیسوں سے نیا کھلونا خریدنے کا ارادہ کیا۔",
+   "دو ہفتے بعد جب اس نے بہن کو نیا کھلونا دیا تو بہن کی آنکھوں میں خوشی کے آنسو آ گئے۔ ماں نے دونوں کو گلے لگا لیا۔"
+  ],
+  "en": "A boy saves his pocket money to replace his sister's broken toy.",
+  "moral": "غلطی کا ازالہ کرنا بڑا پن ہے۔",
+  "moral_en": "Making amends for a mistake is a sign of character.",
+  "date": "2026-11-16",
+  "slug": "toota-hua-khilona"
+ },
+ {
+  "id": "boorha-darzi",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "بوڑھا درزی",
+  "title_en": "The Old Tailor",
+  "body": [
+   "محلے کا بوڑھا درزی ہمیشہ کپڑے کا ناپ ٹھیک رکھتا اور بچے ہوئے کپڑے گاہک کو لوٹا دیتا۔ لوگ کہتے، \"چچا، ذرا سا رکھ لیا کرو، کس کو پتا چلے گا؟\" وہ مسکرا کر کہتا، \"اللہ کو تو پتا چلتا ہے۔\"",
+   "سالوں بعد اس کی ایمانداری کی شہرت دور دور تک پھیل گئی۔ شہر سے لوگ اسی سے کپڑے سلوانے آنے لگے اور اس کی غربت دور ہو گئی۔"
+  ],
+  "en": "An old tailor never keeps extra cloth, and his honesty makes his shop famous.",
+  "moral": "ایمانداری آخرکار رزق میں برکت لاتی ہے۔",
+  "moral_en": "Honesty ultimately brings blessing in livelihood.",
+  "date": "2026-11-15",
+  "slug": "boorha-darzi"
+ },
+ {
+  "id": "dukandar-ki-imandari",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "دکاندار کی ایمانداری",
+  "title_en": "The Honest Shopkeeper",
+  "body": [
+   "ایک غریب بچہ دکان سے دوا لے کر گیا۔ حساب میں دکاندار نے غلطی سے سو روپے زیادہ واپس دے دیے۔ بچے کو اگلے دن اندازہ ہوا تو وہ پیسے لے کر دکان پر پہنچ گیا۔",
+   "دکاندار حیران رہ گیا۔ اس نے بچے کو شاباش دی، اسے مٹھائی کھلائی اور کہا کہ جب بھی ضرورت ہو، میری دکان تمہارا گھر ہے۔"
+  ],
+  "en": "A poor boy returns extra change he was given by mistake, and wins the shopkeeper's lifelong trust.",
+  "moral": "امانت میں خیانت نہ کرو۔",
+  "moral_en": "Never betray a trust.",
+  "date": "2026-11-15",
+  "slug": "dukandar-ki-imandari"
+ },
+ {
+  "id": "kitab-ki-qeemat",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "کتاب کی قیمت",
+  "title_en": "The Price of a Book",
+  "body": [
+   "عمر کو ایک کتاب بہت پسند تھی مگر اس کے پاس پیسے نہ تھے۔ وہ روز دکان پر کھڑا ہو کر اسے دیکھتا۔ اس نے کئی مہینے تک اسکول کے کینٹین کے پیسے بچائے۔",
+   "جب وہ پیسے لے کر پہنچا تو کتاب بک چکی تھی۔ دکاندار نے اس کی لگن دیکھ کر اسے دوسری، اس سے بھی اچھی کتاب تحفے میں دے دی۔"
+  ],
+  "en": "A boy saves for months to buy a book he loves and is rewarded with a better one.",
+  "moral": "شوق اور لگن کا صلہ ضرور ملتا ہے۔",
+  "moral_en": "Passion and dedication are rewarded.",
+  "date": "2026-11-14",
+  "slug": "kitab-ki-qeemat"
+ },
+ {
+  "id": "bus-mein-neki",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "بس میں نیکی",
+  "title_en": "A Kindness on the Bus",
+  "body": [
+   "بس میں بہت رش تھا۔ ایک بوڑھی خاتون ہاتھ میں سامان لیے کھڑی تھیں۔ طالب علم زین اپنی نشست سے فوراً اٹھ گیا اور انہیں بٹھایا۔",
+   "خاتون نے ڈھیروں دعائیں دیں۔ اگلے دن امتحان میں زین کو وہی سوال ملا جو وہ رات بھر دہراتا رہا تھا۔ اس نے ہنس کر کہا، \"شاید یہ اسی دعا کا اثر ہے۔\""
+  ],
+  "en": "A student gives his seat to an elderly woman on a crowded bus and feels the effect of her prayers.",
+  "moral": "بزرگوں کی خدمت میں دعائیں ملتی ہیں۔",
+  "moral_en": "Serving elders earns you their prayers.",
+  "date": "2026-11-14",
+  "slug": "bus-mein-neki"
+ },
+ {
+  "id": "dost-ka-saath",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "دوست کا ساتھ",
+  "title_en": "A Friend in Need",
+  "body": [
+   "بلال کے والد بیمار پڑ گئے اور اسکول کی فیس جمع نہ ہو سکی۔ وہ شرم کے مارے کسی کو بتا نہ سکا۔ اس کے دوست حسن کو معلوم ہوا تو اس نے اپنے جمع کیے ہوئے پیسے خاموشی سے فیس میں ادا کر دیے۔",
+   "بلال کو جب پتا چلا تو وہ رو پڑا۔ حسن نے کہا، \"دوست وہ ہے جو بتائے بغیر ضرورت سمجھ لے۔\" دونوں کی دوستی عمر بھر قائم رہی۔"
+  ],
+  "en": "Hasan quietly pays his friend Bilal's school fee when Bilal's father falls ill.",
+  "moral": "سچا دوست بن کہے مدد کرتا ہے۔",
+  "moral_en": "A true friend helps without being asked.",
+  "date": "2026-11-13",
+  "slug": "dost-ka-saath"
+ },
+ {
+  "id": "maafi-ki-taqat",
+  "cat": "sabaq-amoz-waqiat",
+  "title": "معافی کی طاقت",
+  "title_en": "The Power of Forgiveness",
+  "body": [
+   "دو پڑوسیوں میں برسوں سے دیوار پر جھگڑا چل رہا تھا۔ ایک دن ایک پڑوسی بیمار ہو گیا تو دوسرے کا دل پسیج گیا۔ وہ دوا اور کھانا لے کر اس کے گھر پہنچ گیا۔",
+   "بیمار پڑوسی کی آنکھیں بھر آئیں۔ دونوں گلے ملے اور برسوں کی ناراضی ایک لمحے میں ختم ہو گئی۔ پھر دونوں نے مل کر دیوار کے بیچ ایک دروازہ لگوا لیا۔"
+  ],
+  "en": "Two feuding neighbours reconcile when one helps the other in illness.",
+  "moral": "معاف کر دینے والا ہی اصل بہادر ہے۔",
+  "moral_en": "The one who forgives is truly brave.",
+  "date": "2026-11-13",
+  "slug": "maafi-ki-taqat"
+ },
+ {
+  "id": "namaz-ki-pabandi",
+  "cat": "islami-kahaniyan",
+  "title": "نماز کی پابندی",
+  "title_en": "The Boy Who Never Missed Prayer",
+  "body": [
+   "ایک گاؤں میں ننھا یوسف رہتا تھا جو ہر روز اپنے دادا کے ساتھ مسجد جاتا۔ سردی ہو یا گرمی، وہ فجر کی نماز نہ چھوڑتا۔ بچے اسے چھیڑتے مگر وہ مسکرا دیتا۔",
+   "بڑا ہو کر وہ علاقے کا سب سے معزز اور بااخلاق انسان بنا۔ لوگ کہتے، \"اس کے چہرے پر نماز کا نور ہے۔\" وہ کہتا، \"یہ میرے دادا کی تربیت ہے۔\""
+  ],
+  "en": "A boy who never misses prayer grows into the most respected man in his village.",
+  "moral": "بچپن کی اچھی عادتیں پوری زندگی سنوار دیتی ہیں۔",
+  "moral_en": "Good habits formed in childhood shape a whole life.",
+  "date": "2026-11-12",
+  "slug": "namaz-ki-pabandi"
+ },
+ {
+  "id": "sacha-tajir",
+  "cat": "islami-kahaniyan",
+  "title": "سچا تاجر",
+  "title_en": "The Truthful Trader",
+  "body": [
+   "ایک تاجر کے پاس کپڑے کا ایک تھان تھوڑا سا داغ دار تھا۔ ایک گاہک نے اسے پسند کر کے خرید لیا۔ تاجر نے فوراً کہا، \"بھائی، اس میں ایک چھوٹا داغ ہے، یہ بتانا میرا فرض تھا۔\"",
+   "گاہک نے اس کی سچائی سے متاثر ہو کر کہا، \"آج کے بعد میں سارا کپڑا تم ہی سے لوں گا۔\" تاجر کی دکان چل نکلی۔"
+  ],
+  "en": "A trader discloses a flaw in his cloth, and his honesty wins him a loyal customer.",
+  "moral": "کاروبار میں سچائی سب سے بڑی برکت ہے۔",
+  "moral_en": "Truthfulness is the greatest blessing in business.",
+  "date": "2026-11-12",
+  "slug": "sacha-tajir"
+ },
+ {
+  "id": "sadqe-ki-barkat",
+  "cat": "islami-kahaniyan",
+  "title": "صدقے کی برکت",
+  "title_en": "The Blessing of Charity",
+  "body": [
+   "ایک غریب مزدور کے پاس دو روٹیاں تھیں۔ راستے میں ایک بھوکا فقیر ملا تو اس نے ایک روٹی اسے دے دی اور خود آدھی بھوکا رہا۔ فقیر نے دل سے دعا دی۔",
+   "اس شام ایک سیٹھ کو اس کی ایمانداری پسند آئی اور اس نے اسے مستقل نوکری دے دی۔ مزدور نے دل میں کہا، \"جو بانٹا، وہ بڑھ کر لوٹا۔\""
+  ],
+  "en": "A poor labourer shares his bread with a beggar and soon finds steady work.",
+  "moral": "صدقہ مال کو کم نہیں کرتا۔",
+  "moral_en": "Charity does not diminish wealth.",
+  "date": "2026-11-11",
+  "slug": "sadqe-ki-barkat"
+ },
+ {
+  "id": "walidain-ki-khidmat",
+  "cat": "islami-kahaniyan",
+  "title": "والدین کی خدمت",
+  "title_en": "Serving the Parents",
+  "body": [
+   "احمد کی ماں بیمار اور بوڑھی ہو چکی تھیں۔ وہ ہر رات ان کے پاؤں دباتا، انہیں دوا دیتا اور ان کے پاس بیٹھ کر باتیں کرتا۔ دوست کہتے، \"تم تھکتے نہیں؟\"",
+   "وہ کہتا، \"بچپن میں ماں نے رات بھر جاگ کر مجھے سنبھالا تھا۔\" ماں کی دعاؤں سے اس کے کاروبار میں ایسی برکت ہوئی کہ لوگ حیران رہ گئے۔"
+  ],
+  "en": "Ahmad serves his old, sick mother every night and receives blessings in his work and life.",
+  "moral": "ماں باپ کی خدمت دنیا اور آخرت کی کامیابی ہے۔",
+  "moral_en": "Serving parents is success in this world and the next.",
+  "date": "2026-11-11",
+  "slug": "walidain-ki-khidmat"
+ },
+ {
+  "id": "allah-par-bharosa",
+  "cat": "islami-kahaniyan",
+  "title": "اللہ پر بھروسہ",
+  "title_en": "Trust in Allah",
+  "body": [
+   "ایک کسان نے بیج بوئے مگر بارش نہ ہوئی۔ گاؤں والے مایوس ہو گئے۔ کسان نے ہر روز کھیت کی دیکھ بھال جاری رکھی، کنویں سے پانی لا کر سینچائی کی اور رو رو کر دعا بھی مانگتا رہا۔",
+   "کچھ دنوں بعد بادل آئے اور خوب بارش ہوئی۔ اس سال اسی کی فصل سب سے اچھی ہوئی۔ اس نے کہا، \"کوشش میرا کام تھی، برسانا اللہ کا کام۔\""
+  ],
+  "en": "A farmer keeps working and praying during a drought and gets the best harvest when the rain finally comes.",
+  "moral": "کوشش کرو اور بھروسہ اللہ پر رکھو۔",
+  "moral_en": "Make the effort and place your trust in Allah.",
+  "date": "2026-11-10",
+  "slug": "allah-par-bharosa"
+ },
+ {
+  "id": "padosi-ka-haq",
+  "cat": "islami-kahaniyan",
+  "title": "پڑوسی کا حق",
+  "title_en": "A Neighbour's Right",
+  "body": [
+   "بشیر کے گھر دعوت تھی اور خوشبو دور تک جا رہی تھی۔ اسے خیال آیا کہ ساتھ والا گھر غریب ہے، ہو سکتا ہے ان کے بچوں کا دل چاہ رہا ہو۔ اس نے سب سے پہلے ان کے گھر کھانا بھجوایا۔",
+   "پڑوسی کے بچوں کے چہرے کھل اٹھے۔ پڑوسی نے دعا دی اور اس دن کے بعد دونوں گھرانے ایک خاندان کی طرح رہنے لگے۔"
+  ],
+  "en": "A man sends food to a poor neighbour before his own guests eat, turning two families into one.",
+  "moral": "پڑوسی کا خیال رکھنا ایمان کا حصہ ہے۔",
+  "moral_en": "Caring for your neighbour is part of faith.",
+  "date": "2026-11-10",
+  "slug": "padosi-ka-haq"
+ },
+ {
+  "id": "ramzan-ka-iftar",
+  "cat": "islami-kahaniyan",
+  "title": "رمضان کا افطار",
+  "title_en": "The Shared Iftar",
+  "body": [
+   "رمضان کی ایک شام ایک غریب گھرانے کے پاس افطار کے لیے صرف کھجوریں اور پانی تھا۔ اتنے میں دروازے پر ایک مسافر آ گیا جو روزے سے تھا اور راستے میں پھنس گیا تھا۔",
+   "گھر والوں نے اپنی کھجوریں اس کے ساتھ بانٹ لیں۔ مسافر نے کہا، \"آج میں نے سمجھا کہ تھوڑے میں بھی برکت ہوتی ہے۔\" سب کے دل خوشی سے بھر گئے۔"
+  ],
+  "en": "A poor family shares their dates and water with a traveller at iftar and finds joy in giving.",
+  "moral": "رمضان بانٹنے اور ایک دوسرے کا خیال رکھنے کا مہینہ ہے۔",
+  "moral_en": "Ramadan is the month of sharing and caring.",
+  "date": "2026-11-09",
+  "slug": "ramzan-ka-iftar"
+ },
+ {
+  "id": "tauba-ka-darwaza",
+  "cat": "islami-kahaniyan",
+  "title": "توبہ کا دروازہ",
+  "title_en": "The Door of Repentance",
+  "body": [
+   "ایک نوجوان سے بہت سی غلطیاں ہو چکی تھیں اور وہ سمجھتا تھا کہ اب واپسی کا کوئی راستہ نہیں۔ ایک دن وہ ایک بزرگ کے پاس رو پڑا۔",
+   "بزرگ نے نرمی سے کہا، \"بیٹا، اللہ کی رحمت تمہاری غلطیوں سے بڑی ہے۔ سچے دل سے پلٹ آؤ، دروازہ کھلا ہے۔\" نوجوان نے توبہ کی اور نیک زندگی گزارنے لگا۔"
+  ],
+  "en": "A young man despairing over his mistakes is told by an elder that Allah's mercy is greater than his sins.",
+  "moral": "اللہ کی رحمت سے کبھی مایوس نہ ہو۔",
+  "moral_en": "Never despair of Allah's mercy.",
+  "date": "2026-11-09",
+  "slug": "tauba-ka-darwaza"
+ },
+ {
+  "id": "quran-se-mohabbat",
+  "cat": "islami-kahaniyan",
+  "title": "قرآن سے محبت",
+  "title_en": "Love for the Qur'an",
+  "body": [
+   "سات سالہ فاطمہ روز صبح قرآن پڑھنے بیٹھتی۔ شروع میں اسے رکنا پڑتا مگر وہ ہار نہ مانتی، ہر روز ایک صفحہ آہستہ آہستہ دہراتی۔",
+   "ایک سال میں اس نے روانی سے پڑھنا سیکھ لیا۔ ماں نے اسے گلے لگایا اور کہا، \"مسلسل تھوڑا تھوڑا کرنا ہی بڑا کام بنا دیتا ہے۔\""
+  ],
+  "en": "A young girl reads a page of the Qur'an every day and learns to recite fluently within a year.",
+  "moral": "مستقل مزاجی سے مشکل کام بھی آسان ہو جاتا ہے۔",
+  "moral_en": "Consistency makes even hard things easy.",
+  "date": "2026-11-08",
+  "slug": "quran-se-mohabbat"
+ },
+ {
+  "id": "zaban-ki-hifazat",
+  "cat": "islami-kahaniyan",
+  "title": "زبان کی حفاظت",
+  "title_en": "Guarding the Tongue",
+  "body": [
+   "ایک شخص نے غصے میں ایک دوست کے بارے میں غلط باتیں پھیلا دیں۔ بعد میں اسے پچھتاوا ہوا اور وہ ایک بزرگ کے پاس گیا۔ بزرگ نے کہا، \"ایک تھیلا پروں سے بھرو اور انہیں ہوا میں بکھیر دو۔\"",
+   "وہ بکھیر آیا۔ بزرگ نے کہا، \"اب انہیں واپس سمیٹ لاؤ۔\" وہ بولا، \"یہ تو ناممکن ہے!\" بزرگ نے کہا، \"بالکل ایسے ہی منہ سے نکلی بات واپس نہیں آتی۔\""
+  ],
+  "en": "A man who spread gossip learns that words, like scattered feathers, cannot be taken back.",
+  "moral": "بولنے سے پہلے سو بار سوچو۔",
+  "moral_en": "Think a hundred times before you speak.",
+  "date": "2026-11-08",
+  "slug": "zaban-ki-hifazat"
+ },
+ {
+  "id": "toota-hua-ghara",
+  "cat": "hikmat-ki-baten",
+  "title": "ٹوٹا ہوا گھڑا",
+  "title_en": "The Cracked Pot",
+  "body": [
+   "ایک پانی بھرنے والے کے پاس دو گھڑے تھے۔ ایک مضبوط تھا اور دوسرے میں دراڑ تھی۔ دراڑ والا گھڑا ہمیشہ شرمندہ رہتا کہ راستے میں آدھا پانی گرا دیتا ہے۔",
+   "ایک دن مالک نے کہا، \"راستے کی اپنی طرف دیکھو، وہاں پھول کھلے ہیں۔ میں نے تمہاری طرف بیج بوئے تھے اور تم روز انہیں پانی دیتے رہے۔\" ہماری کمزوریاں بھی کبھی دوسروں کے لیے خوبصورتی بن جاتی ہیں۔"
+  ],
+  "en": "A cracked pot feels useless until its owner shows that the water it leaked grew flowers along the path.",
+  "moral": "اپنی کمزوریوں سے شرمندہ نہ ہو، ان میں بھی حکمت چھپی ہوتی ہے۔",
+  "moral_en": "Don't be ashamed of your flaws; they hold hidden wisdom.",
+  "date": "2026-11-07",
+  "slug": "toota-hua-ghara"
+ },
+ {
+  "id": "aqalmand-wazeer",
+  "cat": "hikmat-ki-baten",
+  "title": "عقلمند وزیر",
+  "title_en": "The Wise Minister",
+  "body": [
+   "بادشاہ نے اپنے وزیروں سے پوچھا، \"سب سے بڑی دولت کیا ہے؟\" کسی نے سونا کہا، کسی نے حکومت۔ ایک بوڑھے وزیر نے کہا، \"عالی جاہ، سب سے بڑی دولت قناعت ہے۔\"",
+   "بادشاہ نے وجہ پوچھی تو وزیر بولا، \"سونا ختم ہو سکتا ہے، حکومت چھن سکتی ہے، مگر جس کے دل میں قناعت ہو اس سے کوئی چیز چھینی نہیں جا سکتی۔\" بادشاہ نے اسے خلعت عطا کی۔"
+  ],
+  "en": "A wise minister tells the king that contentment is the greatest wealth because it can't be taken away.",
+  "moral": "اصل دولت دل کی قناعت ہے۔",
+  "moral_en": "Contentment of the heart is the real wealth.",
+  "date": "2026-11-07",
+  "slug": "aqalmand-wazeer"
+ },
+ {
+  "id": "teen-chhalniyan",
+  "cat": "hikmat-ki-baten",
+  "title": "تین چھلنیاں",
+  "title_en": "The Three Sieves",
+  "body": [
+   "ایک شخص نے ایک عقلمند آدمی سے کہا، \"آپ کے دوست کے بارے میں مجھے کچھ معلوم ہوا ہے۔\" عقلمند نے کہا، \"ٹھہرو! پہلے اسے تین چھلنیوں سے گزارو۔ پہلی: کیا یہ سچ ہے؟\" وہ بولا، \"میں نے سنا ہے۔\"",
+   "\"دوسری: کیا یہ اچھی بات ہے؟\" وہ بولا، \"نہیں۔\" \"تیسری: کیا اس کا بتانا فائدہ مند ہے؟\" وہ شرمندہ ہو گیا۔ عقلمند بولا، \"جو بات سچ، اچھی اور مفید نہ ہو، اسے سننے اور سنانے کا کوئی فائدہ نہیں۔\""
+  ],
+  "en": "A wise man asks a gossip to filter his news through three sieves — true, good, useful — and nothing is left.",
+  "moral": "افواہ سننے اور پھیلانے سے بچو۔",
+  "moral_en": "Avoid listening to and spreading rumours.",
+  "date": "2026-11-06",
+  "slug": "teen-chhalniyan"
+ },
+ {
+  "id": "bans-ka-beej",
+  "cat": "hikmat-ki-baten",
+  "title": "بانس کا بیج",
+  "title_en": "The Bamboo Seed",
+  "body": [
+   "ایک کسان نے بانس کا بیج بویا۔ پہلے سال کچھ نہ نکلا، دوسرے اور تیسرے سال بھی نہیں۔ لوگ اس پر ہنستے رہے مگر وہ پانی اور کھاد دیتا رہا۔",
+   "پانچویں سال اچانک ایک ننھی کونپل پھوٹی اور چند ہفتوں میں بانس اونچے درخت کی طرح بڑھ گیا۔ جڑیں پہلے برسوں میں مضبوط ہو رہی تھیں۔ صبر کا کام ہمیشہ زمین کے نیچے ہوتا ہے۔"
+  ],
+  "en": "A bamboo shows nothing for years while its roots grow, then shoots up in weeks — the work of patience happens unseen.",
+  "moral": "کامیابی کی جڑیں خاموشی سے مضبوط ہوتی ہیں۔",
+  "moral_en": "The roots of success grow strong in silence.",
+  "date": "2026-11-06",
+  "slug": "bans-ka-beej"
+ },
+ {
+  "id": "chhota-sa-soorakh",
+  "cat": "hikmat-ki-baten",
+  "title": "چھوٹا سا سوراخ",
+  "title_en": "The Tiny Leak",
+  "body": [
+   "ایک کشتی میں ایک چھوٹا سا سوراخ تھا۔ ملاح نے سوچا، \"اتنا سا ہی تو ہے، بعد میں ٹھیک کر لوں گا۔\" سفر شروع ہوا۔ قطرہ قطرہ پانی کشتی میں آتا رہا۔",
+   "بیچ دریا میں کشتی بھر گئی اور ڈوبنے لگی۔ ملاح نے پچھتا کر کہا، \"کاش میں ابتدا میں ہی ٹھیک کر لیتا۔\" چھوٹی لاپرواہیاں آگے چل کر بڑے نقصان بن جاتی ہیں۔"
+  ],
+  "en": "A boatman ignores a tiny leak and loses his boat in midstream.",
+  "moral": "چھوٹی غلطی کو وقت پر ٹھیک کر لو۔",
+  "moral_en": "Fix small problems on time before they become big.",
+  "date": "2026-11-05",
+  "slug": "chhota-sa-soorakh"
+ },
+ {
+  "id": "boorhe-kisan-ki-naseehat",
+  "cat": "hikmat-ki-baten",
+  "title": "بوڑھے کسان کی نصیحت",
+  "title_en": "The Old Farmer's Advice",
+  "body": [
+   "ایک نوجوان نے بوڑھے کسان سے پوچھا، \"آپ نے اتنی لمبی زندگی میں کیا سیکھا؟\" کسان بولا، \"تین باتیں۔ جو بوؤ گے وہی کاٹو گے؛ ہر کام اپنے وقت پر ہوتا ہے؛ اور زمین محنت کی قدر کرتی ہے۔\"",
+   "نوجوان نے ہنس کر کہا، \"یہ تو کھیتی کی باتیں ہیں۔\" کسان مسکرایا، \"بیٹا، زندگی بھی ایک کھیت ہے۔\""
+  ],
+  "en": "An old farmer tells a youth that life is a field: you reap what you sow, everything has its time, and the soil honours effort.",
+  "moral": "زندگی ایک کھیت ہے، جیسا بوؤ گے ویسا کاٹو گے۔",
+  "moral_en": "Life is a field; you reap what you sow.",
+  "date": "2026-11-05",
+  "slug": "boorhe-kisan-ki-naseehat"
+ },
+ {
+  "id": "pehle-bade-pathar",
+  "cat": "hikmat-ki-baten",
+  "title": "پہلے بڑے پتھر",
+  "title_en": "Big Stones First",
+  "body": [
+   "ایک استاد نے مرتبان لیا اور اس میں بڑے پتھر بھر دیے۔ پوچھا، \"کیا یہ بھر گیا؟\" سب نے کہا، \"ہاں۔\" پھر اس نے کنکر ڈالے جو پتھروں کے درمیان بیٹھ گئے۔ پھر ریت ڈالی، پھر پانی۔",
+   "استاد نے کہا، \"اگر میں پہلے ریت ڈالتا تو بڑے پتھر نہ سماتے۔ زندگی میں بھی جو چیزیں اصل اہم ہیں، انہیں پہلے رکھو، چھوٹی باتیں خود جگہ بنا لیں گی۔\""
+  ],
+  "en": "A teacher fills a jar with big stones first, then pebbles, sand and water, showing that priorities must come first.",
+  "moral": "پہلے اہم کام، پھر باقی۔",
+  "moral_en": "Put first things first.",
+  "date": "2026-11-04",
+  "slug": "pehle-bade-pathar"
+ },
+ {
+  "id": "kunwen-ka-maindak",
+  "cat": "hikmat-ki-baten",
+  "title": "کنویں کا مینڈک",
+  "title_en": "The Frog in the Well",
+  "body": [
+   "ایک مینڈک عمر بھر ایک کنویں میں رہا۔ ایک دن ایک سمندری مینڈک وہاں آ گیا۔ کنویں والے نے فخر سے کہا، \"دیکھو میری دنیا کتنی بڑی ہے!\" مہمان ہنسا، \"یہ تو بس ایک قطرہ ہے، میرا سمندر بہت وسیع ہے۔\"",
+   "کنویں کا مینڈک بہت حیران ہوا۔ اس نے پہلی بار سوچا کہ شاید دنیا اس سے کہیں بڑی ہے۔ جو باہر نکل کر دیکھتا ہے وہی سمجھتا ہے۔"
+  ],
+  "en": "A frog who has lived all his life in a well learns that the world is far bigger than he imagined.",
+  "moral": "اپنی چھوٹی دنیا سے باہر نکل کر دیکھو۔",
+  "moral_en": "Step out of your small world and see.",
+  "date": "2026-11-04",
+  "slug": "kunwen-ka-maindak"
+ },
+ {
+  "id": "aaina-aur-khirki",
+  "cat": "hikmat-ki-baten",
+  "title": "آئینہ اور کھڑکی",
+  "title_en": "The Mirror and the Window",
+  "body": [
+   "ایک امیر آدمی ہر ایک سے شکوہ کرتا رہتا۔ ایک بزرگ نے اسے کھڑکی کے پاس لے جا کر کہا، \"کیا دیکھتے ہو؟\" وہ بولا، \"لوگ، اور ان میں کئی غریب۔\" پھر بزرگ نے آئینے کے سامنے کھڑا کیا، \"اب؟\" وہ بولا، \"بس اپنا چہرہ۔\"",
+   "بزرگ نے کہا، \"دونوں شیشے ہیں، فرق صرف پیچھے لگی چاندی کا ہے۔ دولت انسان کو دوسروں سے اندھا کر دیتی ہے۔\" امیر کی آنکھیں کھل گئیں اور اس نے غریبوں کی مدد شروع کی۔"
+  ],
+  "en": "An elder shows a rich man that wealth, like silver behind glass, can turn a window into a mirror and blind us to others.",
+  "moral": "دولت سے دوسروں کی ضرورتوں سے اندھا نہ ہو جاؤ۔",
+  "moral_en": "Don't let wealth blind you to others' needs.",
+  "date": "2026-11-03",
+  "slug": "aaina-aur-khirki"
  }
 ]

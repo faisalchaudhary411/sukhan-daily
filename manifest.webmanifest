@@ -1,0 +1,17 @@
+{
+ "name": "Sukhan Daily",
+ "short_name": "Sukhan Daily",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#faf6ee",
+ "theme_color": "#0f766e",
+ "lang": "ur",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
