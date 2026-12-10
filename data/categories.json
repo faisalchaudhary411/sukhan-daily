@@ -133,5 +133,95 @@
   "alt": "knowledge and learning",
   "desc": "Ilm (علم) — knowledge — lights the way for individuals and nations.",
   "intro": "Ilm (علم) — knowledge — lights the way for individuals and nations. These original Urdu quotes about learning, books, teachers and humility are written for students, parents and anyone who believes it is never too late to learn something new."
+ },
+ {
+  "slug": "bewafai",
+  "ur": "بے وفائی",
+  "en": "Bewafai",
+  "emoji": "💔",
+  "alt": "betrayal and bewafa poetry",
+  "desc": "Bewafai (بے وفائی) is the ache of a broken promise, when someone who swore to stay chooses to walk away.",
+  "intro": "Bewafai (بے وفائی) is the ache of a broken promise, when someone who swore to stay chooses to walk away. This collection of betrayal and bewafa poetry brings together original Urdu quotes and two-line poems about shattered trust, changed hearts and the quiet dignity of moving on. Read them, copy them, or share one as an image or WhatsApp message when you need words for what you feel."
+ },
+ {
+  "slug": "judai",
+  "ur": "جدائی",
+  "en": "Judai",
+  "emoji": "🕊️",
+  "alt": "separation and farewell poetry",
+  "desc": "Judai (جدائی) means separation, the emptiness that follows when a person, a place or a chapter of life is left behind.",
+  "intro": "Judai (جدائی) means separation, the emptiness that follows when a person, a place or a chapter of life is left behind. These pages hold separation and farewell poetry in Urdu: original quotes and two-line poems about goodbyes, distance, unsent letters and prayers that travel where we cannot. Copy a line, save it as an image, or send it on WhatsApp to someone you miss."
+ },
+ {
+  "slug": "intezar",
+  "ur": "انتظار",
+  "en": "Intezar",
+  "emoji": "🕰️",
+  "alt": "waiting poetry",
+  "desc": "Intezar (انتظار) is the long, patient waiting of the heart for someone, something or a better day.",
+  "intro": "Intezar (انتظار) is the long, patient waiting of the heart for someone, something or a better day. This waiting poetry collection offers original Urdu quotes and two-line poems about footsteps at the door, evenings that will not end and hope that refuses to tire. Each piece is ready to copy, save as an image or share on WhatsApp with someone you are still waiting for."
+ },
+ {
+  "slug": "khuddari",
+  "ur": "خودداری",
+  "en": "Khuddari",
+  "emoji": "🦁",
+  "alt": "self-respect and attitude poetry",
+  "desc": "Khuddari (خودداری) is self-respect: the quiet pride that refuses to beg, bend or lose its dignity.",
+  "intro": "Khuddari (خودداری) is self-respect: the quiet pride that refuses to beg, bend or lose its dignity. This self-respect and attitude poetry collection gathers original Urdu quotes and two-line poems about standing tall, valuing yourself and walking away from places that do not value you. Use them as statuses, copy them, or share them as images and WhatsApp messages."
+ },
+ {
+  "slug": "watan",
+  "ur": "وطن",
+  "en": "Watan",
+  "emoji": "🇵🇰",
+  "alt": "patriotic poetry and Pakistan quotes",
+  "desc": "Watan (وطن) means homeland, the soil, people and memories we call our own and love without condition.",
+  "intro": "Watan (وطن) means homeland, the soil, people and memories we call our own and love without condition. This collection of patriotic poetry and Pakistan quotes offers original Urdu lines about love of the homeland, gratitude, honest work and the spirit of 14 August. Browse the quotes and two-line poems, copy them, or share them as images and WhatsApp messages on Independence Day and every day."
+ },
+ {
+  "slug": "ramzan-eid",
+  "ur": "رمضان اور عید",
+  "en": "Ramzan & Eid",
+  "emoji": "🌙",
+  "alt": "Ramzan quotes and Eid Mubarak wishes",
+  "desc": "Ramzan and Eid (رمضان اور عید) are the month of fasting, charity and reflection and the festival of joy that follows it.",
+  "intro": "Ramzan and Eid (رمضان اور عید) are the month of fasting, charity and reflection and the festival of joy that follows it. This page gathers original Ramzan quotes and Eid Mubarak wishes in Urdu, from thoughts on sehri, iftar and kindness to warm two-line poems for family and friends. Copy a wish, save it as an image or send it on WhatsApp."
+ },
+ {
+  "slug": "jumma",
+  "ur": "جمعہ مبارک",
+  "en": "Jumma Mubarak",
+  "emoji": "🕌",
+  "alt": "Jumma Mubarak quotes and messages",
+  "desc": "Jumma Mubarak (جمعہ مبارک) is the blessed greeting Muslims share on Friday, wishing each other peace, dua and goodness.",
+  "intro": "Jumma Mubarak (جمعہ مبارک) is the blessed greeting Muslims share on Friday, wishing each other peace, dua and goodness. Here you will find original Jumma Mubarak quotes and messages in Urdu: short reflections on gratitude and prayer along with two-line poems of blessing. Copy them, save them as images or send them on WhatsApp to family and friends every Friday."
+ },
+ {
+  "slug": "subah-bakhair",
+  "ur": "صبح بخیر",
+  "en": "Subah Bakhair",
+  "emoji": "🌅",
+  "alt": "good morning quotes and poetry in Urdu",
+  "desc": "Subah Bakhair (صبح بخیر) is the Urdu way of saying good morning and wishing someone a day full of goodness.",
+  "intro": "Subah Bakhair (صبح بخیر) is the Urdu way of saying good morning and wishing someone a day full of goodness. This collection offers good morning quotes and poetry in Urdu: original thoughts about fresh starts, sunrise, tea and gratitude, plus gentle two-line poems. Copy one to start your day, save it as an image, or send it on WhatsApp to brighten someone else's morning."
+ },
+ {
+  "slug": "dua",
+  "ur": "دعا",
+  "en": "Dua",
+  "emoji": "🤲",
+  "alt": "dua and prayer quotes",
+  "desc": "Dua (دعا) is the heartfelt act of asking Allah in your own words, with hope, humility and trust.",
+  "intro": "Dua (دعا) is the heartfelt act of asking Allah in your own words, with hope, humility and trust. These dua and prayer quotes in Urdu are original reflections and two-line poems about asking sincerely, trusting the answer and remembering others in our prayers. Read them quietly, copy them, save them as images or share them on WhatsApp with someone who needs a little comfort."
+ },
+ {
+  "slug": "ummeed",
+  "ur": "امید",
+  "en": "Ummeed",
+  "emoji": "🌈",
+  "alt": "hope and positivity quotes",
+  "desc": "Ummeed (امید) means hope, the steady belief that a better day is still on its way.",
+  "intro": "Ummeed (امید) means hope, the steady belief that a better day is still on its way. This collection of hope and positivity quotes brings you original Urdu lines and two-line poems about new beginnings, courage after failure and light after dark nights. Copy a quote, save it as an image or send it on WhatsApp to someone who needs encouragement today."
  }
 ]

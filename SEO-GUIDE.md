@@ -59,3 +59,34 @@ About, Contact, Privacy, Terms, Disclaimer pages exist ✔ · original content �
 - `/poets/` and `/poet/<name>/` — 22 poet profiles (biography, themes, notable books, FAQ, `Person` schema). Biographies only: **no copyrighted verses are republished**. Add verses of a poet only in admin → Poetry → *Poet* + *Source* + the rights confirmation (public-domain or permission). Poets are managed in admin → Poets.
 - **Single quote/poem pages are `noindex` by default** (`"indexItemPages": false` in `site.json`). Category, poet, story and hub pages carry the SEO weight; thin one-line pages stay out of Google's index and the sitemap but still work for sharing. Set `"indexItemPages": true` later, or tick *Let Google index this page* for individual items you have enriched.
 - Grow gradually (about 20–50 quality items/week) and watch Search Console → Pages for "Crawled – currently not indexed" before adding more.
+
+
+## 7. v9 additions — new categories, Free Books, keyword map
+
+**Important:** I had no access to a keyword-volume tool, so the clusters below come from how Urdu poetry and book sites are organised and from search suggestions — not from measured volumes. Check real demand in Google Search Console (Performance → Queries) after 4–6 weeks and double down on what actually gets impressions.
+
+### New poetry/quote categories (each has its own /quotes/<slug>/ and /poetry/<slug>/ pages)
+| Category | Target searches (English / roman Urdu) |
+|---|---|
+| bewafai | bewafa poetry in urdu, bewafai shayari, betrayal quotes urdu |
+| judai | judai poetry, separation poetry urdu, farewell shayari |
+| intezar | intezar poetry, waiting poetry in urdu |
+| khuddari | attitude poetry urdu, self respect quotes urdu |
+| watan | 14 august poetry, pakistan quotes urdu, patriotic poetry urdu |
+| ramzan-eid | ramzan quotes urdu, eid mubarak wishes urdu, eid poetry |
+| jumma | jumma mubarak quotes urdu, jumma mubarak messages |
+| subah-bakhair | good morning quotes urdu, subah bakhair poetry |
+| dua | dua quotes urdu, prayer quotes urdu |
+| ummeed | hope quotes urdu, positive quotes urdu |
+
+Seasonal pages worth promoting on WhatsApp/Facebook a week early: Ramzan and Eid (date moves each year), 14 August (watan), every Friday (jumma), daily (subah bakhair).
+
+### Free Books section
+- Pages: /books/, /books/<category>/, /book/<slug>/ (book pages are noindex by default like single quotes — hub and category pages are indexed).
+- Target searches: free urdu books online, urdu novels read online, iqbal books read online, umrao jan ada read online, free english classics, kids stories free.
+- Legal rule: **link only** to the original library (Gutenberg, Rekhta, Internet Archive, LibriVox). Never upload PDFs and never link to pirated copies — that would hurt trust, AdSense approval and Google ranking.
+- Re-check the links every few months (library pages sometimes move). Use the admin Books tab to fix or add books.
+
+### What still needs a human
+- Urdu proofreading of the new quotes and poems (rhymes especially).
+- Roman-Urdu spellings ("bewafa shayari", "sad poetry") are a very large share of searches in Pakistan. The site is Urdu-script plus English; if you want Roman-Urdu pages, add them in small, high-quality batches rather than auto-transliterating thousands of items.

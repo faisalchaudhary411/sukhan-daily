@@ -1,0 +1,51 @@
+[
+ {
+  "slug": "urdu-classics",
+  "en": "Urdu Classics & Poetry Books",
+  "ur": "اردو کلاسیکی کتب",
+  "emoji": "📜",
+  "desc": "Free Urdu poetry collections and literary classics — Iqbal, Ghalib, Mir, Hali, Nazeer Akbarabadi, Dagh and more."
+ },
+ {
+  "slug": "urdu-novels",
+  "en": "Urdu Novels & Fiction",
+  "ur": "اردو ناول اور افسانے",
+  "emoji": "📖",
+  "desc": "Classic Urdu novels, dastans and short stories that are free to read online."
+ },
+ {
+  "slug": "islamic-reading",
+  "en": "Islamic & Sufi Reading",
+  "ur": "اسلامی مطالعہ",
+  "emoji": "🕌",
+  "desc": "Free Islamic reading: Quran translation, Seerat, Sufi classics such as Saadi and Rumi, and trusted free reference sites."
+ },
+ {
+  "slug": "self-growth",
+  "en": "Self-Growth & Wisdom Books",
+  "ur": "حکمت و دانائی",
+  "emoji": "🌱",
+  "desc": "Timeless free books on character, calm, discipline and wise living — Stoics, Gibran, Franklin and more."
+ },
+ {
+  "slug": "kids-stories",
+  "en": "Kids' Stories & Fables",
+  "ur": "بچوں کی کہانیاں",
+  "emoji": "🧸",
+  "desc": "Free story books for children and families: fables, fairy tales and classic adventures."
+ },
+ {
+  "slug": "english-classics",
+  "en": "English Classics",
+  "ur": "انگریزی کلاسک ناول",
+  "emoji": "🎩",
+  "desc": "Free English novels from Austen to Shelley, to read online and build vocabulary."
+ },
+ {
+  "slug": "world-poetry",
+  "en": "World Poetry Books",
+  "ur": "عالمی شاعری",
+  "emoji": "🌍",
+  "desc": "Free poetry collections from Omar Khayyam and Tagore to Shakespeare, Whitman, Blake and Keats."
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "name": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/",
+  "desc": "Over 70,000 free public-domain ebooks in HTML, EPUB and Kindle formats."
+ },
+ {
+  "name": "Internet Archive",
+  "url": "https://archive.org/",
+  "desc": "Huge digital library of scanned books, audio and more; look for public-domain items."
+ },
+ {
+  "name": "Rekhta E-books",
+  "url": "https://rekhta.org/ebooks",
+  "desc": "Large free library of Urdu, Hindi and Persian books from classics to modern titles, readable online."
+ },
+ {
+  "name": "LibriVox",
+  "url": "https://librivox.org/",
+  "desc": "Free public-domain audiobooks read by volunteers."
+ },
+ {
+  "name": "Quran.com",
+  "url": "https://quran.com/",
+  "desc": "Free nonprofit Quran site with translations, tafsir and recitation."
+ },
+ {
+  "name": "Sunnah.com",
+  "url": "https://sunnah.com/",
+  "desc": "Free nonprofit hadith reference with Arabic text and translations."
+ },
+ {
+  "name": "HathiTrust Digital Library",
+  "url": "https://www.hathitrust.org/",
+  "desc": "Research library collection; full-view public-domain books can be read online."
+ },
+ {
+  "name": "Open Library",
+  "url": "https://openlibrary.org/",
+  "desc": "Catalogue linked to Internet Archive scans, with free reading and borrowing options."
+ },
+ {
+  "name": "Standard Ebooks",
+  "url": "https://standardebooks.org/",
+  "desc": "Carefully proofread and well-formatted public-domain ebooks, free to download."
+ },
+ {
+  "name": "Wikisource (English)",
+  "url": "https://en.wikisource.org/",
+  "desc": "Volunteer library of freely licensed and public-domain texts."
+ },
+ {
+  "name": "Wikisource (all languages)",
+  "url": "https://wikisource.org/wiki/Wikisource:Main_Page",
+  "desc": "Multilingual portal to Wikisource, including its Urdu section."
+ }
+]

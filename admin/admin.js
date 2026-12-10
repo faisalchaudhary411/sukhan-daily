@@ -50,7 +50,7 @@
   $('#logout').addEventListener('click', function () { ssSet(SKEY, '0'); location.reload(); });
 
   /* ---- data ---- */
-  var FILES = { quotes: [], poetry: [], stories: [], poets: [], categories: [], 'story-categories': [] };
+  var FILES = { quotes: [], poetry: [], stories: [], poets: [], categories: [], 'story-categories': [], books: [], 'book-categories': [] };
   var DIRTY = {};
   var TAB = 'quotes', UI = { q: '', cat: '', n: 30 };
   function draftKey(n) { return 'sd_draft_' + n; }
@@ -71,10 +71,10 @@
   function resolveCat(type, v) { v = String(v).trim().toLowerCase(); var c = catList(type).find(function (x) { return x.slug === v || x.en.toLowerCase() === v || x.ur === v.trim(); }); return c ? c.slug : null; }
 
   /* ---- UI ---- */
-  var TABS = [['quotes', 'Quotes'], ['poetry', 'Poetry'], ['stories', 'Stories'], ['poets', 'Poets'], ['bulk', 'Bulk add'], ['publish', 'Publish'], ['settings', 'Settings']];
+  var TABS = [['quotes', 'Quotes'], ['poetry', 'Poetry'], ['stories', 'Stories'], ['poets', 'Poets'], ['books', 'Books'], ['bulk', 'Bulk add'], ['publish', 'Publish'], ['settings', 'Settings']];
   function renderTabs() { $('#tabs').innerHTML = TABS.map(function (t) { return '<button class="tab' + (t[0] === TAB ? ' on' : '') + '" data-t="' + t[0] + '">' + t[1] + '</button>'; }).join(''); }
   $('#tabs').addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (!b) return; TAB = b.getAttribute('data-t'); UI = { q: '', cat: '', n: 30 }; render(); });
-  function render() { renderTabs(); badge(); ({ quotes: listView, poetry: listView, stories: listView, poets: poetsView, bulk: bulkView, publish: publishView, settings: settingsView })[TAB](); }
+  function render() { renderTabs(); badge(); ({ quotes: listView, poetry: listView, stories: listView, poets: poetsView, books: booksView, bulk: bulkView, publish: publishView, settings: settingsView })[TAB](); }
 
   function listView() {
     var type = TAB, items = FILES[type].slice().sort(function (a, b) { return (b.date || '') < (a.date || '') ? -1 : 1; });
@@ -257,6 +257,39 @@
     var ed = e.target.closest('[data-pedit]'), de = e.target.closest('[data-pdel]');
     if (ed) poetEditor(ed.getAttribute('data-pedit'));
     if (de && confirm('Delete this poet profile?')) { FILES.poets = FILES.poets.filter(function (x) { return x.slug !== de.getAttribute('data-pdel'); }); save('poets'); poetsView(); }
+  });
+
+
+  function booksView() {
+    var h = '<div class="bar"><span style="align-self:center;color:var(--mut)">' + FILES.books.length + ' free books (links only — we host no files)</span><button class="btn" id="badd">+ Add book</button></div>';
+    h += FILES.books.map(function (b) { var c = FILES['book-categories'].find(function (x) { return x.slug === b.cat; }); return '<div class="row"><div><b>' + esc(b.title) + '</b> <span class="u" style="display:inline">' + esc(b.title_ur || '') + '</span><div style="color:var(--mut);font-size:.85rem">' + esc(b.author) + '</div></div><div class="m"><span class="tag">' + esc(c ? c.en : b.cat) + '</span><span>' + esc(b.lang) + '</span></div><div class="a"><button class="btn ghost sm" data-bedit="' + esc(b.slug) + '">Edit</button><button class="btn danger sm" data-bdel="' + esc(b.slug) + '">Delete</button></div></div>'; }).join('');
+    $('#main').innerHTML = h; $('#badd').onclick = function () { bookEditor(null); };
+  }
+  function bookEditor(slug) {
+    var b = slug ? FILES.books.find(function (x) { return x.slug === slug; }) : null; b = b || { cat: 'urdu-classics', lang: 'ur', sources: [] };
+    var s0 = b.sources[0] || {}, s1 = b.sources[1] || {};
+    var opts = FILES['book-categories'].map(function (c) { return '<option value="' + esc(c.slug) + '"' + (c.slug === b.cat ? ' selected' : '') + '>' + esc(c.en) + '</option>'; }).join('');
+    overlay('<h1>' + (slug ? 'Edit' : 'Add') + ' free book</h1><div class="note">Only add books that are <b>public domain</b> or offered <b>free by the library that hosts them</b>. Link to the original library page — never to pirated PDFs. Write the description in your own words.</div>' +
+      '<div class="grid2"><div><label>Title (English / roman)</label><input id="b_t" value="' + esc(b.title || '') + '"></div><div><label>Title (Urdu, optional)</label><input class="ur" id="b_tu" value="' + esc(b.title_ur || '') + '"></div><div><label>Author</label><input id="b_a" value="' + esc(b.author || '') + '"></div><div><label>Author (Urdu, optional)</label><input class="ur" id="b_au" value="' + esc(b.author_ur || '') + '"></div><div><label>Category</label><select id="b_c">' + opts + '</select></div><div><label>Language code (ur / en)</label><input id="b_l" value="' + esc(b.lang || 'ur') + '"></div><div><label>First published (year)</label><input id="b_y" value="' + esc(b.year || '') + '"></div></div>' +
+      '<label>Description (45–70 words, your own words)</label><textarea id="b_d" rows="4">' + esc(b.desc || '') + '</textarea><label>Why it is free (one sentence)</label><input id="b_p" value="' + esc(b.pd_note || '') + '">' +
+      '<div class="grid2"><div><label>Source 1 name</label><input id="b_n0" value="' + esc(s0.name || '') + '"></div><div><label>Source 1 link (https://…)</label><input id="b_u0" value="' + esc(s0.url || '') + '"></div><div><label>Source 2 name (optional)</label><input id="b_n1" value="' + esc(s1.name || '') + '"></div><div><label>Source 2 link (optional)</label><input id="b_u1" value="' + esc(s1.url || '') + '"></div></div>' +
+      '<label><input type="checkbox" id="b_i"' + (b.index ? ' checked' : '') + '> Let Google index this book page</label><p class="err" id="b_err"></p><div style="display:flex;gap:8px"><button class="btn" id="b_s">Save</button><button class="btn ghost" id="b_c2">Cancel</button></div>');
+    $('#b_c2').onclick = closeOv;
+    $('#b_s').onclick = function () {
+      var v = function (i) { return ($('#' + i).value || '').trim(); }, err = $('#b_err');
+      if (!v('b_t') || !v('b_a') || !v('b_d') || !v('b_u0') || !v('b_n0')) { err.textContent = 'Title, author, description and at least one source (name + link) are required.'; return; }
+      var srcs = [{ name: v('b_n0'), url: v('b_u0'), type: 'read' }]; if (v('b_u1') && v('b_n1')) srcs.push({ name: v('b_n1'), url: v('b_u1'), type: 'read' });
+      if (!srcs.every(function (x) { return /^https:\/\//.test(x.url); })) { err.textContent = 'Links must start with https://'; return; }
+      var o = { slug: b.slug || slugify(v('b_t')), title: v('b_t'), title_ur: v('b_tu'), author: v('b_a'), author_ur: v('b_au'), lang: v('b_l') || 'ur', cat: v('b_c'), year: v('b_y'), desc: v('b_d'), pd_note: v('b_p') || 'Free to read at the linked library.', sources: srcs };
+      if ($('#b_i').checked) o.index = true;
+      if (slug) { var i = FILES.books.findIndex(function (x) { return x.slug === slug; }); FILES.books[i] = o; } else { if (FILES.books.some(function (x) { return x.slug === o.slug; })) { err.textContent = 'A book with this title already exists.'; return; } FILES.books.push(o); }
+      save('books'); closeOv(); booksView();
+    };
+  }
+  $('#main').addEventListener('click', function (e) {
+    var ed = e.target.closest('[data-bedit]'), de = e.target.closest('[data-bdel]');
+    if (ed) bookEditor(ed.getAttribute('data-bedit'));
+    if (de && confirm('Delete this book?')) { FILES.books = FILES.books.filter(function (x) { return x.slug !== de.getAttribute('data-bdel'); }); save('books'); booksView(); }
   });
 
   function settingsView() {

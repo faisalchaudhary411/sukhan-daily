@@ -223,3 +223,15 @@ h1.page .ur{color:var(--brand);font-size:1.5rem;margin-left:6px}
 html[data-fs="1"]{font-size:112.5%}html[data-fs="2"]{font-size:125%}
 .acts{flex-wrap:wrap}.acts button{white-space:nowrap;flex:1 1 auto;min-width:0}
 html[data-fs="2"] .acts button{font-size:.72rem}
+
+/* v9 books */
+.bgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:10px 0 14px}
+@media(min-width:640px){.bgrid{grid-template-columns:repeat(2,1fr)}}@media(min-width:1000px){.bgrid{grid-template-columns:repeat(3,1fr)}}
+.bcard{background:var(--card,#fff);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow)}
+.bcard .bt{display:flex;flex-direction:column;gap:2px;color:inherit}.bcard .bt b{font-size:1.02rem;line-height:1.3}.bcard .bt .ur{font-size:1.1rem;line-height:1.9;color:var(--brand)}
+.bcard .ba{margin:0;color:var(--muted);font-size:.84rem;font-weight:600}.bcard .bd{margin:0;font-size:.88rem;color:var(--ink);opacity:.85}
+.bsrc{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}.bsrc .src{font-size:.78rem;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--brand)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.sub{color:var(--muted);margin:2px 0 6px}.more{font-weight:700;color:var(--brand)}
+.reslist li{margin:6px 0}
+.bpromo{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:linear-gradient(135deg,#0f766e,#134e4a);color:#fff;box-shadow:var(--shadow)}
+.bpromo .e{font-size:2rem}.bpromo span:nth-child(2){display:flex;flex-direction:column;flex:1}.bpromo b{font-size:1.1rem}.bpromo small{opacity:.9;font-size:.84rem}.bpromo i{font-style:normal;font-size:1.4rem}

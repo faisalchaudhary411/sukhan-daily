@@ -37,6 +37,9 @@ CAT = {c['slug']: c for c in CATS}; CATIDX = {c['slug']: i % 12 for i, c in enum
 try: POETS = rd('data/poets.json')
 except Exception: POETS = []
 POET = {p['slug']: p for p in POETS}
+BOOKS = rd('data/books.json') if os.path.exists(os.path.join(ROOT, 'data/books.json')) else []
+BCATS = rd('data/book-categories.json') if BOOKS else []; BRES = rd('data/book-resources.json') if BOOKS else []
+BCAT = {c['slug']: c for c in BCATS}
 SCAT = {c['slug']: c for c in SCATS}; SCATIDX = {c['slug']: (i + 3) % 12 for i, c in enumerate(SCATS)}
 
 # ---------- slugs (persisted so URLs never change) ----------
@@ -104,7 +107,7 @@ def head(title, desc, path, root, jsonld=(), noindex=False, og='website', prev=N
         rel, E(NAME), root, root, root, root, FONTS, root, ''.join(jl(j) for j in jsonld), ga, ads)
 
 def header(active, root):
-    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories'), ('favorites', 'favorites/', '♥ Saved')]
+    nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('books', 'books/', 'Free Books'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories'), ('favorites', 'favorites/', '♥ Saved')]
     links = ''.join('<a href="%s%s"%s>%s</a>' % (root, p, ' class="on" aria-current="page"' if k == active else '', n) for k, p, n in nav)
     form = lambda i: '<form action="%ssearch/" method="get" role="search"><label class="sr" for="%s">Search</label><input id="%s" type="search" name="q" placeholder="Search quotes, poetry…" autocomplete="off"></form>' % (root, i, i)
     return ('<body data-root="%s"><script>try{var f=localStorage.getItem("sd-fs");if(f)document.documentElement.setAttribute("data-fs",f)}catch(e){}</script>\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
@@ -120,12 +123,12 @@ def footer(root):
 def _footer(root):
     pop = ''.join('<a href="%squotes/%s/">%s Quotes</a>' % (root, c['slug'], E(c['en'])) for c in CATS[:8])
     return ('<footer class="ft"><div class="wrap ftgrid"><div><b>%s</b><p>Original Urdu quotes, poetry and moral stories — read, copy and share on WhatsApp.</p></div>'
-            '<nav aria-label="Explore"><b>Explore</b><a href="%squotes/">Urdu Quotes</a><a href="%spoetry/">Urdu Poetry</a><a href="%sstories/">Urdu Stories</a><a href="%scategories/">All Categories</a><a href="%sfeed.xml">RSS Feed</a></nav>'
+            '<nav aria-label="Explore"><b>Explore</b><a href="%squotes/">Urdu Quotes</a><a href="%spoetry/">Urdu Poetry</a><a href="%sstories/">Urdu Stories</a><a href="%sbooks/">Free Books</a><a href="%scategories/">All Categories</a><a href="%sfeed.xml">RSS Feed</a></nav>'
             '<nav aria-label="Popular topics"><b>Popular topics</b>%s</nav>'
             '<nav aria-label="Company"><b>%s</b><a href="%sabout/">About Us</a><a href="%scontact/">Contact Us</a><a href="%sprivacy/">Privacy Policy</a><a href="%sterms/">Terms &amp; Conditions</a><a href="%sdisclaimer/">Disclaimer</a></nav></div>'
             '<div class="wrap"><p class="copy">© %d %s. Original content — please link back when sharing.</p></div></footer>\n<button class="top" id="top" aria-label="Scroll to top">↑</button><div class="toast" id="toast" role="status"></div>\n'
             '<script src="%sjs/config.js"></script><script src="%sjs/app.js" defer></script>\n</body></html>\n') % (
-        E(NAME), root, root, root, root, root, pop, 'Company', root, root, root, root, root, datetime.date.today().year, E(NAME), root, root)
+        E(NAME), root, root, root, root, root, root, pop, 'Company', root, root, root, root, root, datetime.date.today().year, E(NAME), root, root)
 
 def crumbs(items, root):
     """items: [(label, path or None)]; returns (html, jsonld)"""
@@ -371,10 +374,75 @@ def build_poets():
             bc_h, E(p['name']), E(p['name_ur']), E(quick), glance, E(p['bio']), themes, works, verses, fh, relh)
         page(path, title, trunc('%s %s Themes: %s.' % (quick, ('Notable works: ' + ', '.join(p['works'][:3]) + '.') if p.get('works') else '', ', '.join(p.get('themes', [])[:3]))), body, 'poets', [bc_j, ld, fj])
 
+
+# ---------- free books ----------
+def bcard(b):
+    srcs = ''.join('<a class="src" href="%s" target="_blank" rel="noopener">%s ↗</a>' % (E(x['url']), E(x['name'])) for x in b['sources'][:2])
+    tl = ('<span class="ur" lang="ur" dir="rtl">%s</span>' % E(b['title_ur'])) if b.get('title_ur') else ''
+    return ('<article class="bcard"><a class="bt" href="{ROOT}book/%s/"><b>%s</b>%s</a><p class="ba">%s%s</p><p class="bd">%s</p><div class="bsrc">%s</div></article>'
+            % (b['slug'], E(b['title']), tl, E(b['author']), (' · ' + E(b['year'])) if b.get('year') else '', E(short(b['desc'], 120)), srcs))
+
+BOOK_NOTE = ('We do not host or upload any book files. Each link goes to the original library (such as Project Gutenberg, Rekhta, the Internet Archive or LibriVox). '
+             'Books are listed only when they are in the public domain or offered free by the library that hosts them. Copyright terms differ by country, so please check the rules where you live. '
+             'If a link has moved, search the book title on the library site.')
+
+def build_books():
+    if not BOOKS: return
+    n = len(BOOKS)
+    qas = [('Are these books really free to read?', 'Yes. Every book listed on %s links to a library that offers it free of charge — mostly public-domain works on Project Gutenberg, Rekhta, the Internet Archive and LibriVox. We do not charge for anything and we do not host the files ourselves.' % NAME),
+           ('Where can I read Urdu books online for free and legally?', 'Rekhta E-books hosts a large free library of Urdu classics, and the Internet Archive and Wikisource carry public-domain Urdu texts. This page lists %d verified starting points, from Iqbal, Ghalib and Mir to Umrao Jan Ada and Mirat-ul-Uroos.' % len([b for b in BOOKS if b['cat'] in ('urdu-classics', 'urdu-novels')])),
+           ('Can I download these books as PDF?', 'It depends on the library. Project Gutenberg offers EPUB, Kindle and HTML; Rekhta and the Internet Archive mostly offer online reading and sometimes downloads. Always use the download options the library itself provides.'),
+           ('Is it legal to read these books?', 'Public-domain books and books offered free by their rights holder are legal to read. Copyright terms vary by country, so check the rules where you live. We do not link to pirated copies.')]
+    fh, fj = faq(qas)
+    bc_h, bc_j = crumbs([('Home', ''), ('Free Books', None)], '{ROOT}')
+    secs = ''.join('<h2 class="h2s" id="%s">%s %s <span class="ur" lang="ur">%s</span></h2><p class="sub">%s</p><div class="bgrid">%s</div><p><a class="more" href="{ROOT}books/%s/">All %s →</a></p>' % (
+        c['slug'], c['emoji'], E(c['en']), E(c['ur']), E(c['desc']), ''.join(bcard(b) for b in BOOKS if b['cat'] == c['slug'][:] )[:], c['slug'], E(c['en'])) for c in BCATS if any(b['cat'] == c['slug'] for b in BOOKS))
+    res = '<h2 class="h2s">Free libraries and reading sites</h2><ul class="linklist reslist">%s</ul>' % ''.join('<li><a href="%s" target="_blank" rel="noopener"><b>%s</b></a> — %s</li>' % (E(r['url']), E(r['name']), E(r['desc'])) for r in BRES)
+    chip = '<div class="chips">%s</div>' % ''.join('<a class="chip" href="{ROOT}books/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in BCATS)
+    body = ('<div class="wrap">%s<h1 class="page">Free Books to Read Online <span class="ur" lang="ur">مفت کتابیں</span></h1><div class="answer"><strong>Quick answer:</strong> %d free books — Urdu classics, novels, Islamic and Sufi reading, self-growth, kids\' stories, English classics and world poetry — each with a link to the free library that hosts it.</div>'
+            '<p class="lead intro">Looking for free Urdu books, Iqbal and Ghalib collections, Urdu novels or free English classics? This is a hand-picked list of public-domain and legally free books, with links to the original libraries.</p>%s%s%s<p class="note-s">%s</p>%s</div>') % (bc_h, n, chip, secs, res, E(BOOK_NOTE), fh)
+    page('books/', 'Free Books Online — Urdu Classics, Novels, Islamic & Kids | %s' % NAME, trunc('Read %d free books online legally: Urdu classics (Iqbal, Ghalib, Mir), Urdu novels, Islamic and Sufi reading, kids\' stories, English classics and world poetry. Links to Rekhta, Gutenberg and more.' % n), body, 'books', [bc_j, fj, item_list_ld_books(BOOKS[:30], 'Free books')])
+    for c in BCATS:
+        items = [b for b in BOOKS if b['cat'] == c['slug']]
+        if not items: continue
+        path = 'books/%s/' % c['slug']
+        qa = [('Are the %s free?' % c['en'].lower(), 'Yes — each title links to a library offering it free: public domain or hosted free by the library. %s' % BOOK_NOTE)]
+        fh2, fj2 = faq(qa)
+        bc_h, bc_j = crumbs([('Home', ''), ('Free Books', 'books/'), (c['en'], None)], '{ROOT}')
+        body = '<div class="wrap">%s<h1 class="page">%s %s <span class="ur" lang="ur">%s</span></h1><div class="answer"><strong>Quick answer:</strong> %s Below are %d free titles you can read online.</div><div class="bgrid">%s</div>%s</div>' % (bc_h, c['emoji'], E(c['en']), E(c['ur']), E(c['desc']), len(items), ''.join(bcard(b) for b in items), fh2)
+        page(path, 'Free %s — Read Online | %s' % (c['en'], NAME), trunc('%s %d free titles with links to the original libraries.' % (c['desc'], len(items))), body, 'books', [bc_j, fj2, item_list_ld_books(items, c['en'])])
+    for b in BOOKS:
+        c = BCAT[b['cat']]; path = 'book/%s/' % b['slug']
+        title = '%s by %s — Read Free Online' % (short(b['title'], 30), short(b['author'], 20))
+        if len(title) + len(NAME) + 3 <= 72: title += ' | ' + NAME
+        bc_h, bc_j = crumbs([('Home', ''), ('Free Books', 'books/'), (c['en'], 'books/%s/' % c['slug']), (b['title'], None)], '{ROOT}')
+        quick = '%s by %s is free to read online. %s' % (b['title'], b['author'], b['pd_note'])
+        rows = [('Author', b['author']), ('First published', b.get('year')), ('Language', {'ur': 'Urdu', 'en': 'English'}.get(b['lang'], b['lang'])), ('Category', c['en'])]
+        glance = '<dl class="glance">' + ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (k, E(v)) for k, v in rows if v) + '</dl>'
+        btns = ''.join('<a class="btn sm" href="%s" target="_blank" rel="noopener">%s %s ↗</a>' % (E(x['url']), {'audio': '🎧 Listen —', 'download': '⬇️ Get —'}.get(x.get('type'), '📖 Read free —'), E(x['name'])) for x in b['sources'])
+        pm = next((q for q in POETS if q['name'].lower() in b['author'].lower() or b['author'].lower() in q['name'].lower()), None)
+        pl = ('<p>More about the author: <a href="{ROOT}poet/%s/">%s</a>.</p>' % (pm['slug'], E(pm['name']))) if pm else ''
+        rel = [x for x in BOOKS if x['cat'] == b['cat'] and x['slug'] != b['slug']][:6]
+        relh = ('<h2 class="h2s">More free %s</h2><div class="bgrid">%s</div>' % (E(c['en'].lower()), ''.join(bcard(x) for x in rel))) if rel else ''
+        qa = [('Is %s free to read?' % b['title'], quick), ('Where can I read %s online?' % b['title'], 'You can read it free at %s.' % ' or '.join(x['name'] for x in b['sources']))]
+        fh3, fj3 = faq(qa)
+        ld = {"@context": "https://schema.org", "@type": "Book", "name": b['title'], "author": {"@type": "Person", "name": b['author']}, "inLanguage": b['lang'][:2], "description": b['desc'], "isAccessibleForFree": True}
+        if b.get('year') and b['year'].isdigit(): ld['datePublished'] = b['year']
+        if b.get('title_ur'): ld['alternateName'] = b['title_ur']
+        if BASE: ld['url'] = url(path)
+        ok_idx = bool(SITE.get('indexItemPages')) or bool(b.get('index'))
+        body = '<div class="wrap"><article class="art wide">%s<h1>%s%s</h1><div class="answer"><strong>Quick answer:</strong> %s</div>%s<p>%s</p><div class="btnrow">%s</div><p class="note-s">%s</p>%s%s%s</article></div>' % (
+            bc_h, E(b['title']), (' <span class="ur" lang="ur">%s</span>' % E(b['title_ur'])) if b.get('title_ur') else '', E(quick), glance, E(b['desc']), btns, E(BOOK_NOTE), pl, fh3, relh)
+        page(path, title, trunc('%s %s Free links to the original library.' % (b['desc'], '')), body, 'books', [bc_j, ld, fj3], noindex=not ok_idx)
+
+def item_list_ld_books(items, name):
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": b['title']} for i, b in enumerate(items)]}
+
 # ---------- other pages ----------
 def build_home():
     mood_def = [('sad', '🥀', 'اداس', 'Sad'), ('mohabbat', '❤️', 'محبت', 'In love'), ('yaad', '💭', 'یاد', 'Missing someone'), ('motivational', '🔥', 'حوصلہ', 'Need courage'),
-                ('sabr', '🌱', 'صبر', 'Need patience'), ('islamic', '🕌', 'ایمان', 'Islamic'), ('dosti', '🤝', 'دوستی', 'Friendship'), ('maa-baap', '🤲', 'ماں باپ', 'Family')]
+                ('sabr', '🌱', 'صبر', 'Need patience'), ('islamic', '🕌', 'ایمان', 'Islamic'), ('dosti', '🤝', 'دوستی', 'Friendship'), ('maa-baap', '🤲', 'ماں باپ', 'Family'), ('bewafai', '💔', 'بے وفائی', 'Betrayed'), ('judai', '🕊️', 'جدائی', 'Separation'), ('intezar', '🕰️', 'انتظار', 'Waiting'), ('watan', '🇵🇰', 'وطن', 'Homeland')]
+    BOOKPROMO = ('<section class="sec wrap"><a class="bpromo" href="{ROOT}books/"><span class="e">📚</span><span><b>Free Books <span class="ur" lang="ur">مفت کتابیں</span></b><small>%d free Urdu, Islamic, kids and English classics — links to legal libraries</small></span><i>→</i></a></section>' % len(BOOKS)) if BOOKS else ''
     MOODS = ''.join('<a class="md" style="--c:var(--g%d)" href="{ROOT}quotes/%s/"><span class="e">%s</span><span class="ur" lang="ur">%s</span><small>%s</small></a>' % (CATIDX[k], k, e, u, n) for k, e, u, n in mood_def if k in CATIDX)
     n_q, n_p, n_s = len(QUOTES), len(POEMS), len(STORIES)
     feat = POEMS[0]; fc = CAT[feat['cat']]
@@ -402,6 +470,7 @@ def build_home():
             '<form action="{ROOT}search/" role="search"><label class="sr" for="hero-q">Search</label><input id="hero-q" type="search" name="q" placeholder="Search quotes, poetry, stories…" autocomplete="off"></form></section>'
             '<section class="wrap"><div class="chips">%s</div></section>'
             '<section class="sec wrap moods"><h2 class="mh">آپ کا موڈ کیسا ہے؟ <span>How are you feeling?</span></h2><div class="mood">%s</div></section>'
+            '%s'
             '<section class="sec wrap"><div class="feat" id="feat" style="--g0:var(--g%d)"><span class="lbl">✨ آج کا نمایاں کلام</span><p class="ur" lang="ur" dir="rtl" id="feat-ur">%s</p><p class="en" id="feat-en">%s</p><div class="row"><a class="btn alt" id="feat-link" href="{ROOT}poem/%s/">Read poem</a><a class="btn alt" href="{ROOT}poetry/">مزید شاعری پڑھیں</a></div></div></section>'
             '<section class="sec wrap">%s</section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Latest Quotes <span class="ur" lang="ur">تازہ ترین اقوال</span></h2><a href="{ROOT}quotes/">View all %d →</a></div><div class="grid">%s</div></section>'
@@ -409,7 +478,7 @@ def build_home():
             '<section class="sec wrap"><div class="sec-h"><h2>Stories <span class="ur" lang="ur">کہانیاں</span></h2><a href="{ROOT}stories/">View all %d →</a></div><div class="grid">%s</div></section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Browse by Topic <span class="ur" lang="ur">موضوعات</span></h2><a href="{ROOT}categories/">All →</a></div><div class="cats">%s</div></section>'
             '<section class="sec wrap">%s</section>') % (
-        n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS), MOODS, CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
+        n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS[:14]) + '<a class="chip" href="{ROOT}categories/">More topics →</a>', MOODS, BOOKPROMO, CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
         wab, n_q, ''.join(card(q, 'quote') for q in QUOTES[:12]), n_p, ''.join(card(p, 'poem') for p in POEMS[:6]), n_s, ''.join(story_card(s) for s in STORIES[:6]), cats, fh)
     if POETS:
         feat_p = [POET[k] for k in ('allama-iqbal', 'mirza-ghalib', 'mir-taqi-mir', 'faiz-ahmed-faiz', 'jaun-elia', 'parveen-shakir', 'ahmed-faraz', 'tehzeeb-hafi') if k in POET]
@@ -426,7 +495,7 @@ def build_categories():
     slinks = ''.join('<li><a href="{ROOT}stories/%s/">%s</a> — %s</li>' % (c['slug'], E(c['en']), E(c['desc'])) for c in SCATS)
     bc_h, bc_j = crumbs([('Home', ''), ('Categories', None)], '{ROOT}')
     body = '<div class="wrap">%s<h1 class="page">Categories <span class="ur" lang="ur">موضوعات</span></h1><p class="lead">Pick a mood or topic — each category has its own page of Urdu quotes and poetry.</p><div class="cats">%s</div><h2 class="h2s">Quotes &amp; poetry by topic</h2><ul class="linklist">%s</ul><h2 class="h2s">Story categories</h2><ul class="linklist">%s</ul></div>' % (bc_h, rows, links, slinks)
-    page('categories/', 'Urdu Quotes & Poetry Categories — %d Topics | %s' % (len(CATS), NAME), 'Browse Urdu quotes and poetry by topic: yaad, barish, tanhai, mohabbat, sad, dosti, maa baap, behan bhai, zindagi, Islamic, motivational, waqt, sabr, shukar and ilm.', body, 'categories', [bc_j])
+    page('categories/', 'Urdu Quotes & Poetry Categories — %d Topics | %s' % (len(CATS), NAME), 'Browse Urdu quotes and poetry by topic: sad, mohabbat, bewafai, judai, intezar, yaad, tanhai, dosti, family, watan, Ramzan & Eid, Jumma Mubarak, subah bakhair, dua, sabr, shukar, ilm and more.', body, 'categories', [bc_j])
 
 def build_search():
     body = ('<div class="wrap"><h1 class="page">Search</h1><form class="sform" action="{ROOT}search/" method="get" role="search"><label class="sr" for="sq">Search</label><input id="sq" type="search" name="q" placeholder="Search in Urdu or English…" autocomplete="off" autofocus></form>'
@@ -447,7 +516,7 @@ def build_static():
     static_page('about/', 'About Us', 'About %s — an independent Urdu website publishing original quotes, poetry and moral stories.' % NAME, '''
 <p class="answer"><strong>%(n)s (%(u)s)</strong> is an independent Urdu website that publishes original quotes (aqwal), two-line poetry (ashaar) and short moral stories (kahaniyan), each with an English meaning. The site currently has <strong>%(q)d quotes, %(p)d poems and %(s)d stories</strong> organised into %(c)d topics.</p>
 <h2>What you will find here</h2>
-<ul><li><a href="{ROOT}quotes/">Urdu quotes</a> on yaad, barish, tanhai, mohabbat, dosti, family, life, time, patience, gratitude, knowledge, motivation and Islamic reminders</li><li><a href="{ROOT}poetry/">Original Urdu poetry</a> in two-line form</li><li><a href="{ROOT}stories/">Urdu moral stories</a> for kids, families and older readers</li></ul>
+<ul><li><a href="{ROOT}quotes/">Urdu quotes</a> on yaad, barish, tanhai, mohabbat, bewafai, judai, intezar, dosti, family, life, time, patience, gratitude, knowledge, motivation, watan, Ramzan &amp; Eid, Jumma Mubarak, subah bakhair, dua, hope and Islamic reminders</li><li><a href="{ROOT}poetry/">Original Urdu poetry</a> in two-line form</li><li><a href="{ROOT}stories/">Urdu moral stories</a> for kids, families and older readers</li></ul>
 <h2>Editorial policy</h2>
 <p>All quotes, poems and stories are written for %(n)s. We do not copy from other websites and we do not attribute our own words to famous poets, scholars or public figures. Folk tales and fables that belong to the common heritage are retold in fresh Urdu. Islamic reflections are general reminders, not verses of the Qur'an or hadith; for religious rulings please consult a qualified scholar.</p>
 <h2>Corrections</h2>
@@ -492,6 +561,8 @@ def build_files():
     for c in CATS:
         L.append('- [%s quotes](%s) — %s' % (c['en'], url('quotes/%s/' % c['slug']), c['desc']))
     L += ['', '## Story collections'] + ['- [%s](%s) — %s' % (c['en'], url('stories/%s/' % c['slug']), c['desc']) for c in SCATS]
+    if BOOKS:
+        L += ['', '## Free books (links to legal free libraries; we host no files)'] + ['- [%s](%s): %s' % (c['en'], url('books/%s/' % c['slug']), c['desc']) for c in BCATS] + ['- [%s](%s): %s' % (b['title'], url('book/%s/' % b['slug']), b['author']) for b in BOOKS]
     if POETS:
         L += ['', '## Poet profiles (biography only, no copyrighted verses)'] + ['- [%s](%s): %s' % (p['name'], url('poet/%s/' % p['slug']), p['known_as'] or p['lang'] + ' poet') for p in POETS]
     L += ['', '## Stories'] + ['- [%s](%s): %s' % (s['title_en'], url('story/%s/' % s['slug']), s['en']) for s in STORIES]
@@ -511,13 +582,13 @@ def build_files():
 
 # ---------- run ----------
 def clean():
-    for d in ('quotes', 'poetry', 'quote', 'poem', 'stories', 'story', 'categories', 'poets', 'poet', 'search', 'about', 'contact', 'privacy', 'terms', 'disclaimer'):
+    for d in ('quotes', 'poetry', 'quote', 'poem', 'stories', 'story', 'categories', 'poets', 'poet', 'books', 'book', 'search', 'about', 'contact', 'privacy', 'terms', 'disclaimer'):
         p = os.path.join(ROOT, d)
         if os.path.isdir(p): shutil.rmtree(p)
 clean()
 build_home()
-build_collection('quote', QUOTES, 'Urdu Quotes', 'اردو اقوال', 'Browse %d original Urdu quotes (aqwal) by topic — yaad, barish, tanhai, mohabbat, dosti, family, life, time, patience, gratitude, knowledge, motivation and Islamic reminders. Each quote has an English meaning and can be copied, shared on WhatsApp or saved as an image.' % len(QUOTES))
+build_collection('quote', QUOTES, 'Urdu Quotes', 'اردو اقوال', 'Browse %d original Urdu quotes (aqwal) by topic — yaad, barish, tanhai, mohabbat, bewafai, judai, intezar, dosti, family, life, time, patience, gratitude, knowledge, motivation, watan, Ramzan &amp; Eid, Jumma Mubarak, subah bakhair, dua, hope and Islamic reminders. Each quote has an English meaning and can be copied, shared on WhatsApp or saved as an image.' % len(QUOTES))
 build_collection('poem', POEMS, 'Urdu Poetry', 'اردو شاعری', 'Read %d original two-line Urdu poems (ashaar / shayari) on love, loneliness, rain, memories, friendship, family, life and faith — each with an English meaning. Copy, share on WhatsApp or save as an image.' % len(POEMS))
 build_details('quote', QUOTES, 'Quotes'); build_details('poem', POEMS, 'Poetry')
-build_stories(); build_poets(); build_categories(); build_search(); build_favorites(); build_static(); build_files()
+build_stories(); build_books(); build_poets(); build_categories(); build_search(); build_favorites(); build_static(); build_files()
 print('Built %d pages. Items: %d quotes, %d poems, %d stories.%s' % (len(PAGES), len(QUOTES), len(POEMS), len(STORIES), '' if BASE else '  (set "url" in site.json for canonical/sitemap)'))

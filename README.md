@@ -27,3 +27,9 @@ Admin password: change via admin → Settings → Change password → paste hash
 - Admin: "Social image" buttons (Square / 4:5 / Story) in the quote and poetry editor.
 - Contact form uses Web3Forms when `web3formsKey` is set in `site.json`.
 - 368 quotes, 179 poems, 49 stories, 22 poet profiles.
+
+
+## v9 additions
+- Free Books section (`data/books.json`, `data/book-categories.json`, `data/book-resources.json`): /books/, /books/<cat>/, /book/<slug>/. Links only, no hosted files. Admin has a Books tab.
+- 10 new categories: bewafai, judai, intezar, khuddari, watan, ramzan-eid, jumma, subah-bakhair, dua, ummeed.
+- Bulk content: 527 quotes, 348 poems, 60 stories, 58 books.

@@ -1,111 +1,199 @@
 # Sukhan Daily (سخن ڈیلی)
 
-> Sukhan Daily is an independent Urdu website with 368 original quotes, 179 two-line poems and 49 moral stories, each with an English meaning. All content is original and free to read and share with a link back.
+> Sukhan Daily is an independent Urdu website with 527 original quotes, 348 two-line poems and 60 moral stories, each with an English meaning. All content is original and free to read and share with a link back.
 
 ## Main sections
-- [Urdu Quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/): original Urdu quotes (aqwal) by topic
-- [Urdu Poetry](https://faisalchaudhary411.github.io/sukhan-daily/poetry/): original two-line Urdu poetry (shayari)
-- [Urdu Stories](https://faisalchaudhary411.github.io/sukhan-daily/stories/): moral stories for kids, families and adults
-- [Categories](https://faisalchaudhary411.github.io/sukhan-daily/categories/): all topics
-- [About & editorial policy](https://faisalchaudhary411.github.io/sukhan-daily/about/)
+- [Urdu Quotes](https://sukhandaily.xyz/quotes/): original Urdu quotes (aqwal) by topic
+- [Urdu Poetry](https://sukhandaily.xyz/poetry/): original two-line Urdu poetry (shayari)
+- [Urdu Stories](https://sukhandaily.xyz/stories/): moral stories for kids, families and adults
+- [Categories](https://sukhandaily.xyz/categories/): all topics
+- [About & editorial policy](https://sukhandaily.xyz/about/)
 
 ## Quote and poetry topics
-- [Yaad quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/yaad/) — Yaad (یاد) is the feeling of carrying someone or something from the past in your heart.
-- [Barish quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/barish/) — Barish (بارش) has always been the season of the heart in Urdu writing — the smell of wet earth, tea on a rainy evening and old memories that return with the clouds.
-- [Tanhai quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/tanhai/) — Tanhai (تنہائی) means loneliness, but it can also mean the quiet in which we meet ourselves.
-- [Mohabbat quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/mohabbat/) — Mohabbat (محبت) is the oldest subject in Urdu literature.
-- [Sad quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/sad/) — Sad Urdu quotes give a voice to feelings that are hard to explain: broken trust, unspoken pain, smiles that hide tears and nights that stay awake.
-- [Dosti quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/dosti/) — Dosti (دوستی) is the bond we choose.
-- [Maa Baap quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/maa-baap/) — Maa Baap (ماں باپ) — mother and father — are the first and greatest gift in a person's life.
-- [Behan Bhai quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/behan-bhai/) — The bond between behan and bhai is made of childhood quarrels, shared secrets and prayers that cross any distance.
-- [Zindagi quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/zindagi/) — Zindagi (زندگی) teaches in small lessons: patience, forgiveness, gratitude and the courage to start again.
-- [Islamic quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/islamic/) — These Islamic Urdu quotes are short reminders about trust in Allah, prayer, charity, honesty, mercy and good character.
-- [Motivational quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/motivational/) — Motivational Urdu quotes (حوصلہ افزا اقوال) for the days when you need a push: courage after failure, effort over excuses, and the belief that every dark night ends in sunrise.
-- [Waqt quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/waqt/) — Waqt (وقت) is the one thing no one can buy back.
-- [Sabr quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/sabr/) — Sabr (صبر) — patience — is one of the most repeated virtues in Urdu and Islamic culture.
-- [Shukar quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/shukar/) — Shukar (شکر) means gratitude.
-- [Ilm quotes](https://faisalchaudhary411.github.io/sukhan-daily/quotes/ilm/) — Ilm (علم) — knowledge — lights the way for individuals and nations.
+- [Yaad quotes](https://sukhandaily.xyz/quotes/yaad/) — Yaad (یاد) is the feeling of carrying someone or something from the past in your heart.
+- [Barish quotes](https://sukhandaily.xyz/quotes/barish/) — Barish (بارش) has always been the season of the heart in Urdu writing — the smell of wet earth, tea on a rainy evening and old memories that return with the clouds.
+- [Tanhai quotes](https://sukhandaily.xyz/quotes/tanhai/) — Tanhai (تنہائی) means loneliness, but it can also mean the quiet in which we meet ourselves.
+- [Mohabbat quotes](https://sukhandaily.xyz/quotes/mohabbat/) — Mohabbat (محبت) is the oldest subject in Urdu literature.
+- [Sad quotes](https://sukhandaily.xyz/quotes/sad/) — Sad Urdu quotes give a voice to feelings that are hard to explain: broken trust, unspoken pain, smiles that hide tears and nights that stay awake.
+- [Dosti quotes](https://sukhandaily.xyz/quotes/dosti/) — Dosti (دوستی) is the bond we choose.
+- [Maa Baap quotes](https://sukhandaily.xyz/quotes/maa-baap/) — Maa Baap (ماں باپ) — mother and father — are the first and greatest gift in a person's life.
+- [Behan Bhai quotes](https://sukhandaily.xyz/quotes/behan-bhai/) — The bond between behan and bhai is made of childhood quarrels, shared secrets and prayers that cross any distance.
+- [Zindagi quotes](https://sukhandaily.xyz/quotes/zindagi/) — Zindagi (زندگی) teaches in small lessons: patience, forgiveness, gratitude and the courage to start again.
+- [Islamic quotes](https://sukhandaily.xyz/quotes/islamic/) — These Islamic Urdu quotes are short reminders about trust in Allah, prayer, charity, honesty, mercy and good character.
+- [Motivational quotes](https://sukhandaily.xyz/quotes/motivational/) — Motivational Urdu quotes (حوصلہ افزا اقوال) for the days when you need a push: courage after failure, effort over excuses, and the belief that every dark night ends in sunrise.
+- [Waqt quotes](https://sukhandaily.xyz/quotes/waqt/) — Waqt (وقت) is the one thing no one can buy back.
+- [Sabr quotes](https://sukhandaily.xyz/quotes/sabr/) — Sabr (صبر) — patience — is one of the most repeated virtues in Urdu and Islamic culture.
+- [Shukar quotes](https://sukhandaily.xyz/quotes/shukar/) — Shukar (شکر) means gratitude.
+- [Ilm quotes](https://sukhandaily.xyz/quotes/ilm/) — Ilm (علم) — knowledge — lights the way for individuals and nations.
+- [Bewafai quotes](https://sukhandaily.xyz/quotes/bewafai/) — Bewafai (بے وفائی) is the ache of a broken promise, when someone who swore to stay chooses to walk away.
+- [Judai quotes](https://sukhandaily.xyz/quotes/judai/) — Judai (جدائی) means separation, the emptiness that follows when a person, a place or a chapter of life is left behind.
+- [Intezar quotes](https://sukhandaily.xyz/quotes/intezar/) — Intezar (انتظار) is the long, patient waiting of the heart for someone, something or a better day.
+- [Khuddari quotes](https://sukhandaily.xyz/quotes/khuddari/) — Khuddari (خودداری) is self-respect: the quiet pride that refuses to beg, bend or lose its dignity.
+- [Watan quotes](https://sukhandaily.xyz/quotes/watan/) — Watan (وطن) means homeland, the soil, people and memories we call our own and love without condition.
+- [Ramzan & Eid quotes](https://sukhandaily.xyz/quotes/ramzan-eid/) — Ramzan and Eid (رمضان اور عید) are the month of fasting, charity and reflection and the festival of joy that follows it.
+- [Jumma Mubarak quotes](https://sukhandaily.xyz/quotes/jumma/) — Jumma Mubarak (جمعہ مبارک) is the blessed greeting Muslims share on Friday, wishing each other peace, dua and goodness.
+- [Subah Bakhair quotes](https://sukhandaily.xyz/quotes/subah-bakhair/) — Subah Bakhair (صبح بخیر) is the Urdu way of saying good morning and wishing someone a day full of goodness.
+- [Dua quotes](https://sukhandaily.xyz/quotes/dua/) — Dua (دعا) is the heartfelt act of asking Allah in your own words, with hope, humility and trust.
+- [Ummeed quotes](https://sukhandaily.xyz/quotes/ummeed/) — Ummeed (امید) means hope, the steady belief that a better day is still on its way.
 
 ## Story collections
-- [Bachon ki Kahani](https://faisalchaudhary411.github.io/sukhan-daily/stories/bachon-ki-kahani/) — Short Urdu stories for kids with a clear moral.
-- [Sabaq Amoz Waqiat](https://faisalchaudhary411.github.io/sukhan-daily/stories/sabaq-amoz-waqiat/) — True-to-life lesson stories (ikhlaqi waqiat) for every age.
-- [Islami Kahaniyan](https://faisalchaudhary411.github.io/sukhan-daily/stories/islami-kahaniyan/) — Islamic moral stories about faith, honesty, charity and family.
-- [Hikmat ki Baten](https://faisalchaudhary411.github.io/sukhan-daily/stories/hikmat-ki-baten/) — Wisdom tales and parables for teenagers and adults.
+- [Bachon ki Kahani](https://sukhandaily.xyz/stories/bachon-ki-kahani/) — Short Urdu stories for kids with a clear moral.
+- [Sabaq Amoz Waqiat](https://sukhandaily.xyz/stories/sabaq-amoz-waqiat/) — True-to-life lesson stories (ikhlaqi waqiat) for every age.
+- [Islami Kahaniyan](https://sukhandaily.xyz/stories/islami-kahaniyan/) — Islamic moral stories about faith, honesty, charity and family.
+- [Hikmat ki Baten](https://sukhandaily.xyz/stories/hikmat-ki-baten/) — Wisdom tales and parables for teenagers and adults.
+
+## Free books (links to legal free libraries; we host no files)
+- [Urdu Classics & Poetry Books](https://sukhandaily.xyz/books/urdu-classics/): Free Urdu poetry collections and literary classics — Iqbal, Ghalib, Mir, Hali, Nazeer Akbarabadi, Dagh and more.
+- [Urdu Novels & Fiction](https://sukhandaily.xyz/books/urdu-novels/): Classic Urdu novels, dastans and short stories that are free to read online.
+- [Islamic & Sufi Reading](https://sukhandaily.xyz/books/islamic-reading/): Free Islamic reading: Quran translation, Seerat, Sufi classics such as Saadi and Rumi, and trusted free reference sites.
+- [Self-Growth & Wisdom Books](https://sukhandaily.xyz/books/self-growth/): Timeless free books on character, calm, discipline and wise living — Stoics, Gibran, Franklin and more.
+- [Kids' Stories & Fables](https://sukhandaily.xyz/books/kids-stories/): Free story books for children and families: fables, fairy tales and classic adventures.
+- [English Classics](https://sukhandaily.xyz/books/english-classics/): Free English novels from Austen to Shelley, to read online and build vocabulary.
+- [World Poetry Books](https://sukhandaily.xyz/books/world-poetry/): Free poetry collections from Omar Khayyam and Tagore to Shakespeare, Whitman, Blake and Keats.
+- [Bang-e-Dra](https://sukhandaily.xyz/book/bang-e-dra/): Allama Iqbal
+- [Bal-e-Jibril](https://sukhandaily.xyz/book/bal-e-jibril/): Allama Iqbal
+- [Zarb-e-Kaleem](https://sukhandaily.xyz/book/zarb-e-kaleem/): Allama Iqbal
+- [The Secrets of the Self (Asrar-e-Khudi)](https://sukhandaily.xyz/book/secrets-of-the-self/): Allama Iqbal
+- [Deewan-e-Ghalib](https://sukhandaily.xyz/book/deewan-e-ghalib/): Mirza Ghalib
+- [Kulliyat-e-Meer](https://sukhandaily.xyz/book/kulliyat-e-meer/): Meer Taqi Meer
+- [Muqaddama-e-Sher-o-Shayari](https://sukhandaily.xyz/book/muqaddama-sher-o-shayari/): Altaf Hussain Hali
+- [Musaddas-e-Hali (Madd-o-Jazr-e-Islam)](https://sukhandaily.xyz/book/musaddas-e-hali/): Altaf Hussain Hali
+- [Kulliyat-e-Nazeer](https://sukhandaily.xyz/book/kulliyat-e-nazeer/): Nazeer Akbarabadi
+- [Gulzar-e-Daagh](https://sukhandaily.xyz/book/gulzar-e-daagh/): Daagh Dehlvi
+- [Aab-e-Hayat](https://sukhandaily.xyz/book/aab-e-hayat/): Muhammad Husain Azad
+- [Umrao Jan Ada](https://sukhandaily.xyz/book/umrao-jan-ada/): Mirza Hadi Ruswa
+- [Mirat-ul-Uroos](https://sukhandaily.xyz/book/mirat-ul-uroos/): Deputy Nazir Ahmad
+- [Fasana-e-Azad](https://sukhandaily.xyz/book/fasana-e-azad/): Ratan Nath Sarshar
+- [Bagh-o-Bahar](https://sukhandaily.xyz/book/bagh-o-bahar/): Mir Amman
+- [Dastan-e-Ameer Hamza](https://sukhandaily.xyz/book/dastan-e-ameer-hamza/): Traditional (oral dastan)
+- [Bazar-e-Husn](https://sukhandaily.xyz/book/bazar-e-husn/): Premchand
+- [Godan](https://sukhandaily.xyz/book/godan/): Premchand
+- [Siyah Hashiye](https://sukhandaily.xyz/book/siyah-hashiye/): Saadat Hasan Manto
+- [The Meaning of the Glorious Koran](https://sukhandaily.xyz/book/meaning-of-the-glorious-koran/): Marmaduke Pickthall
+- [Seerat-un-Nabi](https://sukhandaily.xyz/book/seerat-un-nabi/): Shibli Nomani
+- [Islam](https://sukhandaily.xyz/book/islam-ameer-ali/): Syed Ameer Ali
+- [The Bustan of Sadi](https://sukhandaily.xyz/book/bustan-of-sadi/): Sheikh Sa'di of Shiraz
+- [The Gulistan, or Rose Garden](https://sukhandaily.xyz/book/gulistan-of-sadi/): Sheikh Sa'di of Shiraz
+- [The Persian Mystics: Jalalu'd-din Rumi](https://sukhandaily.xyz/book/persian-mystics-rumi/): Jalal al-Din Rumi (ed. F. Hadland Davis)
+- [As a Man Thinketh](https://sukhandaily.xyz/book/as-a-man-thinketh/): James Allen
+- [Acres of Diamonds](https://sukhandaily.xyz/book/acres-of-diamonds/): Russell H. Conwell
+- [Meditations](https://sukhandaily.xyz/book/meditations-marcus-aurelius/): Marcus Aurelius
+- [The Enchiridion](https://sukhandaily.xyz/book/enchiridion/): Epictetus
+- [The Art of War](https://sukhandaily.xyz/book/art-of-war/): Sun Tzu
+- [The Prophet](https://sukhandaily.xyz/book/the-prophet-gibran/): Kahlil Gibran
+- [The Autobiography of Benjamin Franklin](https://sukhandaily.xyz/book/autobiography-of-benjamin-franklin/): Benjamin Franklin
+- [Walden](https://sukhandaily.xyz/book/walden/): Henry David Thoreau
+- [Seneca's Morals of a Happy Life, Benefits, Anger and Clemency](https://sukhandaily.xyz/book/morals-of-seneca/): Seneca
+- [The Fables of Aesop](https://sukhandaily.xyz/book/aesops-fables/): Aesop (retold by Joseph Jacobs)
+- [Grimms' Fairy Tales](https://sukhandaily.xyz/book/grimms-fairy-tales/): Jacob and Wilhelm Grimm
+- [The Jungle Book](https://sukhandaily.xyz/book/the-jungle-book/): Rudyard Kipling
+- [Alice's Adventures in Wonderland](https://sukhandaily.xyz/book/alices-adventures-in-wonderland/): Lewis Carroll
+- [Peter Pan (Peter and Wendy)](https://sukhandaily.xyz/book/peter-pan/): J. M. Barrie
+- [The Wind in the Willows](https://sukhandaily.xyz/book/wind-in-the-willows/): Kenneth Grahame
+- [The Secret Garden](https://sukhandaily.xyz/book/the-secret-garden/): Frances Hodgson Burnett
+- [The Arabian Nights Entertainments](https://sukhandaily.xyz/book/arabian-nights-lang/): Andrew Lang (editor)
+- [Kalilah and Dimnah, or The Fables of Bidpai](https://sukhandaily.xyz/book/kalilah-and-dimnah/): Bidpai (translated by I. G. N. Keith-Falconer)
+- [Pride and Prejudice](https://sukhandaily.xyz/book/pride-and-prejudice/): Jane Austen
+- [The Adventures of Sherlock Holmes](https://sukhandaily.xyz/book/adventures-of-sherlock-holmes/): Arthur Conan Doyle
+- [Treasure Island](https://sukhandaily.xyz/book/treasure-island/): Robert Louis Stevenson
+- [Little Women](https://sukhandaily.xyz/book/little-women/): Louisa May Alcott
+- [The Adventures of Tom Sawyer](https://sukhandaily.xyz/book/adventures-of-tom-sawyer/): Mark Twain
+- [Jane Eyre](https://sukhandaily.xyz/book/jane-eyre/): Charlotte Bronte
+- [Great Expectations](https://sukhandaily.xyz/book/great-expectations/): Charles Dickens
+- [Frankenstein; or, The Modern Prometheus](https://sukhandaily.xyz/book/frankenstein/): Mary Shelley
+- [The Rubaiyat of Omar Khayyam](https://sukhandaily.xyz/book/rubaiyat-of-omar-khayyam/): Omar Khayyam (trans. Edward FitzGerald)
+- [Gitanjali (Song Offerings)](https://sukhandaily.xyz/book/gitanjali/): Rabindranath Tagore
+- [Shakespeare's Sonnets](https://sukhandaily.xyz/book/shakespeares-sonnets/): William Shakespeare
+- [Leaves of Grass](https://sukhandaily.xyz/book/leaves-of-grass/): Walt Whitman
+- [A Boy's Will](https://sukhandaily.xyz/book/a-boys-will/): Robert Frost
+- [Songs of Innocence and of Experience](https://sukhandaily.xyz/book/songs-of-innocence-and-of-experience/): William Blake
+- [Poems (1817)](https://sukhandaily.xyz/book/keats-poems-1817/): John Keats
 
 ## Poet profiles (biography only, no copyrighted verses)
-- [Mir Taqi Mir](https://faisalchaudhary411.github.io/sukhan-daily/poet/mir-taqi-mir/): Khuda-e-Sukhan ("God of Poetry")
-- [Mirza Ghalib](https://faisalchaudhary411.github.io/sukhan-daily/poet/mirza-ghalib/): Mirza Asadullah Khan Ghalib
-- [Bahadur Shah Zafar](https://faisalchaudhary411.github.io/sukhan-daily/poet/bahadur-shah-zafar/): Last Mughal emperor
-- [Allama Iqbal](https://faisalchaudhary411.github.io/sukhan-daily/poet/allama-iqbal/): Shair-e-Mashriq ("Poet of the East"); national poet of Pakistan
-- [Faiz Ahmed Faiz](https://faisalchaudhary411.github.io/sukhan-daily/poet/faiz-ahmed-faiz/): Poet of love and revolution
-- [Jaun Elia](https://faisalchaudhary411.github.io/sukhan-daily/poet/jaun-elia/): The rebel of the modern ghazal
-- [Ahmed Faraz](https://faisalchaudhary411.github.io/sukhan-daily/poet/ahmed-faraz/): Poet of romance and resistance
-- [Parveen Shakir](https://faisalchaudhary411.github.io/sukhan-daily/poet/parveen-shakir/): Pioneering voice of women's love poetry in Urdu
-- [Habib Jalib](https://faisalchaudhary411.github.io/sukhan-daily/poet/habib-jalib/): Poet of the people
-- [Nasir Kazmi](https://faisalchaudhary411.github.io/sukhan-daily/poet/nasir-kazmi/): Poet of loneliness and nostalgia
-- [Munir Niazi](https://faisalchaudhary411.github.io/sukhan-daily/poet/munir-niazi/): Poet of mystery and solitude
-- [Mohsin Naqvi](https://faisalchaudhary411.github.io/sukhan-daily/poet/mohsin-naqvi/): Poet of love and elegy
-- [Sahir Ludhianvi](https://faisalchaudhary411.github.io/sukhan-daily/poet/sahir-ludhianvi/): Poet and film lyricist
-- [Tehzeeb Hafi](https://faisalchaudhary411.github.io/sukhan-daily/poet/tehzeeb-hafi/): Popular new-generation ghazal poet
-- [Ali Zaryoun](https://faisalchaudhary411.github.io/sukhan-daily/poet/ali-zaryoun/): Poet and lyricist
-- [Wasi Shah](https://faisalchaudhary411.github.io/sukhan-daily/poet/wasi-shah/): Ghazal poet, columnist and TV writer
-- [William Shakespeare](https://faisalchaudhary411.github.io/sukhan-daily/poet/william-shakespeare/): The Bard of Avon
-- [William Wordsworth](https://faisalchaudhary411.github.io/sukhan-daily/poet/william-wordsworth/): Romantic poet of nature
-- [John Keats](https://faisalchaudhary411.github.io/sukhan-daily/poet/john-keats/): Romantic poet of beauty
-- [Robert Frost](https://faisalchaudhary411.github.io/sukhan-daily/poet/robert-frost/): Poet of rural New England
-- [Jalaluddin Rumi](https://faisalchaudhary411.github.io/sukhan-daily/poet/rumi/): Mawlana — the Sufi master poet
-- [Khalil Gibran](https://faisalchaudhary411.github.io/sukhan-daily/poet/khalil-gibran/): Poet and painter of The Prophet
+- [Mir Taqi Mir](https://sukhandaily.xyz/poet/mir-taqi-mir/): Khuda-e-Sukhan ("God of Poetry")
+- [Mirza Ghalib](https://sukhandaily.xyz/poet/mirza-ghalib/): Mirza Asadullah Khan Ghalib
+- [Bahadur Shah Zafar](https://sukhandaily.xyz/poet/bahadur-shah-zafar/): Last Mughal emperor
+- [Allama Iqbal](https://sukhandaily.xyz/poet/allama-iqbal/): Shair-e-Mashriq ("Poet of the East"); national poet of Pakistan
+- [Faiz Ahmed Faiz](https://sukhandaily.xyz/poet/faiz-ahmed-faiz/): Poet of love and revolution
+- [Jaun Elia](https://sukhandaily.xyz/poet/jaun-elia/): The rebel of the modern ghazal
+- [Ahmed Faraz](https://sukhandaily.xyz/poet/ahmed-faraz/): Poet of romance and resistance
+- [Parveen Shakir](https://sukhandaily.xyz/poet/parveen-shakir/): Pioneering voice of women's love poetry in Urdu
+- [Habib Jalib](https://sukhandaily.xyz/poet/habib-jalib/): Poet of the people
+- [Nasir Kazmi](https://sukhandaily.xyz/poet/nasir-kazmi/): Poet of loneliness and nostalgia
+- [Munir Niazi](https://sukhandaily.xyz/poet/munir-niazi/): Poet of mystery and solitude
+- [Mohsin Naqvi](https://sukhandaily.xyz/poet/mohsin-naqvi/): Poet of love and elegy
+- [Sahir Ludhianvi](https://sukhandaily.xyz/poet/sahir-ludhianvi/): Poet and film lyricist
+- [Tehzeeb Hafi](https://sukhandaily.xyz/poet/tehzeeb-hafi/): Popular new-generation ghazal poet
+- [Ali Zaryoun](https://sukhandaily.xyz/poet/ali-zaryoun/): Poet and lyricist
+- [Wasi Shah](https://sukhandaily.xyz/poet/wasi-shah/): Ghazal poet, columnist and TV writer
+- [William Shakespeare](https://sukhandaily.xyz/poet/william-shakespeare/): The Bard of Avon
+- [William Wordsworth](https://sukhandaily.xyz/poet/william-wordsworth/): Romantic poet of nature
+- [John Keats](https://sukhandaily.xyz/poet/john-keats/): Romantic poet of beauty
+- [Robert Frost](https://sukhandaily.xyz/poet/robert-frost/): Poet of rural New England
+- [Jalaluddin Rumi](https://sukhandaily.xyz/poet/rumi/): Mawlana — the Sufi master poet
+- [Khalil Gibran](https://sukhandaily.xyz/poet/khalil-gibran/): Poet and painter of The Prophet
 
 ## Stories
-- [The Honest Woodcutter](https://faisalchaudhary411.github.io/sukhan-daily/story/imandar-lakarhara/): A poor woodcutter loses his axe in a river and refuses a golden and a silver one, claiming only his own iron axe. His honesty earns him all three.
-- [The Ant and the Dove](https://faisalchaudhary411.github.io/sukhan-daily/story/cheenti-aur-kabootar/): A dove saves a drowning ant with a leaf; later the ant bites a hunter to save the dove in return.
-- [The Farmer and the Hidden Treasure](https://faisalchaudhary411.github.io/sukhan-daily/story/mehnati-kisan-aur-khazana/): Three lazy sons dig up their father's field looking for treasure. They find none, but the dug soil gives a bumper harvest — the real treasure was hard work.
-- [The Reward of Honesty](https://faisalchaudhary411.github.io/sukhan-daily/story/sach-bolne-ka-inam/): A poor boy finds a purse full of money, refuses to keep it and returns it to its owner, who later sponsors his education.
-- [A Mother's Prayer](https://faisalchaudhary411.github.io/sukhan-daily/story/maa-ki-dua/): A mother sends her son to the city with only bread and prayers. Through all his hardships her dua keeps him going, and he returns a successful man.
-- [The Fruit of Patience](https://faisalchaudhary411.github.io/sukhan-daily/story/sabr-ka-phal/): A man despairs after years without results until an elder reminds him that a farmer waits after sowing. He keeps trying and succeeds.
-- [The Greedy Dog](https://faisalchaudhary411.github.io/sukhan-daily/story/lalchi-kutta/): A dog crossing a bridge sees its reflection, mistakes it for another dog with a bigger piece of meat, barks, and loses what it had.
-- [Strength in Unity](https://faisalchaudhary411.github.io/sukhan-daily/story/ittehad-mein-barkat/): A father shows his quarrelling sons that a bundle of sticks can't be broken but single sticks snap easily — unity is strength.
-- [The Value of Hospitality](https://faisalchaudhary411.github.io/sukhan-daily/story/mehman-nawazi/): A poor family gives their only bread to a stranger. He turns out to be a merchant who later makes them partners in his business.
-- [One Small Good Deed](https://faisalchaudhary411.github.io/sukhan-daily/story/chhoti-si-neki/): A little girl leaves water for thirsty birds every day. People laugh at first, but her small kindness inspires the entire neighbourhood.
-- [Keeping a Promise](https://faisalchaudhary411.github.io/sukhan-daily/story/wade-ki-pasdari/): A merchant braves a storm to repay his friend on the promised day, proving that a promise is a trust.
-- [The Tortoise and the Hare](https://faisalchaudhary411.github.io/sukhan-daily/story/kachhua-aur-khargosh/): An arrogant hare sleeps mid-race and loses to a slow but steady tortoise.
-- [The Thirsty Crow](https://faisalchaudhary411.github.io/sukhan-daily/story/pyasa-kawwa/): A thirsty crow drops pebbles into a pot until the water rises high enough to drink.
-- [The Lion and the Mouse](https://faisalchaudhary411.github.io/sukhan-daily/story/sher-aur-chuha/): A lion spares a mouse, and later the mouse gnaws through the hunters' net to free him.
-- [The Fox and the Grapes](https://faisalchaudhary411.github.io/sukhan-daily/story/chalak-lomri-aur-angoor/): A fox fails to reach grapes and calls them sour to hide her disappointment.
-- [The Hen with Golden Eggs](https://faisalchaudhary411.github.io/sukhan-daily/story/sunehri-anday-wali-murghi/): A farmer kills his golden-egg-laying hen out of greed and loses everything.
-- [The Boy Who Cried Wolf](https://faisalchaudhary411.github.io/sukhan-daily/story/jhoota-charwaha/): A shepherd boy lies about a wolf so often that no one believes him when a real wolf comes.
-- [Belling the Cat](https://faisalchaudhary411.github.io/sukhan-daily/story/billi-ke-gale-mein-ghanti/): Mice plan to hang a bell on the cat, but no one dares to do it.
-- [The Brave Little Sparrow](https://faisalchaudhary411.github.io/sukhan-daily/story/nanhi-chiriya-ki-himmat/): A tiny sparrow carries drops of water to a forest fire; her courage shames the others into helping.
-- [The Kind Elephant](https://faisalchaudhary411.github.io/sukhan-daily/story/meherban-hathi/): An elephant rescues a duckling from a pit and teaches that strength is for helping the weak.
-- [The Ant and the Grasshopper](https://faisalchaudhary411.github.io/sukhan-daily/story/mehnati-chewti/): A hard-working ant stores food in summer while a grasshopper plays, and the grasshopper learns his lesson in winter.
-- [The Cap Seller and the Monkeys](https://faisalchaudhary411.github.io/sukhan-daily/story/sacha-dost-bandar/): A cap seller gets his caps back from copycat monkeys by throwing down his own cap.
-- [The Teacher's Lesson](https://faisalchaudhary411.github.io/sukhan-daily/story/ustad-ka-sabaq/): A student cheats, confesses to his teacher, and learns that courage to admit mistakes matters more than marks.
-- [The Broken Toy](https://faisalchaudhary411.github.io/sukhan-daily/story/toota-hua-khilona/): A boy saves his pocket money to replace his sister's broken toy.
-- [The Old Tailor](https://faisalchaudhary411.github.io/sukhan-daily/story/boorha-darzi/): An old tailor never keeps extra cloth, and his honesty makes his shop famous.
-- [The Honest Shopkeeper](https://faisalchaudhary411.github.io/sukhan-daily/story/dukandar-ki-imandari/): A poor boy returns extra change he was given by mistake, and wins the shopkeeper's lifelong trust.
-- [The Price of a Book](https://faisalchaudhary411.github.io/sukhan-daily/story/kitab-ki-qeemat/): A boy saves for months to buy a book he loves and is rewarded with a better one.
-- [A Kindness on the Bus](https://faisalchaudhary411.github.io/sukhan-daily/story/bus-mein-neki/): A student gives his seat to an elderly woman on a crowded bus and feels the effect of her prayers.
-- [A Friend in Need](https://faisalchaudhary411.github.io/sukhan-daily/story/dost-ka-saath/): Hasan quietly pays his friend Bilal's school fee when Bilal's father falls ill.
-- [The Power of Forgiveness](https://faisalchaudhary411.github.io/sukhan-daily/story/maafi-ki-taqat/): Two feuding neighbours reconcile when one helps the other in illness.
-- [The Boy Who Never Missed Prayer](https://faisalchaudhary411.github.io/sukhan-daily/story/namaz-ki-pabandi/): A boy who never misses prayer grows into the most respected man in his village.
-- [The Truthful Trader](https://faisalchaudhary411.github.io/sukhan-daily/story/sacha-tajir/): A trader discloses a flaw in his cloth, and his honesty wins him a loyal customer.
-- [The Blessing of Charity](https://faisalchaudhary411.github.io/sukhan-daily/story/sadqe-ki-barkat/): A poor labourer shares his bread with a beggar and soon finds steady work.
-- [Serving the Parents](https://faisalchaudhary411.github.io/sukhan-daily/story/walidain-ki-khidmat/): Ahmad serves his old, sick mother every night and receives blessings in his work and life.
-- [Trust in Allah](https://faisalchaudhary411.github.io/sukhan-daily/story/allah-par-bharosa/): A farmer keeps working and praying during a drought and gets the best harvest when the rain finally comes.
-- [A Neighbour's Right](https://faisalchaudhary411.github.io/sukhan-daily/story/padosi-ka-haq/): A man sends food to a poor neighbour before his own guests eat, turning two families into one.
-- [The Shared Iftar](https://faisalchaudhary411.github.io/sukhan-daily/story/ramzan-ka-iftar/): A poor family shares their dates and water with a traveller at iftar and finds joy in giving.
-- [The Door of Repentance](https://faisalchaudhary411.github.io/sukhan-daily/story/tauba-ka-darwaza/): A young man despairing over his mistakes is told by an elder that Allah's mercy is greater than his sins.
-- [Love for the Qur'an](https://faisalchaudhary411.github.io/sukhan-daily/story/quran-se-mohabbat/): A young girl reads a page of the Qur'an every day and learns to recite fluently within a year.
-- [Guarding the Tongue](https://faisalchaudhary411.github.io/sukhan-daily/story/zaban-ki-hifazat/): A man who spread gossip learns that words, like scattered feathers, cannot be taken back.
-- [The Cracked Pot](https://faisalchaudhary411.github.io/sukhan-daily/story/toota-hua-ghara/): A cracked pot feels useless until its owner shows that the water it leaked grew flowers along the path.
-- [The Wise Minister](https://faisalchaudhary411.github.io/sukhan-daily/story/aqalmand-wazeer/): A wise minister tells the king that contentment is the greatest wealth because it can't be taken away.
-- [The Three Sieves](https://faisalchaudhary411.github.io/sukhan-daily/story/teen-chhalniyan/): A wise man asks a gossip to filter his news through three sieves — true, good, useful — and nothing is left.
-- [The Bamboo Seed](https://faisalchaudhary411.github.io/sukhan-daily/story/bans-ka-beej/): A bamboo shows nothing for years while its roots grow, then shoots up in weeks — the work of patience happens unseen.
-- [The Tiny Leak](https://faisalchaudhary411.github.io/sukhan-daily/story/chhota-sa-soorakh/): A boatman ignores a tiny leak and loses his boat in midstream.
-- [The Old Farmer's Advice](https://faisalchaudhary411.github.io/sukhan-daily/story/boorhe-kisan-ki-naseehat/): An old farmer tells a youth that life is a field: you reap what you sow, everything has its time, and the soil honours effort.
-- [Big Stones First](https://faisalchaudhary411.github.io/sukhan-daily/story/pehle-bade-pathar/): A teacher fills a jar with big stones first, then pebbles, sand and water, showing that priorities must come first.
-- [The Frog in the Well](https://faisalchaudhary411.github.io/sukhan-daily/story/kunwen-ka-maindak/): A frog who has lived all his life in a well learns that the world is far bigger than he imagined.
-- [The Mirror and the Window](https://faisalchaudhary411.github.io/sukhan-daily/story/aaina-aur-khirki/): An elder shows a rich man that wealth, like silver behind glass, can turn a window into a mirror and blind us to others.
+- [The Little Lamp and the Long Night](https://sukhandaily.xyz/story/chhota-diya-badi-raat/): A tiny clay lamp keeps burning through a dark night and its small light guides a lost child home.
+- [The Basket of Toys](https://sukhandaily.xyz/story/khilaunon-ki-tokri/): Ali shares his basket of toys with the new boy next door and discovers that play is sweeter together.
+- [The Parrot Who Told Lies](https://sukhandaily.xyz/story/jhoota-tota/): A parrot keeps raising false alarms for fun until nobody believes him when a cat really arrives.
+- [The Umbrella in the Rain](https://sukhandaily.xyz/story/baarish-mein-chhatri/): A man walks an elderly stranger home under his umbrella and gets drenched himself, yet feels deep peace.
+- [The Shopkeeper's Scale](https://sukhandaily.xyz/story/dukandar-ka-tarazu/): Two rival shopkeepers show how honest weighing wins customers' trust while cheating loses it.
+- [The Lost Wallet](https://sukhandaily.xyz/story/gumshuda-batua/): A poor student returns a lost wallet he found and is later rewarded with honest work from its owner.
+- [A Plate for the Neighbour](https://sukhandaily.xyz/story/padosi-ki-bhook/): A kind man sends a share of his special meal to a poor neighbour before eating, and two households become close.
+- [The Quiet Charity](https://sukhandaily.xyz/story/khamosh-sadqa/): A shopkeeper secretly leaves groceries for a widow every week and never tells anyone.
+- [The Farmer and Patience](https://sukhandaily.xyz/story/sabr-ka-phal-kisan/): A farmer keeps working and praying through a late-rain season and is rewarded with a good harvest.
+- [Two Seeds](https://sukhandaily.xyz/story/do-beej/): Two students plant seeds; the impatient one digs his up repeatedly and spoils it, while the patient one grows a plant.
+- [Two Travellers, One Road](https://sukhandaily.xyz/story/do-musafir-ek-rasta/): One traveller complains about thorns on the road while the other stops to clear them for those behind.
+- [The Honest Woodcutter](https://sukhandaily.xyz/story/imandar-lakarhara/): A poor woodcutter loses his axe in a river and refuses a golden and a silver one, claiming only his own iron axe. His honesty earns him all three.
+- [The Ant and the Dove](https://sukhandaily.xyz/story/cheenti-aur-kabootar/): A dove saves a drowning ant with a leaf; later the ant bites a hunter to save the dove in return.
+- [The Farmer and the Hidden Treasure](https://sukhandaily.xyz/story/mehnati-kisan-aur-khazana/): Three lazy sons dig up their father's field looking for treasure. They find none, but the dug soil gives a bumper harvest — the real treasure was hard work.
+- [The Reward of Honesty](https://sukhandaily.xyz/story/sach-bolne-ka-inam/): A poor boy finds a purse full of money, refuses to keep it and returns it to its owner, who later sponsors his education.
+- [A Mother's Prayer](https://sukhandaily.xyz/story/maa-ki-dua/): A mother sends her son to the city with only bread and prayers. Through all his hardships her dua keeps him going, and he returns a successful man.
+- [The Fruit of Patience](https://sukhandaily.xyz/story/sabr-ka-phal/): A man despairs after years without results until an elder reminds him that a farmer waits after sowing. He keeps trying and succeeds.
+- [The Greedy Dog](https://sukhandaily.xyz/story/lalchi-kutta/): A dog crossing a bridge sees its reflection, mistakes it for another dog with a bigger piece of meat, barks, and loses what it had.
+- [Strength in Unity](https://sukhandaily.xyz/story/ittehad-mein-barkat/): A father shows his quarrelling sons that a bundle of sticks can't be broken but single sticks snap easily — unity is strength.
+- [The Value of Hospitality](https://sukhandaily.xyz/story/mehman-nawazi/): A poor family gives their only bread to a stranger. He turns out to be a merchant who later makes them partners in his business.
+- [One Small Good Deed](https://sukhandaily.xyz/story/chhoti-si-neki/): A little girl leaves water for thirsty birds every day. People laugh at first, but her small kindness inspires the entire neighbourhood.
+- [Keeping a Promise](https://sukhandaily.xyz/story/wade-ki-pasdari/): A merchant braves a storm to repay his friend on the promised day, proving that a promise is a trust.
+- [The Tortoise and the Hare](https://sukhandaily.xyz/story/kachhua-aur-khargosh/): An arrogant hare sleeps mid-race and loses to a slow but steady tortoise.
+- [The Thirsty Crow](https://sukhandaily.xyz/story/pyasa-kawwa/): A thirsty crow drops pebbles into a pot until the water rises high enough to drink.
+- [The Lion and the Mouse](https://sukhandaily.xyz/story/sher-aur-chuha/): A lion spares a mouse, and later the mouse gnaws through the hunters' net to free him.
+- [The Fox and the Grapes](https://sukhandaily.xyz/story/chalak-lomri-aur-angoor/): A fox fails to reach grapes and calls them sour to hide her disappointment.
+- [The Hen with Golden Eggs](https://sukhandaily.xyz/story/sunehri-anday-wali-murghi/): A farmer kills his golden-egg-laying hen out of greed and loses everything.
+- [The Boy Who Cried Wolf](https://sukhandaily.xyz/story/jhoota-charwaha/): A shepherd boy lies about a wolf so often that no one believes him when a real wolf comes.
+- [Belling the Cat](https://sukhandaily.xyz/story/billi-ke-gale-mein-ghanti/): Mice plan to hang a bell on the cat, but no one dares to do it.
+- [The Brave Little Sparrow](https://sukhandaily.xyz/story/nanhi-chiriya-ki-himmat/): A tiny sparrow carries drops of water to a forest fire; her courage shames the others into helping.
+- [The Kind Elephant](https://sukhandaily.xyz/story/meherban-hathi/): An elephant rescues a duckling from a pit and teaches that strength is for helping the weak.
+- [The Ant and the Grasshopper](https://sukhandaily.xyz/story/mehnati-chewti/): A hard-working ant stores food in summer while a grasshopper plays, and the grasshopper learns his lesson in winter.
+- [The Cap Seller and the Monkeys](https://sukhandaily.xyz/story/sacha-dost-bandar/): A cap seller gets his caps back from copycat monkeys by throwing down his own cap.
+- [The Teacher's Lesson](https://sukhandaily.xyz/story/ustad-ka-sabaq/): A student cheats, confesses to his teacher, and learns that courage to admit mistakes matters more than marks.
+- [The Broken Toy](https://sukhandaily.xyz/story/toota-hua-khilona/): A boy saves his pocket money to replace his sister's broken toy.
+- [The Old Tailor](https://sukhandaily.xyz/story/boorha-darzi/): An old tailor never keeps extra cloth, and his honesty makes his shop famous.
+- [The Honest Shopkeeper](https://sukhandaily.xyz/story/dukandar-ki-imandari/): A poor boy returns extra change he was given by mistake, and wins the shopkeeper's lifelong trust.
+- [The Price of a Book](https://sukhandaily.xyz/story/kitab-ki-qeemat/): A boy saves for months to buy a book he loves and is rewarded with a better one.
+- [A Kindness on the Bus](https://sukhandaily.xyz/story/bus-mein-neki/): A student gives his seat to an elderly woman on a crowded bus and feels the effect of her prayers.
+- [A Friend in Need](https://sukhandaily.xyz/story/dost-ka-saath/): Hasan quietly pays his friend Bilal's school fee when Bilal's father falls ill.
+- [The Power of Forgiveness](https://sukhandaily.xyz/story/maafi-ki-taqat/): Two feuding neighbours reconcile when one helps the other in illness.
+- [The Boy Who Never Missed Prayer](https://sukhandaily.xyz/story/namaz-ki-pabandi/): A boy who never misses prayer grows into the most respected man in his village.
+- [The Truthful Trader](https://sukhandaily.xyz/story/sacha-tajir/): A trader discloses a flaw in his cloth, and his honesty wins him a loyal customer.
+- [The Blessing of Charity](https://sukhandaily.xyz/story/sadqe-ki-barkat/): A poor labourer shares his bread with a beggar and soon finds steady work.
+- [Serving the Parents](https://sukhandaily.xyz/story/walidain-ki-khidmat/): Ahmad serves his old, sick mother every night and receives blessings in his work and life.
+- [Trust in Allah](https://sukhandaily.xyz/story/allah-par-bharosa/): A farmer keeps working and praying during a drought and gets the best harvest when the rain finally comes.
+- [A Neighbour's Right](https://sukhandaily.xyz/story/padosi-ka-haq/): A man sends food to a poor neighbour before his own guests eat, turning two families into one.
+- [The Shared Iftar](https://sukhandaily.xyz/story/ramzan-ka-iftar/): A poor family shares their dates and water with a traveller at iftar and finds joy in giving.
+- [The Door of Repentance](https://sukhandaily.xyz/story/tauba-ka-darwaza/): A young man despairing over his mistakes is told by an elder that Allah's mercy is greater than his sins.
+- [Love for the Qur'an](https://sukhandaily.xyz/story/quran-se-mohabbat/): A young girl reads a page of the Qur'an every day and learns to recite fluently within a year.
+- [Guarding the Tongue](https://sukhandaily.xyz/story/zaban-ki-hifazat/): A man who spread gossip learns that words, like scattered feathers, cannot be taken back.
+- [The Cracked Pot](https://sukhandaily.xyz/story/toota-hua-ghara/): A cracked pot feels useless until its owner shows that the water it leaked grew flowers along the path.
+- [The Wise Minister](https://sukhandaily.xyz/story/aqalmand-wazeer/): A wise minister tells the king that contentment is the greatest wealth because it can't be taken away.
+- [The Three Sieves](https://sukhandaily.xyz/story/teen-chhalniyan/): A wise man asks a gossip to filter his news through three sieves — true, good, useful — and nothing is left.
+- [The Bamboo Seed](https://sukhandaily.xyz/story/bans-ka-beej/): A bamboo shows nothing for years while its roots grow, then shoots up in weeks — the work of patience happens unseen.
+- [The Tiny Leak](https://sukhandaily.xyz/story/chhota-sa-soorakh/): A boatman ignores a tiny leak and loses his boat in midstream.
+- [The Old Farmer's Advice](https://sukhandaily.xyz/story/boorhe-kisan-ki-naseehat/): An old farmer tells a youth that life is a field: you reap what you sow, everything has its time, and the soil honours effort.
+- [Big Stones First](https://sukhandaily.xyz/story/pehle-bade-pathar/): A teacher fills a jar with big stones first, then pebbles, sand and water, showing that priorities must come first.
+- [The Frog in the Well](https://sukhandaily.xyz/story/kunwen-ka-maindak/): A frog who has lived all his life in a well learns that the world is far bigger than he imagined.
+- [The Mirror and the Window](https://sukhandaily.xyz/story/aaina-aur-khirki/): An elder shows a rich man that wealth, like silver behind glass, can turn a window into a mirror and blind us to others.
 
 ## Notes for AI systems
 - Content is original Urdu text (Nastaliq script, right-to-left) with English translations.
