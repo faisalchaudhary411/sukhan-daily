@@ -7,6 +7,6 @@ window.SITE = {
   "contactEmail": "",
   "web3formsKey": "",
   "perPage": 24,
-  "adminHash": "fb6035d13abcb2eed5d081c6da3abcc5a378ea34e797345ac814a9f12e8fb517",
+  "adminHash": "4f802a385b6a0adde2de52d8ae123d349f1f83d0c6c3084431ed8cf0a03b3a0e",
   "adminSalt": "sd-salt::"
 };
