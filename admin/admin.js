@@ -126,8 +126,10 @@
   function socialImage(text, catSlug, kind) {
     if (!text) { alert('Write the Urdu text first.'); return; }
     var ci = FILES.categories.findIndex(function (c) { return c.slug === catSlug; }), g = GRAD[(ci < 0 ? 0 : ci) % 12], cat = catLabel('quotes', catSlug);
-    var W = 1080, H = kind === 'story' ? 1920 : kind === 'portrait' ? 1350 : 1080;
-    var fin = function (logo) { var c = drawSocial(text, g, cat, W, H, logo); c.toBlob(function (bl) { if (!bl) { if (logo) return fin(null); alert('Could not create image'); return; } var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = 'sukhan-' + kind + '-' + Date.now() + '.png'; document.body.appendChild(a); a.click(); a.remove(); }, 'image/png'); };
+    var W = 1080, H = kind === 'story' ? 1920 : kind === 'portrait' ? 1350 : 1080, th = 0, en = ''; try { th = +localStorage.getItem('sd-th') || 0; } catch (e) { }
+    var sel = document.getElementById('si_th'); if (sel) th = +sel.value; try { localStorage.setItem('sd-th', th); } catch (e) { }
+    var enEl = document.getElementById('f_en'), showEn = document.getElementById('si_en'); if (enEl && showEn && showEn.checked) en = (enEl.value || '').trim();
+    var fin = function (logo) { var c = window.SDCard ? SDCard.draw({ text: text, en: en, showEn: !!en, cat: cat, W: W, H: H, logo: logo, theme: th, g: g, name: CFG.name, host: (CFG.url || '').replace(/^https?:\/\//, '').replace(/\/$/, '') }) : drawSocial(text, g, cat, W, H, logo); c.toBlob(function (bl) { if (!bl) { if (logo) return fin(null); alert('Could not create image'); return; } var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = 'sukhan-' + kind + '-' + Date.now() + '.png'; document.body.appendChild(a); a.click(); a.remove(); }, 'image/png'); };
     var go = function () { var im = new Image(), done = false, run = function (l) { if (done) return; done = true; try { fin(l); } catch (e) { fin(null); } }; im.onload = function () { run(im); }; im.onerror = function () { run(null); }; im.src = '../logo.svg'; setTimeout(function () { run(null); }, 1500); };
     if (document.fonts && document.fonts.load) document.fonts.load('600 40px "Noto Nastaliq Urdu"', text).then(go, go); else go();
   }
@@ -147,7 +149,7 @@
       }
       h += '<label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="f_idx" style="width:auto"' + (it && it.index ? ' checked' : '') + '> Let Google index this page (otherwise only category pages are indexed)</label>';
     }
-    if (type !== 'stories') h += '<div class="note" style="margin-top:12px"><b>Social image</b> — make a picture of this text for WhatsApp / Instagram / Facebook<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn ghost sm" type="button" data-si="sq">⬜ Square</button><button class="btn ghost sm" type="button" data-si="portrait">🖼️ 4:5 Feed</button><button class="btn ghost sm" type="button" data-si="story">📱 Story</button></div></div>';
+    if (type !== 'stories') h += '<div class="note" style="margin-top:12px"><b>Social image</b> — make a picture of this text for WhatsApp / Instagram / Facebook<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px"><select id="si_th" style="width:auto">' + (window.SDCard ? SDCard.THEMES.map(function (t, i) { return '<option value="' + i + '">' + t.n + '</option>'; }).join('') : '') + '</select><label style="display:flex;gap:6px;align-items:center;margin:0"><input type="checkbox" id="si_en" style="width:auto"> English line</label></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn ghost sm" type="button" data-si="sq">⬜ Square</button><button class="btn ghost sm" type="button" data-si="portrait">🖼️ 4:5 Feed</button><button class="btn ghost sm" type="button" data-si="story">📱 Story</button></div></div>';
     h += '<p class="err" id="ferr"></p><div style="display:flex;gap:8px"><button class="btn" id="fs">Save</button><button class="btn ghost" id="fc">Cancel</button></div>';
     overlay(h);
     $('#fc').onclick = closeOv;
@@ -261,26 +263,52 @@
 
 
   function booksView() {
-    var h = '<div class="bar"><span style="align-self:center;color:var(--mut)">' + FILES.books.length + ' free books (links only — we host no files)</span><button class="btn" id="badd">+ Add book</button></div>';
-    h += FILES.books.map(function (b) { var c = FILES['book-categories'].find(function (x) { return x.slug === b.cat; }); return '<div class="row"><div><b>' + esc(b.title) + '</b> <span class="u" style="display:inline">' + esc(b.title_ur || '') + '</span><div style="color:var(--mut);font-size:.85rem">' + esc(b.author) + '</div></div><div class="m"><span class="tag">' + esc(c ? c.en : b.cat) + '</span><span>' + esc(b.lang) + '</span></div><div class="a"><button class="btn ghost sm" data-bedit="' + esc(b.slug) + '">Edit</button><button class="btn danger sm" data-bdel="' + esc(b.slug) + '">Delete</button></div></div>'; }).join('');
+    var h = '<div class="bar"><span style="align-self:center;color:var(--mut)">' + FILES.books.length + ' books (library links + your own hosted files)</span><button class="btn" id="badd">+ Add book</button></div>';
+    h += FILES.books.map(function (b) { var c = FILES['book-categories'].find(function (x) { return x.slug === b.cat; }); return '<div class="row"><div><b>' + esc(b.title) + '</b> <span class="u" style="display:inline">' + esc(b.title_ur || '') + '</span><div style="color:var(--mut);font-size:.85rem">' + esc(b.author) + '</div></div><div class="m"><span class="tag">' + esc(c ? c.en : b.cat) + '</span><span>' + esc(b.lang) + '</span>' + (b.file ? '<span class="tag">📘 hosted</span>' : '') + (b.hidden ? '<span class="tag" style="background:#fee2e2;color:#991b1b">hidden</span>' : '') + '</div><div class="a"><button class="btn ghost sm" data-bedit="' + esc(b.slug) + '">Edit</button><button class="btn danger sm" data-bdel="' + esc(b.slug) + '">Delete</button></div></div>'; }).join('');
     $('#main').innerHTML = h; $('#badd').onclick = function () { bookEditor(null); };
   }
   function bookEditor(slug) {
     var b = slug ? FILES.books.find(function (x) { return x.slug === slug; }) : null; b = b || { cat: 'urdu-classics', lang: 'ur', sources: [] };
     var s0 = b.sources[0] || {}, s1 = b.sources[1] || {};
     var opts = FILES['book-categories'].map(function (c) { return '<option value="' + esc(c.slug) + '"' + (c.slug === b.cat ? ' selected' : '') + '>' + esc(c.en) + '</option>'; }).join('');
-    overlay('<h1>' + (slug ? 'Edit' : 'Add') + ' free book</h1><div class="note">Only add books that are <b>public domain</b> or offered <b>free by the library that hosts them</b>. Link to the original library page — never to pirated PDFs. Write the description in your own words.</div>' +
+    overlay('<h1>' + (slug ? 'Edit' : 'Add') + ' free book</h1><div class="note">Add a book as a <b>library link</b>, or <b>upload your own file</b> (PDF/EPUB) — but only if it is <b>public domain</b>, <b>your own work</b>, or you have <b>written permission</b>. Never upload pirated or scanned copyrighted books. Write the description in your own words.</div>' +
       '<div class="grid2"><div><label>Title (English / roman)</label><input id="b_t" value="' + esc(b.title || '') + '"></div><div><label>Title (Urdu, optional)</label><input class="ur" id="b_tu" value="' + esc(b.title_ur || '') + '"></div><div><label>Author</label><input id="b_a" value="' + esc(b.author || '') + '"></div><div><label>Author (Urdu, optional)</label><input class="ur" id="b_au" value="' + esc(b.author_ur || '') + '"></div><div><label>Category</label><select id="b_c">' + opts + '</select></div><div><label>Language code (ur / en)</label><input id="b_l" value="' + esc(b.lang || 'ur') + '"></div><div><label>First published (year)</label><input id="b_y" value="' + esc(b.year || '') + '"></div></div>' +
       '<label>Description (45–70 words, your own words)</label><textarea id="b_d" rows="4">' + esc(b.desc || '') + '</textarea><label>Why it is free (one sentence)</label><input id="b_p" value="' + esc(b.pd_note || '') + '">' +
+      '<div class="card" style="margin:10px 0"><h2>📘 Host the file on this site (optional)</h2><p class="h">Choose a PDF or EPUB (max 25 MB). It is uploaded straight to your GitHub repo at <code>files/books/</code>. Needs the GitHub token saved in the Publish tab.</p><input type="file" id="b_file" accept=".pdf,.epub,application/pdf,application/epub+zip"><button class="btn ghost sm" type="button" id="b_up" style="margin-top:8px">⬆️ Upload file</button> <span id="b_ups" class="h"></span><label>File path (filled after upload, or type one you added yourself)</label><input id="b_f" placeholder="files/books/my-book.pdf" value="' + esc(b.file || '') + '"><div class="grid2"><div><label>Rights (required for hosted files)</label><select id="b_r"><option value="">— choose —</option><option value="public-domain"' + (b.rights === 'public-domain' ? ' selected' : '') + '>Public domain</option><option value="own"' + (b.rights === 'own' ? ' selected' : '') + '>My own work</option><option value="permission"' + (b.rights === 'permission' ? ' selected' : '') + '>I have written permission</option></select></div><div><label>Rights note (e.g. author died 1938; permission from X)</label><input id="b_rn" value="' + esc(b.rights_note || '') + '"></div></div></div>' +
       '<div class="grid2"><div><label>Source 1 name</label><input id="b_n0" value="' + esc(s0.name || '') + '"></div><div><label>Source 1 link (https://…)</label><input id="b_u0" value="' + esc(s0.url || '') + '"></div><div><label>Source 2 name (optional)</label><input id="b_n1" value="' + esc(s1.name || '') + '"></div><div><label>Source 2 link (optional)</label><input id="b_u1" value="' + esc(s1.url || '') + '"></div></div>' +
-      '<label><input type="checkbox" id="b_i"' + (b.index ? ' checked' : '') + '> Let Google index this book page</label><p class="err" id="b_err"></p><div style="display:flex;gap:8px"><button class="btn" id="b_s">Save</button><button class="btn ghost" id="b_c2">Cancel</button></div>');
+      '<label><input type="checkbox" id="b_i"' + (b.index ? ' checked' : '') + '> Let Google index this book page</label><label><input type="checkbox" id="b_h"' + (b.hidden ? ' checked' : '') + '> Hide this book (e.g. its link is dead)</label><p class="err" id="b_err"></p><div style="display:flex;gap:8px"><button class="btn" id="b_s">Save</button><button class="btn ghost" id="b_c2">Cancel</button></div>');
     $('#b_c2').onclick = closeOv;
+    $('#b_up').onclick = function () {
+      var f = $('#b_file').files[0], st = $('#b_ups'), g = gh();
+      if (!f) { st.textContent = 'Choose a file first.'; return; }
+      if (!/\.(pdf|epub)$/i.test(f.name)) { st.textContent = 'Only PDF or EPUB.'; return; }
+      if (f.size > 25 * 1024 * 1024) { st.textContent = 'File is over 25 MB.'; return; }
+      if (!g.owner || !g.repo || !g.token) { st.textContent = 'Save your GitHub owner, repo and token in the Publish tab first.'; return; }
+      var base = (b.slug || slugify(($('#b_t').value || '').trim() || f.name.replace(/\.[^.]+$/, ''))) || 'book', ext = f.name.match(/\.(pdf|epub)$/i)[1].toLowerCase(), path = 'files/books/' + base + '.' + ext;
+      st.textContent = 'Uploading…'; $('#b_up').disabled = true;
+      var rd = new FileReader();
+      rd.onload = function () {
+        var b64s = String(rd.result).split(',')[1], hd = { Authorization: 'Bearer ' + g.token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }, url = 'https://api.github.com/repos/' + g.owner + '/' + g.repo + '/contents/' + path;
+        fetch(url + '?ref=' + encodeURIComponent(g.branch || 'main'), { headers: hd }).then(function (r) { return r.status === 404 ? null : r.json(); }).then(function (cur) {
+          var body = { message: 'Add book file ' + path + ' via admin panel', content: b64s, branch: g.branch || 'main' }; if (cur && cur.sha) body.sha = cur.sha;
+          return fetch(url, { method: 'PUT', headers: hd, body: JSON.stringify(body) });
+        }).then(function (r) { if (!r.ok) return r.text().then(function (t) { throw new Error(r.status + ' ' + t.slice(0, 120)); }); $('#b_f').value = path; st.textContent = '✓ Uploaded. Now choose rights and Save, then Publish.'; })
+          .catch(function (e) { st.textContent = '✗ ' + e.message; }).then(function () { $('#b_up').disabled = false; });
+      };
+      rd.onerror = function () { st.textContent = 'Could not read the file.'; $('#b_up').disabled = false; };
+      rd.readAsDataURL(f);
+    };
     $('#b_s').onclick = function () {
       var v = function (i) { return ($('#' + i).value || '').trim(); }, err = $('#b_err');
-      if (!v('b_t') || !v('b_a') || !v('b_d') || !v('b_u0') || !v('b_n0')) { err.textContent = 'Title, author, description and at least one source (name + link) are required.'; return; }
-      var srcs = [{ name: v('b_n0'), url: v('b_u0'), type: 'read' }]; if (v('b_u1') && v('b_n1')) srcs.push({ name: v('b_n1'), url: v('b_u1'), type: 'read' });
+      var hasSrc = v('b_u0') && v('b_n0');
+      if (!v('b_t') || !v('b_a') || !v('b_d') || (!hasSrc && !v('b_f'))) { err.textContent = 'Title, author, description and either a hosted file or one source (name + link) are required.'; return; }
+      if (v('b_f') && !v('b_r')) { err.textContent = 'Choose the rights for the hosted file (public domain, your own work, or permission).'; return; }
+      if (v('b_f') && !/^files\/books\/[A-Za-z0-9._-]+\.(pdf|epub)$/i.test(v('b_f'))) { err.textContent = 'File path must look like files/books/name.pdf'; return; }
+      var srcs = []; if (hasSrc) srcs.push({ name: v('b_n0'), url: v('b_u0'), type: 'read' }); if (v('b_u1') && v('b_n1')) srcs.push({ name: v('b_n1'), url: v('b_u1'), type: 'read' });
       if (!srcs.every(function (x) { return /^https:\/\//.test(x.url); })) { err.textContent = 'Links must start with https://'; return; }
       var o = { slug: b.slug || slugify(v('b_t')), title: v('b_t'), title_ur: v('b_tu'), author: v('b_a'), author_ur: v('b_au'), lang: v('b_l') || 'ur', cat: v('b_c'), year: v('b_y'), desc: v('b_d'), pd_note: v('b_p') || 'Free to read at the linked library.', sources: srcs };
+      if (v('b_f')) { o.file = v('b_f'); o.rights = v('b_r'); o.rights_note = v('b_rn'); }
+      if ($('#b_h').checked) o.hidden = true;
       if ($('#b_i').checked) o.index = true;
       if (slug) { var i = FILES.books.findIndex(function (x) { return x.slug === slug; }); FILES.books[i] = o; } else { if (FILES.books.some(function (x) { return x.slug === o.slug; })) { err.textContent = 'A book with this title already exists.'; return; } FILES.books.push(o); }
       save('books'); closeOv(); booksView();

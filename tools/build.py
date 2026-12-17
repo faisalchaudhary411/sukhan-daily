@@ -38,6 +38,16 @@ try: POETS = rd('data/poets.json')
 except Exception: POETS = []
 POET = {p['slug']: p for p in POETS}
 BOOKS = rd('data/books.json') if os.path.exists(os.path.join(ROOT, 'data/books.json')) else []
+_ok = []
+for _b in BOOKS:
+    if _b.get('hidden'): continue
+    _b.setdefault('sources', [])
+    if _b.get('file') and (not _b.get('rights') or not os.path.exists(os.path.join(ROOT, _b['file']))):
+        print('WARNING: hosted book skipped (needs rights + existing file):', _b.get('slug')); continue
+    if not _b['sources'] and not _b.get('file'): print('WARNING: book without link or file skipped:', _b.get('slug')); continue
+    _ok.append(_b)
+BOOKS = _ok
+RIGHTS = {'public-domain': 'public domain', 'own': 'our own work', 'permission': 'shared with the rights holder\'s written permission'}
 BCATS = rd('data/book-categories.json') if BOOKS else []; BRES = rd('data/book-resources.json') if BOOKS else []
 BCAT = {c['slug']: c for c in BCATS}
 SCAT = {c['slug']: c for c in SCATS}; SCATIDX = {c['slug']: (i + 3) % 12 for i, c in enumerate(SCATS)}
@@ -110,8 +120,8 @@ def header(active, root):
     nav = [('home', '', 'Home'), ('quotes', 'quotes/', 'Quotes'), ('poetry', 'poetry/', 'Poetry'), ('stories', 'stories/', 'Stories'), ('books', 'books/', 'Free Books'), ('poets', 'poets/', 'Poets'), ('categories', 'categories/', 'Categories'), ('favorites', 'favorites/', '♥ Saved')]
     links = ''.join('<a href="%s%s"%s>%s</a>' % (root, p, ' class="on" aria-current="page"' if k == active else '', n) for k, p, n in nav)
     form = lambda i: '<form action="%ssearch/" method="get" role="search"><label class="sr" for="%s">Search</label><input id="%s" type="search" name="q" placeholder="Search quotes, poetry…" autocomplete="off"></form>' % (root, i, i)
-    return ('<body data-root="%s"><script>try{var f=localStorage.getItem("sd-fs");if(f)document.documentElement.setAttribute("data-fs",f)}catch(e){}</script>\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
-            '<nav class="nav" aria-label="Main">%s</nav><div class="hsearch">%s</div><button class="fsb" id="fsb" type="button" aria-label="Change text size" title="Text size">A<small>a</small></button><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer">☰</button></div>'
+    return ('<body data-root="%s"><script>try{var f=localStorage.getItem("sd-fs");if(f)document.documentElement.setAttribute("data-fs",f);var th=localStorage.getItem("sd-th2");if(th==="dark"||th==="light")document.documentElement.setAttribute("data-theme",th)}catch(e){}</script>\n<a class="skip" href="#main">Skip to content</a>\n<header class="hd"><div class="wrap"><a class="logo" href="%s"><img src="%slogo.svg" width="38" height="38" alt=""><span>%s<small>Urdu quotes · poetry · stories</small></span></a>'
+            '<nav class="nav" aria-label="Main">%s</nav><div class="hsearch">%s</div><button class="fsb thb" id="thb" type="button" aria-label="Switch to dark mode" title="Light / dark mode">🌙</button><button class="fsb" id="fsb" type="button" aria-label="Change text size" title="Text size">A<small>a</small></button><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer">☰</button></div>'
             '<div class="drawer" id="drawer">%s%s</div></header>\n') % (root, root or './', root, E(NAME), links, form('hq'), form('hq2'), links)
 
 def footer(root):
@@ -122,13 +132,13 @@ def footer(root):
 
 def _footer(root):
     pop = ''.join('<a href="%squotes/%s/">%s Quotes</a>' % (root, c['slug'], E(c['en'])) for c in CATS[:8])
-    return ('<footer class="ft"><div class="wrap ftgrid"><div><b>%s</b><p>Original Urdu quotes, poetry and moral stories — read, copy and share on WhatsApp.</p></div>'
+    return ('<footer class="ft"><div class="wrap ftgrid"><div><a class="flogo" href="%s"><img src="%slogo.svg" width="40" height="40" alt="" loading="lazy"><b>%s</b></a><p>Original Urdu quotes, poetry and moral stories — read, copy and share on WhatsApp.</p></div>'
             '<nav aria-label="Explore"><b>Explore</b><a href="%squotes/">Urdu Quotes</a><a href="%spoetry/">Urdu Poetry</a><a href="%sstories/">Urdu Stories</a><a href="%sbooks/">Free Books</a><a href="%scategories/">All Categories</a><a href="%sfeed.xml">RSS Feed</a></nav>'
             '<nav aria-label="Popular topics"><b>Popular topics</b>%s</nav>'
             '<nav aria-label="Company"><b>%s</b><a href="%sabout/">About Us</a><a href="%scontact/">Contact Us</a><a href="%sprivacy/">Privacy Policy</a><a href="%sterms/">Terms &amp; Conditions</a><a href="%sdisclaimer/">Disclaimer</a></nav></div>'
             '<div class="wrap"><p class="copy">© %d %s. Original content — please link back when sharing.</p></div></footer>\n<button class="top" id="top" aria-label="Scroll to top">↑</button><div class="toast" id="toast" role="status"></div>\n'
             '<script src="%sjs/config.js"></script><script src="%sjs/app.js" defer></script>\n</body></html>\n') % (
-        E(NAME), root, root, root, root, root, root, pop, 'Company', root, root, root, root, root, datetime.date.today().year, E(NAME), root, root)
+        root or './', root, E(NAME), root, root, root, root, root, root, pop, 'Company', root, root, root, root, root, datetime.date.today().year, E(NAME), root, root)
 
 def crumbs(items, root):
     """items: [(label, path or None)]; returns (html, jsonld)"""
@@ -377,19 +387,19 @@ def build_poets():
 
 # ---------- free books ----------
 def bcard(b):
-    srcs = ''.join('<a class="src" href="%s" target="_blank" rel="noopener">%s ↗</a>' % (E(x['url']), E(x['name'])) for x in b['sources'][:2])
+    srcs = ('<a class="src" href="{ROOT}%s">📘 Read here</a>' % E(b['file']) if b.get('file') else '') + ''.join('<a class="src" href="%s" target="_blank" rel="noopener">%s ↗</a>' % (E(x['url']), E(x['name'])) for x in b['sources'][:2])
     tl = ('<span class="ur" lang="ur" dir="rtl">%s</span>' % E(b['title_ur'])) if b.get('title_ur') else ''
     return ('<article class="bcard"><a class="bt" href="{ROOT}book/%s/"><b>%s</b>%s</a><p class="ba">%s%s</p><p class="bd">%s</p><div class="bsrc">%s</div></article>'
             % (b['slug'], E(b['title']), tl, E(b['author']), (' · ' + E(b['year'])) if b.get('year') else '', E(short(b['desc'], 120)), srcs))
 
-BOOK_NOTE = ('We do not host or upload any book files. Each link goes to the original library (such as Project Gutenberg, Rekhta, the Internet Archive or LibriVox). '
+BOOK_NOTE = ('Most books link to the original library (such as Project Gutenberg, Rekhta, the Internet Archive or LibriVox). Books marked “Read here” are files we publish ourselves, only when they are public domain, our own work or shared with written permission. '
              'Books are listed only when they are in the public domain or offered free by the library that hosts them. Copyright terms differ by country, so please check the rules where you live. '
              'If a link has moved, search the book title on the library site.')
 
 def build_books():
     if not BOOKS: return
     n = len(BOOKS)
-    qas = [('Are these books really free to read?', 'Yes. Every book listed on %s links to a library that offers it free of charge — mostly public-domain works on Project Gutenberg, Rekhta, the Internet Archive and LibriVox. We do not charge for anything and we do not host the files ourselves.' % NAME),
+    qas = [('Are these books really free to read?', 'Yes. Every book listed on %s links to a library that offers it free of charge — mostly public-domain works on Project Gutenberg, Rekhta, the Internet Archive and LibriVox. We do not charge for anything. Most links go to the original library; a few titles are hosted here and marked “Read here”.' % NAME),
            ('Where can I read Urdu books online for free and legally?', 'Rekhta E-books hosts a large free library of Urdu classics, and the Internet Archive and Wikisource carry public-domain Urdu texts. This page lists %d verified starting points, from Iqbal, Ghalib and Mir to Umrao Jan Ada and Mirat-ul-Uroos.' % len([b for b in BOOKS if b['cat'] in ('urdu-classics', 'urdu-novels')])),
            ('Can I download these books as PDF?', 'It depends on the library. Project Gutenberg offers EPUB, Kindle and HTML; Rekhta and the Internet Archive mostly offer online reading and sometimes downloads. Always use the download options the library itself provides.'),
            ('Is it legal to read these books?', 'Public-domain books and books offered free by their rights holder are legal to read. Copyright terms vary by country, so check the rules where you live. We do not link to pirated copies.')]
@@ -417,16 +427,19 @@ def build_books():
         if len(title) + len(NAME) + 3 <= 72: title += ' | ' + NAME
         bc_h, bc_j = crumbs([('Home', ''), ('Free Books', 'books/'), (c['en'], 'books/%s/' % c['slug']), (b['title'], None)], '{ROOT}')
         quick = '%s by %s is free to read online. %s' % (b['title'], b['author'], b['pd_note'])
+        if b.get('file'): quick = '%s by %s is free to read on %s (%s). %s' % (b['title'], b['author'], NAME, RIGHTS.get(b['rights'], b['rights']), b.get('rights_note') or b['pd_note'])
         rows = [('Author', b['author']), ('First published', b.get('year')), ('Language', {'ur': 'Urdu', 'en': 'English'}.get(b['lang'], b['lang'])), ('Category', c['en'])]
         glance = '<dl class="glance">' + ''.join('<div><dt>%s</dt><dd>%s</dd></div>' % (k, E(v)) for k, v in rows if v) + '</dl>'
-        btns = ''.join('<a class="btn sm" href="%s" target="_blank" rel="noopener">%s %s ↗</a>' % (E(x['url']), {'audio': '🎧 Listen —', 'download': '⬇️ Get —'}.get(x.get('type'), '📖 Read free —'), E(x['name'])) for x in b['sources'])
+        hosted = ('<a class="btn sm" href="{ROOT}%s" target="_blank" rel="noopener">📘 Read / download (%s)</a>' % (E(b['file']), b['file'].rsplit('.', 1)[-1].upper())) if b.get('file') else ''
+        btns = hosted + ''.join('<a class="btn sm" href="%s" target="_blank" rel="noopener">%s %s ↗</a>' % (E(x['url']), {'audio': '🎧 Listen —', 'download': '⬇️ Get —'}.get(x.get('type'), '📖 Read free —'), E(x['name'])) for x in b['sources'])
         pm = next((q for q in POETS if q['name'].lower() in b['author'].lower() or b['author'].lower() in q['name'].lower()), None)
         pl = ('<p>More about the author: <a href="{ROOT}poet/%s/">%s</a>.</p>' % (pm['slug'], E(pm['name']))) if pm else ''
         rel = [x for x in BOOKS if x['cat'] == b['cat'] and x['slug'] != b['slug']][:6]
         relh = ('<h2 class="h2s">More free %s</h2><div class="bgrid">%s</div>' % (E(c['en'].lower()), ''.join(bcard(x) for x in rel))) if rel else ''
-        qa = [('Is %s free to read?' % b['title'], quick), ('Where can I read %s online?' % b['title'], 'You can read it free at %s.' % ' or '.join(x['name'] for x in b['sources']))]
+        qa = [('Is %s free to read?' % b['title'], quick), ('Where can I read %s online?' % b['title'], 'You can read it free at %s.' % ' or '.join(([NAME] if b.get('file') else []) + [x['name'] for x in b['sources']]))]
         fh3, fj3 = faq(qa)
         ld = {"@context": "https://schema.org", "@type": "Book", "name": b['title'], "author": {"@type": "Person", "name": b['author']}, "inLanguage": b['lang'][:2], "description": b['desc'], "isAccessibleForFree": True}
+        if b.get('file') and BASE: ld['workExample'] = {"@type": "Book", "bookFormat": "https://schema.org/EBook", "encodingFormat": "application/pdf" if b['file'].lower().endswith('pdf') else "application/epub+zip", "url": BASE.rstrip('/') + '/' + b['file']}
         if b.get('year') and b['year'].isdigit(): ld['datePublished'] = b['year']
         if b.get('title_ur'): ld['alternateName'] = b['title_ur']
         if BASE: ld['url'] = url(path)
@@ -465,20 +478,21 @@ def build_home():
         sites[0]["url"] = BASE + '/'
         sites[0]["potentialAction"] = {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": BASE + '/search/?q={search_term_string}'}, "query-input": "required name=search_term_string"}
         sites[1]["url"] = BASE + '/'; sites[1]["logo"] = BASE + '/icon-512.png'
-    body = ('<section class="hero wrap"><h1>Urdu Quotes, Poetry &amp; Stories<span class="ur" lang="ur">اردو اقوال، شاعری اور کہانیاں</span></h1>'
+    STATS = '<div class="stats"><a href="{ROOT}quotes/"><b>%d</b>Quotes</a><a href="{ROOT}poetry/"><b>%d</b>Poems</a><a href="{ROOT}stories/"><b>%d</b>Stories</a>%s</div>' % (n_q, n_p, n_s, ('<a href="{ROOT}books/"><b>%d</b>Books</a>' % len(BOOKS)) if BOOKS else '')
+    body = ('<section class="hero wrap"><img class="hmark" src="{ROOT}logo.svg" width="84" height="84" alt=""><p class="eyb">Sukhan Daily <span class="ur" lang="ur">سخن ڈیلی</span></p><h1>Urdu Quotes, Poetry &amp; Stories<span class="ur" lang="ur">اردو اقوال، شاعری اور کہانیاں</span></h1>'
             '<p>%d original Urdu quotes, %d two-line poems and %d moral stories — with English meanings. Copy, share on WhatsApp or save as an image.</p>'
-            '<form action="{ROOT}search/" role="search"><label class="sr" for="hero-q">Search</label><input id="hero-q" type="search" name="q" placeholder="Search quotes, poetry, stories…" autocomplete="off"></form></section>'
+            '<form action="{ROOT}search/" role="search"><label class="sr" for="hero-q">Search</label><input id="hero-q" type="search" name="q" placeholder="Search quotes, poetry, stories…" autocomplete="off"></form>%s</section>'
             '<section class="wrap"><div class="chips">%s</div></section>'
+            '<section class="sec wrap"><div class="feat" id="feat" style="--gf:var(--g%d)"><span class="lbl">✨ آج کا نمایاں کلام</span><p class="ur" lang="ur" dir="rtl" id="feat-ur">%s</p><p class="en" id="feat-en">%s</p><div class="row"><a class="btn alt" id="feat-link" href="{ROOT}poem/%s/">Read poem</a><a class="btn alt" href="{ROOT}poetry/">مزید شاعری پڑھیں</a></div></div></section>'
             '<section class="sec wrap moods"><h2 class="mh">آپ کا موڈ کیسا ہے؟ <span>How are you feeling?</span></h2><div class="mood">%s</div></section>'
             '%s'
-            '<section class="sec wrap"><div class="feat" id="feat" style="--g0:var(--g%d)"><span class="lbl">✨ آج کا نمایاں کلام</span><p class="ur" lang="ur" dir="rtl" id="feat-ur">%s</p><p class="en" id="feat-en">%s</p><div class="row"><a class="btn alt" id="feat-link" href="{ROOT}poem/%s/">Read poem</a><a class="btn alt" href="{ROOT}poetry/">مزید شاعری پڑھیں</a></div></div></section>'
             '<section class="sec wrap">%s</section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Latest Quotes <span class="ur" lang="ur">تازہ ترین اقوال</span></h2><a href="{ROOT}quotes/">View all %d →</a></div><div class="grid">%s</div></section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Poetry <span class="ur" lang="ur">شاعری</span></h2><a href="{ROOT}poetry/">View all %d →</a></div><div class="grid">%s</div></section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Stories <span class="ur" lang="ur">کہانیاں</span></h2><a href="{ROOT}stories/">View all %d →</a></div><div class="grid">%s</div></section>'
             '<section class="sec wrap"><div class="sec-h"><h2>Browse by Topic <span class="ur" lang="ur">موضوعات</span></h2><a href="{ROOT}categories/">All →</a></div><div class="cats">%s</div></section>'
             '<section class="sec wrap">%s</section>') % (
-        n_q, n_p, n_s, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS[:14]) + '<a class="chip" href="{ROOT}categories/">More topics →</a>', MOODS, BOOKPROMO, CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'],
+        n_q, n_p, n_s, STATS, ''.join('<a class="chip" href="{ROOT}quotes/%s/">%s %s</a>' % (c['slug'], c['emoji'], E(c['en'])) for c in CATS[:14]) + '<a class="chip" href="{ROOT}categories/">More topics →</a>', CATIDX[feat['cat']], E(feat['ur']), E(feat['en']), feat['slug'], MOODS, BOOKPROMO,
         wab, n_q, ''.join(card(q, 'quote') for q in QUOTES[:12]), n_p, ''.join(card(p, 'poem') for p in POEMS[:6]), n_s, ''.join(story_card(s) for s in STORIES[:6]), cats, fh)
     if POETS:
         feat_p = [POET[k] for k in ('allama-iqbal', 'mirza-ghalib', 'mir-taqi-mir', 'faiz-ahmed-faiz', 'jaun-elia', 'parveen-shakir', 'ahmed-faraz', 'tehzeeb-hafi') if k in POET]

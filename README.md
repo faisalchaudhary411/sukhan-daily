@@ -33,3 +33,9 @@ Admin password: change via admin → Settings → Change password → paste hash
 - Free Books section (`data/books.json`, `data/book-categories.json`, `data/book-resources.json`): /books/, /books/<cat>/, /book/<slug>/. Links only, no hosted files. Admin has a Books tab.
 - 10 new categories: bewafai, judai, intezar, khuddari, watan, ramzan-eid, jumma, subah-bakhair, dua, ummeed.
 - Bulk content: 527 quotes, 348 poems, 60 stories, 58 books.
+
+## v11 additions
+- **Image cards:** 8 colour themes + optional English line (`js/card.js`, used by the site "Image" button and the admin "Social image").
+- **Own books:** admin → Books → "Host the file on this site". Upload goes to `files/books/` (needs the GitHub token from the Publish tab). A rights choice is required. The build skips hosted books without rights or without the file.
+- **Hide / check links:** `python3 tools/check_links.py` lists dead book links; add `--hide` to hide books whose links are all dead. Or tick "Hide this book" in the admin.
+- When deploying a zip, keep the `files/` folder (your uploaded books live there).

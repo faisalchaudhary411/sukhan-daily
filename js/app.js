@@ -12,6 +12,14 @@
   if (b && d) b.addEventListener('click', function () { var o = d.classList.toggle('open'); b.setAttribute('aria-expanded', o); b.textContent = o ? '✕' : '☰'; });
   var t = $('#top');
   if (t) { window.addEventListener('scroll', function () { t.classList.toggle('show', window.scrollY > 600); }, { passive: true }); t.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); }); }
+  (function () {
+    var b = document.getElementById('thb'); if (!b) return; var mq = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
+    function cur() { return document.documentElement.getAttribute('data-theme') || (mq && mq.matches ? 'dark' : 'light'); }
+    function paint() { var d = cur() === 'dark'; b.textContent = d ? '☀️' : '🌙'; b.setAttribute('aria-label', d ? 'Switch to light mode' : 'Switch to dark mode'); var m = document.querySelector('meta[name=theme-color]'); if (m) m.setAttribute('content', d ? '#11151c' : '#0f766e'); }
+    b.addEventListener('click', function () { var n = cur() === 'dark' ? 'light' : 'dark'; document.documentElement.setAttribute('data-theme', n); try { localStorage.setItem('sd-th2', n); } catch (e) { } paint(); });
+    if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (!document.documentElement.getAttribute('data-theme')) paint(); });
+    paint();
+  })();
   var tt;
   function toast(m) { var el = $('#toast'); if (!el) return; el.textContent = m; el.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { el.classList.remove('show'); }, 2200); }
 
@@ -52,20 +60,33 @@
     var text = textOf(w), g = GR[+w.getAttribute('data-g') || 0], cat = w.getAttribute('data-cat') || '';
     var W = 1080, H = kind === 'story' ? 1920 : kind === 'portrait' ? 1350 : 1080;
     var fin = function (logo) {
-      var c = drawCard(text, g, cat, W, H, logo);
+      var pr = prefs(), c = window.SDCard ? SDCard.draw({ text: text, en: enOf(w), showEn: pr.en, cat: cat, W: W, H: H, logo: logo, theme: pr.th, g: g, name: S.name, host: hostOf() }) : drawCard(text, g, cat, W, H, logo);
       c.toBlob(function (bl) {
         if (!bl) { if (logo) return fin(null); toast('Could not save image'); return; }
         var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = (S.name || 'quote').toLowerCase().replace(/\s+/g, '-') + (kind === 'sq' ? '' : '-' + kind) + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000); toast('Image saved');
       }, 'image/png');
     };
     var go = function () { var im = new Image(); var done = false; var run = function (l) { if (done) return; done = true; try { fin(l); } catch (e) { fin(null); } }; im.onload = function () { run(im); }; im.onerror = function () { run(null); }; im.src = ROOT + 'logo.svg'; setTimeout(function () { run(null); }, 1500); };
-    if (document.fonts && document.fonts.load) document.fonts.load('600 40px "Noto Nastaliq Urdu"', text).then(go, go); else go();
+    var go2 = function () { if (document.fonts && document.fonts.load) document.fonts.load('600 40px "Noto Nastaliq Urdu"', text).then(go, go); else go(); };
+    ensureCard(go2);
   }
+  function enOf(w) { var e = w.querySelector('.en'); return e ? e.textContent.trim() : ''; }
+  function hostOf() { return (S.url || location.host || '').replace(/^https?:\/\//, '').replace(/\/$/, ''); }
+  function prefs() { var th = 0, en = false; try { th = +localStorage.getItem('sd-th') || 0; en = localStorage.getItem('sd-en') === '1'; } catch (e) { } return { th: th, en: en }; }
+  function setPref(k, v) { try { localStorage.setItem(k, v); } catch (e) { } }
+  function ensureCard(cb) { if (window.SDCard) return cb(); var sc = document.createElement('script'); sc.src = ROOT + 'js/card.js'; sc.onload = cb; sc.onerror = cb; document.head.appendChild(sc); }
   function sizeSheet(w) {
     var old = document.getElementById('sz'); if (old) old.remove();
     var d = document.createElement('div'); d.id = 'sz'; d.className = 'sz';
-    d.innerHTML = '<div class="szb"><b>Save as image</b><button data-k="sq">⬜ Square post (1080×1080)</button><button data-k="portrait">🖼️ Instagram / Facebook (1080×1350)</button><button data-k="story">📱 Status / Story (1080×1920)</button><button data-k="x" class="cn">Cancel</button></div>';
-    d.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k === 'sq' || k === 'story' || k === 'portrait') saveImage(w, k); if (k || e.target === d) d.remove(); });
+    ensureCard(function () {
+      var pr = prefs(), sw = (window.SDCard ? SDCard.THEMES : []).map(function (t, i) { var b = t.auto ? ['#0f766e', '#1e40af'] : t.bg; return '<button type="button" class="th' + (i === pr.th ? ' on' : '') + '" data-t="' + i + '" title="' + t.n + '" aria-label="' + t.n + '" style="background:linear-gradient(135deg,' + b[0] + ',' + b[1] + ')"></button>'; }).join('');
+      d.innerHTML = '<div class="szb"><b>Save as image</b><div class="ths">' + sw + '</div><label class="ten"><input type="checkbox" id="sz-en"' + (pr.en ? ' checked' : '') + '> Add English translation</label><button data-k="sq">⬜ Square post (1080×1080)</button><button data-k="portrait">🖼️ Instagram / Facebook (1080×1350)</button><button data-k="story">📱 Status / Story (1080×1920)</button><button data-k="x" class="cn">Cancel</button></div>';
+    });
+    d.addEventListener('click', function (e) {
+      var t = e.target.closest && e.target.closest('[data-t]'); if (t) { setPref('sd-th', t.getAttribute('data-t')); [].forEach.call(d.querySelectorAll('.th'), function (b) { b.classList.toggle('on', b === t); }); return; }
+      if (e.target.id === 'sz-en') { setPref('sd-en', e.target.checked ? '1' : '0'); return; }
+      var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k === 'sq' || k === 'story' || k === 'portrait') saveImage(w, k); if (k || e.target === d) d.remove();
+    });
     document.body.appendChild(d);
   }
   document.addEventListener('click', function (e) {

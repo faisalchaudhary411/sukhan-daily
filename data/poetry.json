@@ -2782,5 +2782,437 @@
   "en": "As a rainbow comes after the rains, joy too comes following sorrow.",
   "date": "2026-12-10",
   "slug": "as-a-rainbow-comes-after-the-rains-joy-too-comes-following"
+ },
+ {
+  "id": "p350",
+  "cat": "yaad",
+  "ur": "کھڑکی پر بیٹھا ہے وقت کا وہ پرانا لمحہ\nجہاں تیری آواز اب بھی گونجتی ہے",
+  "en": "Sitting by the window is that old moment of time where your voice still echoes",
+  "date": "2026-12-17",
+  "slug": "sitting-by-the-window-is-that-old-moment-of-time-where"
+ },
+ {
+  "id": "p351",
+  "cat": "yaad",
+  "ur": "تصویر کے پیچھے لکھا نام مدھم پڑ گیا\nمگر دل کے صفحے پر اب بھی روشن ہے",
+  "en": "The name written behind the photograph has faded yet on the page of the heart it still shines",
+  "date": "2026-12-17",
+  "slug": "the-name-written-behind-the-photograph-has-faded-yet-on"
+ },
+ {
+  "id": "p352",
+  "cat": "yaad",
+  "ur": "چائے ٹھنڈی ہو گئی مگر یاد گرم رہی\nتم نہیں آئے اور انتظار جلتا رہا",
+  "en": "The tea grew cold but the memory stayed warm you did not come and the waiting kept burning",
+  "date": "2026-12-17",
+  "slug": "the-tea-grew-cold-but-the-memory-stayed-warm-you-did-not"
+ },
+ {
+  "id": "p353",
+  "cat": "barish",
+  "ur": "بارش کی پہلی بوند نے مٹی سے بات کی\nاور دل نے پرانی یادوں سے بات کر لی",
+  "en": "The first drop of rain spoke to the earth and the heart began speaking with old memories",
+  "date": "2026-12-17",
+  "slug": "the-first-drop-of-rain-spoke-to-the-earth-and-the-heart"
+ },
+ {
+  "id": "p354",
+  "cat": "barish",
+  "ur": "چھتری کے نیچے بھیگتے ہوئے لوگ\nایک دوسرے کی خاموشی سمجھتے ہیں",
+  "en": "People getting wet under an umbrella understand each other's silence",
+  "date": "2026-12-17",
+  "slug": "people-getting-wet-under-an-umbrella-understand-each-other"
+ },
+ {
+  "id": "p355",
+  "cat": "tanhai",
+  "ur": "رات کی خاموشی میں تنہائی بولتی ہے\nاور دل کے کونے میں کوئی چراغ جل اٹھتا ہے",
+  "en": "In the silence of night loneliness speaks and a lamp lights up in a corner of the heart",
+  "date": "2026-12-17",
+  "slug": "in-the-silence-of-night-loneliness-speaks-and-a-lamp"
+ },
+ {
+  "id": "p356",
+  "cat": "mohabbat",
+  "ur": "تمہاری مسکراہٹ میں ایک پورا موسم چھپا ہے\nجو دل کے ہر موڑ پر بہار بن کر آتا ہے",
+  "en": "In your smile a whole season is hidden that arrives as spring at every turn of the heart",
+  "date": "2026-12-17",
+  "slug": "in-your-smile-a-whole-season-is-hidden-that-arrives-as"
+ },
+ {
+  "id": "p357",
+  "cat": "mohabbat",
+  "ur": "محبت نے سکھایا ہے کہ خاموشی بھی\nکبھی کبھی سب سے بلند آواز ہوتی ہے",
+  "en": "Love has taught that silence too is sometimes the loudest voice",
+  "date": "2026-12-17",
+  "slug": "love-has-taught-that-silence-too-is-sometimes-the-loudest"
+ },
+ {
+  "id": "p358",
+  "cat": "sad",
+  "ur": "رات بھر جاگ کر سوچا ہے میں نے\nاداس دل کو کیسے سکون دلاؤں",
+  "en": "I have stayed awake all night thinking how to give peace to a sad heart",
+  "date": "2026-12-17",
+  "slug": "i-have-stayed-awake-all-night-thinking-how-to-give-peace"
+ },
+ {
+  "id": "p359",
+  "cat": "sad",
+  "ur": "مسکراہٹ عادت بن گئی ہے\nاداس ہونے کا حق دل نے محفوظ رکھ لیا ہے",
+  "en": "Smiling has become a habit the heart has reserved the right to be sad",
+  "date": "2026-12-17",
+  "slug": "smiling-has-become-a-habit-the-heart-has-reserved-the"
+ },
+ {
+  "id": "p360",
+  "cat": "dosti",
+  "ur": "دوست کی بات میں ایک سکون چھپا ہوتا ہے\nجو دنیا کی کسی دوا میں نہیں ملتا",
+  "en": "In a friend's words a peace is hidden that cannot be found in any medicine of the world",
+  "date": "2026-12-17",
+  "slug": "in-a-friend-s-words-a-peace-is-hidden-that-cannot-be-found"
+ },
+ {
+  "id": "p361",
+  "cat": "dosti",
+  "ur": "ہم نے ساتھ چائے پی ہے کئی بار\nاور خاموشی میں بھی سب کچھ سمجھ لیا ہے",
+  "en": "We have drunk tea together many times and understood everything even in silence",
+  "date": "2026-12-17",
+  "slug": "we-have-drunk-tea-together-many-times-and-understood"
+ },
+ {
+  "id": "p362",
+  "cat": "maa-baap",
+  "ur": "ماں کی دعاؤں میں ایک ایسی روشنی ہے\nجو اندھیری راہوں میں بھی راستہ دکھا دیتی ہے",
+  "en": "In a mother's prayers there is a light that shows the path even on dark roads",
+  "date": "2026-12-17",
+  "slug": "in-a-mother-s-prayers-there-is-a-light-that-shows-the-path"
+ },
+ {
+  "id": "p363",
+  "cat": "maa-baap",
+  "ur": "باپ کے ہاتھوں کی لکیریں\nزندگی کی سب سے سچی کتاب ہیں",
+  "en": "The lines on a father's hands are the truest book of life",
+  "date": "2026-12-17",
+  "slug": "the-lines-on-a-father-s-hands-are-the-truest-book-of-life"
+ },
+ {
+  "id": "p364",
+  "cat": "behan-bhai",
+  "ur": "بہن کی بات میں گھر کی خوشبو ہوتی ہے\nجو دور رہ کر بھی دل تک پہنچ جاتی ہے",
+  "en": "In a sister's words there is the fragrance of home that reaches the heart even from far away",
+  "date": "2026-12-17",
+  "slug": "in-a-sister-s-words-there-is-the-fragrance-of-home-that"
+ },
+ {
+  "id": "p365",
+  "cat": "zindagi",
+  "ur": "زندگی ایک دریا کی مانند ہے\nرکنا موت ہے، بہنا زندگی",
+  "en": "Life is like a river to stop is death, to flow is life",
+  "date": "2026-12-17",
+  "slug": "life-is-like-a-river-to-stop-is-death-to-flow-is-life"
+ },
+ {
+  "id": "p366",
+  "cat": "zindagi",
+  "ur": "ہر سانس ایک نیا موقع ہے\nجو گزر جائے وہ واپس نہیں آتا",
+  "en": "Every breath is a new chance the one that passes does not return",
+  "date": "2026-12-17",
+  "slug": "every-breath-is-a-new-chance-the-one-that-passes-does-not"
+ },
+ {
+  "id": "p367",
+  "cat": "islamic",
+  "ur": "اللہ کے نام میں ایک ایسی طاقت ہے\nجو ٹوٹے ہوئے دلوں کو جوڑ دیتی ہے",
+  "en": "In the name of Allah there is a power that joins broken hearts",
+  "date": "2026-12-17",
+  "slug": "in-the-name-of-allah-there-is-a-power-that-joins-broken"
+ },
+ {
+  "id": "p368",
+  "cat": "islamic",
+  "ur": "صبر کر اے دل، رب کی رحمت قریب ہے\nہر رات کے بعد ایک نئی صبح آتی ہے",
+  "en": "Be patient O heart, the Lord's mercy is near after every night a new morning arrives",
+  "date": "2026-12-17",
+  "slug": "be-patient-o-heart-the-lord-s-mercy-is-near-after-every"
+ },
+ {
+  "id": "p369",
+  "cat": "motivational",
+  "ur": "محنت کی راہ پر چلنے والے\nکبھی تھکتے نہیں، بس رک کر سانس لیتے ہیں",
+  "en": "Those who walk the path of hard work never tire; they only pause to breathe",
+  "date": "2026-12-17",
+  "slug": "those-who-walk-the-path-of-hard-work-never-tire-they-only"
+ },
+ {
+  "id": "p370",
+  "cat": "waqt",
+  "ur": "وقت بہتا رہتا ہے خاموشی سے\nاور انسان سوچتا رہتا ہے کہ ابھی بہت ہے",
+  "en": "Time keeps flowing in silence and man keeps thinking there is still plenty",
+  "date": "2026-12-17",
+  "slug": "time-keeps-flowing-in-silence-and-man-keeps-thinking-there"
+ },
+ {
+  "id": "p371",
+  "cat": "sabr",
+  "ur": "صبر کر اے دل، بہار آئے گی\nہر خزاں کے بعد ایک نئی فصل اگے گی",
+  "en": "Be patient O heart, spring will come after every autumn a new harvest will grow",
+  "date": "2026-12-17",
+  "slug": "be-patient-o-heart-spring-will-come-after-every-autumn-a"
+ },
+ {
+  "id": "p372",
+  "cat": "shukar",
+  "ur": "شکر کی عادت دل کو ہلکا کر دیتی ہے\nاور زندگی کو آسان بنا دیتی ہے",
+  "en": "The habit of gratitude lightens the heart and makes life easier",
+  "date": "2026-12-17",
+  "slug": "the-habit-of-gratitude-lightens-the-heart-and-makes-life"
+ },
+ {
+  "id": "p373",
+  "cat": "ilm",
+  "ur": "علم کی تلاش میں نکلنے والا\nکبھی گمراہ نہیں ہوتا",
+  "en": "The one who sets out in search of knowledge never goes astray",
+  "date": "2026-12-17",
+  "slug": "the-one-who-sets-out-in-search-of-knowledge-never-goes"
+ },
+ {
+  "id": "p374",
+  "cat": "yaad",
+  "ur": "یاد آتی ہے تو دل بھر آتا ہے\nمگر آنسوؤں میں بھی ایک سکون چھپا ہوتا ہے",
+  "en": "When memory comes the heart fills yet even in tears a peace is hidden",
+  "date": "2026-12-17",
+  "slug": "when-memory-comes-the-heart-fills-yet-even-in-tears-a"
+ },
+ {
+  "id": "p375",
+  "cat": "mohabbat",
+  "ur": "تمہاری باتوں میں گھر کی سی گرماہٹ ہے\nجو دور رہ کر بھی پاس محسوس ہوتی ہے",
+  "en": "In your words there is the warmth of home that feels near even from far away",
+  "date": "2026-12-17",
+  "slug": "in-your-words-there-is-the-warmth-of-home-that-feels-near"
+ },
+ {
+  "id": "p376",
+  "cat": "sad",
+  "ur": "رات کے اندھیرے میں دل بولتا ہے\nاور خاموشی میں سب کچھ کہہ جاتا ہے",
+  "en": "In the darkness of night the heart speaks and says everything in silence",
+  "date": "2026-12-17",
+  "slug": "in-the-darkness-of-night-the-heart-speaks-and-says"
+ },
+ {
+  "id": "p377",
+  "cat": "dosti",
+  "ur": "دوست وہ ہے جو بغیر پوچھے\nتمہاری آنکھوں میں چھپی بات پڑھ لے",
+  "en": "A friend is one who without asking reads the words hidden in your eyes",
+  "date": "2026-12-17",
+  "slug": "a-friend-is-one-who-without-asking-reads-the-words-hidden"
+ },
+ {
+  "id": "p378",
+  "cat": "islamic",
+  "ur": "اللہ کے سوا کوئی نہیں جو\nٹوٹے ہوئے دل کو جوڑ سکے",
+  "en": "There is none but Allah who can join a broken heart",
+  "date": "2026-12-17",
+  "slug": "there-is-none-but-allah-who-can-join-a-broken-heart"
+ },
+ {
+  "id": "p379",
+  "cat": "motivational",
+  "ur": "اٹھو اور چلو، راستہ خود بنے گا\nمحنت کرنے والے کبھی نہیں ہارتے",
+  "en": "Rise and walk, the path will form itself those who work hard never lose",
+  "date": "2026-12-17",
+  "slug": "rise-and-walk-the-path-will-form-itself-those-who-work"
+ },
+ {
+  "id": "p380",
+  "cat": "zindagi",
+  "ur": "زندگی ایک امتحان ہے\nاور صبر اس کا سب سے بڑا سبق",
+  "en": "Life is an examination and patience is its greatest lesson",
+  "date": "2026-12-17",
+  "slug": "life-is-an-examination-and-patience-is-its-greatest-lesson"
+ },
+ {
+  "id": "p381",
+  "cat": "barish",
+  "ur": "بارش کی بوندوں میں ایک کہانی ہے\nجو ہر کسی کے دل سے مختلف بات کرتی ہے",
+  "en": "In the drops of rain there is a story that speaks differently to every heart",
+  "date": "2026-12-17",
+  "slug": "in-the-drops-of-rain-there-is-a-story-that-speaks"
+ },
+ {
+  "id": "p382",
+  "cat": "tanhai",
+  "ur": "اکیلے پن میں بھی ایک خوبصورتی ہے\nاگر دل صاف ہو اور نیت درست",
+  "en": "There is a beauty even in solitude if the heart is pure and the intention right",
+  "date": "2026-12-17",
+  "slug": "there-is-a-beauty-even-in-solitude-if-the-heart-is-pure"
+ },
+ {
+  "id": "p383",
+  "cat": "sabr",
+  "ur": "صبر کی گھڑی سخت ہوتی ہے\nمگر اس کا انجام شیریں ہوتا ہے",
+  "en": "The hour of patience is hard but its end is sweet",
+  "date": "2026-12-17",
+  "slug": "the-hour-of-patience-is-hard-but-its-end-is-sweet"
+ },
+ {
+  "id": "p384",
+  "cat": "ilm",
+  "ur": "کتاب کھولتے ہی دنیا کھل جاتی ہے\nعلم وہ دروازہ ہے جو کبھی بند نہیں ہوتا",
+  "en": "The moment a book is opened the world opens knowledge is the door that never closes",
+  "date": "2026-12-17",
+  "slug": "the-moment-a-book-is-opened-the-world-opens-knowledge-is"
+ },
+ {
+  "id": "p385",
+  "cat": "waqt",
+  "ur": "وقت کی قدر اسے ضائع کرنے کے بعد\nسمجھ آتی ہے جب واپس نہیں آتا",
+  "en": "The value of time is understood after wasting it when it does not return",
+  "date": "2026-12-17",
+  "slug": "the-value-of-time-is-understood-after-wasting-it-when-it"
+ },
+ {
+  "id": "p386",
+  "cat": "yaad",
+  "ur": "یاد کے دریا میں ڈوب کر\nکبھی کبھی ساحل مل جاتا ہے",
+  "en": "By drowning in the river of memories sometimes one finds the shore",
+  "date": "2026-12-17",
+  "slug": "by-drowning-in-the-river-of-memories-sometimes-one-finds"
+ },
+ {
+  "id": "p387",
+  "cat": "mohabbat",
+  "ur": "محبت نے سکھایا ہے صبر\nاور صبر نے سکھایا ہے محبت",
+  "en": "Love has taught patience and patience has taught love",
+  "date": "2026-12-17",
+  "slug": "love-has-taught-patience-and-patience-has-taught-love"
+ },
+ {
+  "id": "p388",
+  "cat": "sad",
+  "ur": "اداس راتوں میں لکھا گیا کلام\nسب سے زیادہ سچا ہوتا ہے",
+  "en": "The words written on sad nights are the most truthful",
+  "date": "2026-12-17",
+  "slug": "the-words-written-on-sad-nights-are-the-most-truthful"
+ },
+ {
+  "id": "p389",
+  "cat": "dosti",
+  "ur": "دوست کے ساتھ گزاری ہوئی خاموشی\nباتوں سے زیادہ قیمتی ہوتی ہے",
+  "en": "The silence spent with a friend is more valuable than words",
+  "date": "2026-12-17",
+  "slug": "the-silence-spent-with-a-friend-is-more-valuable-than"
+ },
+ {
+  "id": "p390",
+  "cat": "islamic",
+  "ur": "اللہ کی یاد میں گم ہو جاؤ\nتو دنیا کی ہر پریشانی دور ہو جاتی ہے",
+  "en": "Lose yourself in the remembrance of Allah and every worry of the world fades away",
+  "date": "2026-12-17",
+  "slug": "lose-yourself-in-the-remembrance-of-allah-and-every-worry"
+ },
+ {
+  "id": "p391",
+  "cat": "barish",
+  "ur": "بارش نے زمین کو سیراب کیا\nاور دل کو پرانی یادوں سے",
+  "en": "Rain watered the earth and the heart with old memories",
+  "date": "2026-12-17",
+  "slug": "rain-watered-the-earth-and-the-heart-with-old-memories"
+ },
+ {
+  "id": "p392",
+  "cat": "tanhai",
+  "ur": "تنہائی میں بیٹھ کر سوچا ہے\nکہ کون سا راستہ درست ہے",
+  "en": "Sitting in solitude I have thought which path is the right one",
+  "date": "2026-12-17",
+  "slug": "sitting-in-solitude-i-have-thought-which-path-is-the-right"
+ },
+ {
+  "id": "p394",
+  "cat": "motivational",
+  "ur": "اٹھو، چلو، محنت کرو\nکامیابی تمہارے قدم چومے گی",
+  "en": "Rise, walk, work hard success will kiss your feet",
+  "date": "2026-12-17",
+  "slug": "rise-walk-work-hard-success-will-kiss-your-feet"
+ },
+ {
+  "id": "p395",
+  "cat": "yaad",
+  "ur": "پرانی گلی کا موڑ اب بھی وہیں کھڑا ہے\nجہاں تم نے آخری بار مڑ کر دیکھا تھا",
+  "en": "The bend of the old street still stands in the same place where you last turned and looked back",
+  "date": "2026-12-17",
+  "slug": "the-bend-of-the-old-street-still-stands-in-the-same-place"
+ },
+ {
+  "id": "p396",
+  "cat": "yaad",
+  "ur": "یاد آتی ہے تو آنکھ نم ہو جاتی ہے\nمگر دل کہتا ہے کہ یہ بھی ایک نعمت ہے",
+  "en": "When memory comes the eyes grow moist yet the heart says this too is a blessing",
+  "date": "2026-12-17",
+  "slug": "when-memory-comes-the-eyes-grow-moist-yet-the-heart-says"
+ },
+ {
+  "id": "p397",
+  "cat": "barish",
+  "ur": "بارش برس رہی ہے اور دل سوچ رہا ہے\nکاش تم بھی اس آواز کو سن رہے ہوتے",
+  "en": "Rain is falling and the heart is thinking if only you were also listening to this sound",
+  "date": "2026-12-17",
+  "slug": "rain-is-falling-and-the-heart-is-thinking-if-only-you-were"
+ },
+ {
+  "id": "p398",
+  "cat": "tanhai",
+  "ur": "تنہائی نے مجھے بہت کچھ سکھایا ہے\nخاص طور پر اپنے آپ سے بات کرنا",
+  "en": "Loneliness has taught me a great deal especially how to talk to myself",
+  "date": "2026-12-17",
+  "slug": "loneliness-has-taught-me-a-great-deal-especially-how-to"
+ },
+ {
+  "id": "p399",
+  "cat": "bewafai",
+  "ur": "وعدہ توڑنے والے کو یاد رکھو\nمگر نفرت مت کرو، صرف سبق لو",
+  "en": "Remember the one who broke the promise but do not hate; only take the lesson",
+  "date": "2026-12-17",
+  "slug": "remember-the-one-who-broke-the-promise-but-do-not-hate"
+ },
+ {
+  "id": "p400",
+  "cat": "judai",
+  "ur": "بچھڑنے کے بعد بھی تم میرے دل میں ہو\nبس اب ملنے کا راستہ بدل گیا ہے",
+  "en": "Even after parting you are still in my heart only the path of meeting has changed",
+  "date": "2026-12-17",
+  "slug": "even-after-parting-you-are-still-in-my-heart-only-the-path"
+ },
+ {
+  "id": "p401",
+  "cat": "intezar",
+  "ur": "انتظار کی رات لمبی ہوتی ہے\nمگر صبح ضرور آتی ہے",
+  "en": "The night of waiting is long yet morning surely comes",
+  "date": "2026-12-17",
+  "slug": "the-night-of-waiting-is-long-yet-morning-surely-comes"
+ },
+ {
+  "id": "p402",
+  "cat": "ummeed",
+  "ur": "امید کا دیا جلاتے رہو\nاندھیرا کبھی مستقل نہیں ہوتا",
+  "en": "Keep lighting the lamp of hope darkness is never permanent",
+  "date": "2026-12-17",
+  "slug": "keep-lighting-the-lamp-of-hope-darkness-is-never-permanent"
+ },
+ {
+  "id": "p403",
+  "cat": "subah-bakhair",
+  "ur": "صبح بخیر کہو اور نیا دن شروع کرو\nہر صبح ایک نیا موقع ہے",
+  "en": "Say good morning and begin a new day every morning is a new opportunity",
+  "date": "2026-12-17",
+  "slug": "say-good-morning-and-begin-a-new-day-every-morning-is-a"
+ },
+ {
+  "id": "p404",
+  "cat": "ramzan-eid",
+  "ur": "رمضان آیا ہے صبر سکھانے\nعید آئے گی انعام دینے",
+  "en": "Ramadan has come to teach patience Eid will come to give the reward",
+  "date": "2026-12-17",
+  "slug": "ramadan-has-come-to-teach-patience-eid-will-come-to-give"
  }
 ]
