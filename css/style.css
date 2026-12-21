@@ -258,3 +258,5 @@ html[data-fs="2"] .acts button{font-size:.72rem}
 @media(min-width:700px){.mood{grid-template-columns:repeat(6,1fr)}}
 .flogo{display:flex;align-items:center;gap:10px;margin-bottom:6px}.flogo img{border-radius:10px}
 @media(max-width:420px){.hero h1 .ur{font-size:1.75rem;line-height:1.8}}
+.about{margin:1.6rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.about p{margin:.4rem 0 0;line-height:1.75}

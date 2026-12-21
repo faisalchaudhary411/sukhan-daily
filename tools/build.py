@@ -209,7 +209,7 @@ def build_collection(kind, items, label, label_ur, hub_desc):
             bc_h, E(label), label_ur, E(hub_desc), chips(kind, None, items), ''.join(card(i, kind) for i in chunk), pager(base + '/', n, total_pages, '{ROOT}'))
         pv = url(base + '/' + ('' if n - 1 == 1 else 'page/%d/' % (n - 1))) if (n > 1 and BASE) else None
         nx = url(base + '/page/%d/' % (n + 1)) if (n < total_pages and BASE) else None
-        page(path, title, trunc(hub_desc if n == 1 else '%s Page %d of %d.' % (label, n, total_pages)), body, base, [bc_j, item_list_ld(chunk, kind, label)], prev=pv, nxt=nx)
+        page(path, title, trunc(hub_desc if n == 1 else '%s Page %d of %d.' % (label, n, total_pages)), body, base, [bc_j, item_list_ld(chunk, kind, label)], prev=pv, nxt=nx, noindex=(n > 1))
     # categories
     for c in CATS:
         its = [i for i in items if i['cat'] == c['slug']]
@@ -230,7 +230,9 @@ def build_collection(kind, items, label, label_ur, hub_desc):
             ('How many %s %s are on %s?' % (c['en'], noun, NAME), '%s has %d original %s %s in Urdu with English meanings%s.' % (NAME, len(its), c['en'], noun, (', plus %d %s %s' % (n_other, c['en'], 'poems' if kind == 'quote' else 'quotes')) if n_other else '')),
             ('Can I share these %s on WhatsApp or as images?' % noun, 'Yes. Every item has Copy, WhatsApp and Image buttons. The Image button saves a square picture you can post as a status or story. Please link back to %s when you share.' % NAME),
         ]
-        if c['slug'] in ('islamic', 'sabr', 'shukar'):
+        extra_faq = c.get('qfaq' if kind == 'quote' else 'pfaq')
+        if extra_faq: qas += [tuple(x) for x in extra_faq]
+        elif c['slug'] in ('islamic', 'sabr', 'shukar'):
             qas.append(('Are these Qur\'an verses or hadith?', 'No. These are original reflections written in simple Urdu. They are not verses of the Qur\'an or hadith. For religious rulings, please consult a qualified scholar.'))
         faq_h, faq_j = faq(qas)
         cross = ''
@@ -238,9 +240,14 @@ def build_collection(kind, items, label, label_ur, hub_desc):
             ob = 'poetry' if kind == 'quote' else 'quotes'
             cross = '<p class="xlink">Also see: <a href="{ROOT}%s/%s/">%s %s in Urdu →</a></p>' % (ob, c['slug'], E(c['en']), 'poetry' if kind == 'quote' else 'quotes')
         others = ''.join('<a class="chip" href="{ROOT}%s/%s/">%s %s</a>' % (base, o['slug'], o['emoji'], E(o['en'])) for o in CATS if o['slug'] != c['slug'] and any(i['cat'] == o['slug'] for i in items))
-        body = ('<div class="wrap">%s<h1 class="page">%s <span class="ur" lang="ur">%s</span></h1><div class="answer"><strong>Quick answer:</strong> %s</div><p class="lead intro">%s</p>%s<div class="grid">%s</div>%s<h2 class="h2s">More topics</h2><div class="chips wrapchips">%s</div>%s</div>') % (
-            bc_h, E(h1), c['ur'], E(qas[1][1]), E(intro), cross, ''.join(card(i, kind) for i in its), faq_h, others, '')
-        page(path, title, trunc('%s %s in Urdu: %s' % (c['en'], noun, intro)), body, base, [bc_j, item_list_ld(its, kind, h1), faq_j], lastmod=its[0].get('date'))
+        essay = c.get('qessay' if kind == 'quote' else 'pessay')
+        best_ids = c.get('qbest' if kind == 'quote' else 'pbest') or []
+        best = [i for i in its if i['id'] in best_ids]
+        picks_h = ('<h2 class="h2s">Editor\'s picks: %s %s</h2><div class="grid">%s</div><h2 class="h2s">All %d %s %s</h2>' % (E(c['en']), noun, ''.join(card(i, kind) for i in best), len(its), E(c['en']), noun)) if (essay and best) else ''
+        about_h = ('<section class="about"><h2 class="h2s">About %s %s in Urdu</h2><p>%s</p></section>' % (E(c['en']), noun, E(essay))) if essay else ''
+        body = ('<div class="wrap">%s<h1 class="page">%s <span class="ur" lang="ur">%s</span></h1><div class="answer"><strong>Quick answer:</strong> %s</div><p class="lead intro">%s</p>%s%s<div class="grid">%s</div>%s%s<h2 class="h2s">More topics</h2><div class="chips wrapchips">%s</div>%s</div>') % (
+            bc_h, E(h1), c['ur'], E(qas[1][1]), E(intro), cross, picks_h, ''.join(card(i, kind) for i in its), about_h, faq_h, others, '')
+        page(path, title, trunc(essay if essay else '%s %s in Urdu: %s' % (c['en'], noun, intro)), body, base, [bc_j, item_list_ld(its, kind, h1), faq_j], lastmod=its[0].get('date'))
 
 # ---------- detail pages ----------
 def build_details(kind, items, label_plural):
@@ -300,7 +307,7 @@ def build_stories():
         body = '<div class="wrap">%s<h1 class="page">Urdu Stories <span class="ur" lang="ur">اردو کہانیاں</span></h1><p class="lead intro">%s</p>%s<div class="grid">%s</div>%s</div>' % (bc_h, E(desc), ch, ''.join(story_card(s) for s in chunk), pager('stories/', n, total_pages, '{ROOT}'))
         title = 'Urdu Moral Stories — %d Short Kahaniyan for Kids & Adults | %s' % (len(STORIES), NAME) if n == 1 else 'Urdu Stories — Page %d | %s' % (n, NAME)
         page(path, short(title, 70), trunc(desc if n == 1 else 'Urdu stories, page %d of %d.' % (n, total_pages)), body, 'stories', [bc_j, item_list_ld(chunk, 'story', 'Urdu Stories')],
-             prev=(url('stories/' + ('' if n - 1 == 1 else 'page/%d/' % (n - 1))) if (n > 1 and BASE) else None), nxt=(url('stories/page/%d/' % (n + 1)) if (n < total_pages and BASE) else None))
+             prev=(url('stories/' + ('' if n - 1 == 1 else 'page/%d/' % (n - 1))) if (n > 1 and BASE) else None), nxt=(url('stories/page/%d/' % (n + 1)) if (n < total_pages and BASE) else None), noindex=(n > 1))
     for sc in SCATS:
         its = [s for s in STORIES if s['cat'] == sc['slug']]
         if not its: continue
