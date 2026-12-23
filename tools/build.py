@@ -573,6 +573,7 @@ def build_files():
     wr('js/config.js', '/* GENERATED from site.json by tools/build.py — edit site.json instead. */\nwindow.SITE = %s;\n' % json.dumps(cfg, ensure_ascii=False, indent=2))
     ent = ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (E(url(p)), d) for p, d in PAGES) if BASE else ''
     if BASE: wr('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ent + '</urlset>\n')
+    if BASE: wr('sitemap-pages.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ent + '</urlset>\n')
     elif os.path.exists(os.path.join(ROOT, 'sitemap.xml')): os.remove(os.path.join(ROOT, 'sitemap.xml'))
     wr('robots.txt', 'User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /search/\n\n# AI and answer-engine crawlers are welcome to read and cite this site.\nUser-agent: GPTBot\nAllow: /\nUser-agent: ClaudeBot\nAllow: /\nUser-agent: PerplexityBot\nAllow: /\nUser-agent: Google-Extended\nAllow: /\n' + (('\nSitemap: %s/sitemap.xml\n' % BASE) if BASE else ''))
     # llms.txt
